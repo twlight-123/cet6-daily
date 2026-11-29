@@ -1,0 +1,518 @@
+{
+ "id": "2026-11-29",
+ "date": "2026-11-29",
+ "title": "The notion of ‘positive masculinity’ is dividing the male studies field",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 718,
+  "sentences": 38,
+  "avg_sentence_len": 18.9,
+  "flesch_ease": 42.6,
+  "flesch_grade": 12.0,
+  "hard_word_ratio": 0.097,
+  "long_sent_ratio": 0.105,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 96
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A male student talks with a female counselor about a campus workshop on men’s mental health.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hi, Daniel. You signed up for the men’s health workshop next week. What brings you here today?"
+    },
+    {
+     "sp": "M",
+     "en": "Honestly, I’m not sure I belong in that workshop. I read the description, and it sounds like a session for guys who are struggling. I’m doing fine."
+    },
+    {
+     "sp": "W",
+     "en": "That’s a common reaction. Many students assume such programs are only for people in crisis. But the workshop is actually about strengths—how to build habits that keep you healthy over time."
+    },
+    {
+     "sp": "M",
+     "en": "I see. I guess I thought it would be a lecture about all the things men do wrong. I’ve had enough of that tone in some classes."
+    },
+    {
+     "sp": "W",
+     "en": "I understand. The facilitator, Dr. Ramos, is careful about that. She argues that if you only measure problems, you only learn about problems. The workshop asks what a healthy man looks like and how to get there."
+    },
+    {
+     "sp": "M",
+     "en": "That sounds more useful. But I’m still skeptical. Can you give me an example of what we’d actually do?"
+    },
+    {
+     "sp": "W",
+     "en": "Sure. One activity involves identifying a personal strength—say, staying calm under pressure—and then discussing when that strength helps and when it might become a barrier. For instance, staying calm is great in an emergency, but it can be dangerous if it stops you from asking for help when you’re depressed."
+    },
+    {
+     "sp": "M",
+     "en": "That makes sense. I’ve always prided myself on handling things alone. Maybe that’s not always a good thing."
+    },
+    {
+     "sp": "W",
+     "en": "Exactly. The goal isn’t to tell you that you’re defective. It’s to help you see that flexibility matters. The same trait can serve you or limit you depending on the situation."
+    },
+    {
+     "sp": "M",
+     "en": "Okay, I’m warming up to it. But will I be expected to share personal stories with strangers?"
+    },
+    {
+     "sp": "W",
+     "en": "Not at all. Participation is voluntary. You can simply listen and reflect. The workshop is designed to be low-pressure."
+    },
+    {
+     "sp": "M",
+     "en": "That’s a relief. I’ll give it a try. Thanks for explaining."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the man’s main concern at the beginning?",
+     "options": [
+      "He doubts the workshop suits men who are not in crisis.",
+      "He worries the workshop will be too crowded.",
+      "He believes the workshop ignores mental health.",
+      "He fears the workshop will focus on physical fitness."
+     ],
+     "answer": 0,
+     "explain": "男士开头说“I’m not sure I belong... sounds like a session for guys who are struggling. I’m doing fine”，即怀疑工作坊只适合有危机的人。B 项“人数多”未提；C 项与原文相反，工作坊正涉及心理健康；D 项“体能”属张冠李戴。",
+     "evidence": "Honestly, I’m not sure I belong in that workshop. I read the description, and it sounds like a session for guys who are struggling. I’m doing fine."
+    },
+    {
+     "id": "l1_2",
+     "stem": "How does Dr. Ramos approach the idea of masculinity?",
+     "options": [
+      "By listing the defects that men typically share.",
+      "By measuring how closely men follow traditional norms.",
+      "By focusing on strengths and room for improvement.",
+      "By comparing men with women in health outcomes."
+     ],
+     "answer": 2,
+     "explain": "女士转述 Dr. Ramos 的观点：只测问题就只了解问题，工作坊问“健康男人是什么样、如何达到”，即聚焦优势与改进空间。A 项是男士先前的误解；B 项是传统量表做法；D 项原文未作男女比较。",
+     "evidence": "She argues that if you only measure problems, you only learn about problems. The workshop asks what a healthy man looks like and how to get there."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What does the example of staying calm suggest?",
+     "options": [
+      "A trait’s value depends on the context in which it is used.",
+      "Calmness is always an obstacle to seeking help.",
+      "Men should avoid displaying any strong emotions.",
+      "Emergency situations reveal a man’s true character."
+     ],
+     "answer": 0,
+     "explain": "女士说同一特质“can serve you or limit you depending on the situation”，并以冷静为例说明其利弊随情境而变。B 项“总是”绝对化；C 项过度推断；D 项无关信息。",
+     "evidence": "The same trait can serve you or limit you depending on the situation."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the man’s attitude at the end of the conversation?",
+     "options": [
+      "He remains firmly opposed to attending.",
+      "He is willing to attend after hearing the details.",
+      "He is indifferent to the workshop’s purpose.",
+      "He is angry about being pressured to join."
+     ],
+     "answer": 1,
+     "explain": "男士最后说“I’m warming up to it... I’ll give it a try”，表明了解细节后愿意参加。A 项与“give it a try”相反；C 项“漠不关心”不符其主动询问；D 项“愤怒”无依据。",
+     "evidence": "That’s a relief. I’ll give it a try. Thanks for explaining."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "For decades, social scientists have measured masculinity by asking men how strongly they endorse traditional norms such as self-reliance, power-seeking and emotional control. The results have been remarkably consistent: the more rigidly men adhere to these norms, the worse their mental and physical health tends to be. Men who score high on such scales report higher rates of depression, substance use and social isolation. They are also less likely to seek medical help or take preventive measures. These findings have shaped public health messages for years. Yet a growing number of researchers argue that the approach has a blind spot. If the only questions you ask are about deficits, you will only discover deficits. Most existing scales, according to one recent review, frame masculinity almost entirely as a problem to be solved. Critics say this negative lens may distort our understanding of men’s health and may even repel the men who most need support. In response, some teams are developing alternative measures. One prominent effort, the Healthy Manhood Index, is scheduled for launch in 2027. Rather than counting flaws, it asks men to identify strengths—such as resilience, loyalty or the capacity to stay calm—and to consider when those strengths might become limitations. The underlying idea is that flexibility, not rigid conformity, predicts well-being. A man who can stay calm in an emergency may also need to recognize when calmness prevents him from asking for help. The debate is far from settled. Some psychologists question whether “positive masculinity” is a coherent concept or simply a repackaging of old stereotypes. Others worry that emphasizing strengths could obscure the real harms of rigid masculine norms. Even supporters acknowledge that the new index must prove its predictive power through rigorous testing. What unites both sides is a shared goal: understanding how men can live healthier lives. The disagreement lies in how to measure the path to that goal."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The steady link between traditional masculinity and poor health.",
+      "A dispute over measuring masculinity by flaws or by strengths.",
+      "The evolution of gender measurement scales in social science.",
+      "The reasons why men refuse to seek medical treatment."
+     ],
+     "answer": 1,
+     "explain": "全文先介绍旧量表以缺陷为切入点，再引出以优势为切入点的争论及新指数，故B正确。A项只是首段旧研究的结论；C项“evolution”夸大了文中对量表演变的叙述；D项仅为首段细节，不能概括全文。",
+     "evidence": "The disagreement lies in how to measure the path to that goal.",
+     "id": "l2_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What does the recent review say about most existing scales?",
+     "options": [
+      "They treat masculinity largely as a problem to be solved.",
+      "They have been replaced by the Healthy Manhood Index.",
+      "They fail to capture traditional norms accurately.",
+      "They are intended mainly for clinical diagnosis."
+     ],
+     "answer": 0,
+     "explain": "原文明确说多数现有量表几乎把男性气概框定为待解决的问题，A为其同义改写。B项张冠李戴，新指数2027年才推出；C项与原文“结果高度一致”相反；D项“临床诊断”属无中生有。",
+     "evidence": "Most existing scales, according to one recent review, frame masculinity almost entirely as a problem to be solved.",
+     "id": "l2_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the researchers' debate?",
+     "options": [
+      "It has been settled in favor of positive masculinity.",
+      "It involves both the concept and the measurement tool.",
+      "It is driven mainly by disagreements over research funding.",
+      "It has led most researchers to abandon traditional scales."
+     ],
+     "answer": 1,
+     "explain": "末段有人质疑“积极男性气概”概念是否成立，也有人担心新指数会掩盖危害，说明争论兼及概念与测量工具，B正确。A项与“far from settled”相反；C项“funding”无依据；D项“多数放弃”属过度推断。",
+     "evidence": "Some psychologists question whether “positive masculinity” is a coherent concept or simply a repackaging of old stereotypes.",
+     "id": "l2_3"
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Measuring Masculinity: From Deficits to Strengths",
+   "passage": "For nearly half a century, social scientists have relied on standardized scales that ask men how strongly they endorse traditional masculine norms such as self-reliance, power-seeking and emotional control, and these instruments have shaped much of the research on men’s health. The findings have been strikingly consistent across studies and populations: the more rigidly men conform to these norms, the worse their mental and physical health tends to be over time. High scorers report more depression, substance use and social isolation, and they are less likely to seek medical help or adopt preventive measures even when symptoms persist. Such endorsement also correlates with misogynistic beliefs and violent behavior, raising concerns that rigid masculinity harms not only men themselves but also those around them. These results have shaped public health messaging for years, but a growing number of researchers now argue that the dominant approach has a blind spot that limits what the field can learn. If the only questions you ask concern deficits, you will discover only deficits, and the picture will remain incomplete. A recent review found that almost 80 percent of the statements in popular scales frame masculinity as a problem to be solved rather than a set of capacities to be developed. Critics contend that this negative lens may distort understanding of men’s health and may even repel the very men who most need support, because people rarely engage with research that seems to describe them only in terms of failure. In response, some teams are developing alternative instruments designed to capture a broader range of masculine experience. One prominent effort, the Healthy Manhood Index, is scheduled for launch in 2027 and aims to shift the focus of measurement. Rather than counting flaws, it asks men to identify strengths—resilience, loyalty, the capacity to stay calm—and to consider when those strengths might become limitations in particular situations. The underlying premise is that flexibility, not rigid conformity, predicts well-being, and that the same trait can serve a man well in one context and harm him in another. A man who stays calm in an emergency may also need to recognize when calmness prevents him from asking for help. Yet the debate is far from settled, and the stakes are considerable for both research and practice. Some psychologists question whether “positive masculinity” is a coherent concept or merely a repackaging of old stereotypes in more attractive language. Others worry that emphasizing strengths could obscure the real harms of rigid masculine norms and weaken efforts to address them. Even supporters acknowledge that the new index must demonstrate predictive power through rigorous testing before it can be widely adopted. What unites both sides is a shared goal: understanding how men can live healthier lives, and the disagreement lies in how to measure the path to that goal.",
+   "source": {
+    "name": "Science News",
+    "url": "https://www.sciencenews.org/article/positive-masculinity-male-studies-field"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A shift in how researchers measure masculine norms.",
+      "The consistent link between traditional masculinity and poor health.",
+      "The history of gender measurement scales in social science.",
+      "The reasons why men avoid seeking medical treatment."
+     ],
+     "answer": 0,
+     "explain": "正确项概括全文：从传统缺陷量表转向优势视角的测量争论。B项只是首段旧发现；C项“历史”非重点；D项是细节之一，不能概括全文。",
+     "evidence": "These results have shaped public health messaging for years, but a growing number of researchers now argue that the dominant approach has a blind spot that limits what the field can learn.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What does the recent review find about existing masculinity scales?",
+     "options": [
+      "They mostly frame masculinity as a problem to be solved.",
+      "They have been replaced by the Healthy Manhood Index.",
+      "They fail to measure traditional norms accurately.",
+      "They are designed mainly for clinical use."
+     ],
+     "answer": 0,
+     "explain": "原文明确说近80%的表述把男性气概框定为待解决的问题。B项新量表尚未发布；C项与原文“测量结果一致”矛盾；D项“临床用途”文中未提。",
+     "evidence": "A recent review found that almost 80 percent of the statements in popular scales frame masculinity as a problem to be solved rather than a set of capacities to be developed.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What does the Healthy Manhood Index aim to do?",
+     "options": [
+      "Count the number of traditional norms men endorse.",
+      "Replace all previous scales with a single measure.",
+      "Help men identify strengths and possible limitations.",
+      "Persuade men to abandon masculine norms entirely."
+     ],
+     "answer": 2,
+     "explain": "原文说该指数让男性识别优势并考虑优势何时成为局限。A项是旧量表做法；B项“取代所有”绝对化；D项“完全抛弃”过度推断。",
+     "evidence": "Rather than counting flaws, it asks men to identify strengths—resilience, loyalty, the capacity to stay calm—and to consider when those strengths might become limitations in particular situations.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the debate among researchers?",
+     "options": [
+      "It has already been resolved in favor of positive masculinity.",
+      "It concerns both the concept and the measurement method.",
+      "It is driven mainly by disagreements about funding.",
+      "It has led most researchers to reject traditional scales."
+     ],
+     "answer": 1,
+     "explain": "末段指出有人质疑“积极男性气概”概念是否成立，也有人担心强调优势会掩盖危害，说明争论涉及概念与方法。A项与“远未解决”相反；C项“资金”无依据；D项“多数拒绝”过度推断。",
+     "evidence": "Some psychologists question whether “positive masculinity” is a coherent concept or merely a repackaging of old stereotypes in more attractive language.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word “obscure” in the last paragraph is closest in meaning to ______.",
+     "options": [
+      "make unclear",
+      "make public",
+      "make stronger",
+      "make acceptable"
+     ],
+     "answer": 0,
+     "explain": "“obscure”意为“使模糊、掩盖”，与“make unclear”同义。B项“公开”相反；C项“加强”不符语境；D项“接受”无关。",
+     "evidence": "Others worry that emphasizing strengths could obscure the real harms of rigid masculine norms and weaken efforts to address them.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "The findings have been strikingly consistent: the more rigidly men conform to these norms, the worse their mental and physical health tends to be. High scorers report more depression, substance use and social [1], and they are less likely to seek medical help or adopt preventive measures. Such endorsement also correlates with misogynistic beliefs and violent [2].\n\nThese results have shaped public health messaging for years, but a growing number of researchers now argue that the dominant approach has a blind spot. If the only questions you ask concern [3], you will discover only deficits. A recent review found that almost 80 percent of the statements in popular scales frame masculinity as a problem to be solved. Critics contend that this negative lens may [4] understanding of men’s health and may even repel the very men who most need support.\n\nIn response, some teams are developing alternative [5]. One prominent effort, the Healthy Manhood Index, is [6] for launch in 2027. Rather than counting flaws, it asks men to identify strengths—resilience, loyalty, the capacity to stay calm—and to consider when those strengths might become limitations. The underlying premise is that flexibility, not rigid conformity, [7] well-being. A man who stays calm in an emergency may also need to recognize when calmness prevents him from asking for help.\n\nYet the debate is far from settled. Some psychologists question whether “positive masculinity” is a coherent concept or merely a repackaging of old stereotypes. Others worry that emphasizing strengths could [8] the real harms of rigid masculine norms. Even supporters [9] that the new index must demonstrate predictive power through [10] testing.\n\nWhat unites both sides is a shared goal: understanding how men can live healthier lives.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "acknowledge"
+    },
+    {
+     "label": "B",
+     "word": "behavior"
+    },
+    {
+     "label": "C",
+     "word": "contempt"
+    },
+    {
+     "label": "D",
+     "word": "deficits"
+    },
+    {
+     "label": "E",
+     "word": "distort"
+    },
+    {
+     "label": "F",
+     "word": "impress"
+    },
+    {
+     "label": "G",
+     "word": "instruments"
+    },
+    {
+     "label": "H",
+     "word": "isolation"
+    },
+    {
+     "label": "I",
+     "word": "obscure"
+    },
+    {
+     "label": "J",
+     "word": "prairie"
+    },
+    {
+     "label": "K",
+     "word": "predicts"
+    },
+    {
+     "label": "L",
+     "word": "priority"
+    },
+    {
+     "label": "M",
+     "word": "rectangle"
+    },
+    {
+     "label": "N",
+     "word": "rigorous"
+    },
+    {
+     "label": "O",
+     "word": "scheduled"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "isolation",
+     "lower": "isolation",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "隔绝，隔离",
+     "context": "High scorers report more depression, substance use and social isolation, and they are less likely to seek medical help or adopt preventive measures."
+    },
+    {
+     "index": 2,
+     "word": "behavior",
+     "lower": "behavior",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "行为，举止，态度",
+     "context": "Such endorsement also correlates with misogynistic beliefs and violent behavior."
+    },
+    {
+     "index": 3,
+     "word": "deficits",
+     "lower": "deficits",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "赤字",
+     "context": "If the only questions you ask concern deficits, you will discover only deficits."
+    },
+    {
+     "index": 4,
+     "word": "distort",
+     "lower": "distort",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "E",
+     "gloss": "扭曲",
+     "context": "Critics contend that this negative lens may distort understanding of men’s health and may even repel the very men who most need support."
+    },
+    {
+     "index": 5,
+     "word": "instruments",
+     "lower": "instruments",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "仪器，器械，工具",
+     "context": "In response, some teams are developing alternative instruments."
+    },
+    {
+     "index": 6,
+     "word": "scheduled",
+     "lower": "scheduled",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "日程表",
+     "context": "One prominent effort, the Healthy Manhood Index, is scheduled for launch in 2027."
+    },
+    {
+     "index": 7,
+     "word": "predicts",
+     "lower": "predicts",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "K",
+     "gloss": "预言，预测，预告",
+     "context": "The underlying premise is that flexibility, not rigid conformity, predicts well-being."
+    },
+    {
+     "index": 8,
+     "word": "obscure",
+     "lower": "obscure",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "I",
+     "gloss": "无名的；鲜为人知的",
+     "context": "Others worry that emphasizing strengths could obscure the real harms of rigid masculine norms."
+    },
+    {
+     "index": 9,
+     "word": "acknowledge",
+     "lower": "acknowledge",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "承认(…的权威)",
+     "context": "Even supporters acknowledge that the new index must demonstrate predictive power through [10] testing."
+    },
+    {
+     "index": 10,
+     "word": "rigorous",
+     "lower": "rigorous",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "N",
+     "gloss": "严格的",
+     "context": "Even supporters [9] that the new index must demonstrate predictive power through rigorous testing."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Science News",
+  "url": "https://www.sciencenews.org/article/positive-masculinity-male-studies-field",
+  "long_sentences": [
+   {
+    "en": "Individuals rank statements like: “A man must stand on his own two feet and never depend on other people to help him do things.” The higher the score on that and more than 60 similar statements appearing in popular masculinity scales used over the past 50 or so years, the worse men’s outcomes , McDermott and his colleagues at Movember reported in July in Men and Masculinities .",
+    "words": 68
+   },
+   {
+    "en": "For almost half a century, the many social science scales that measure gender or masculinity have consistently shown that rigid fealty to Western masculine norms — such as prioritizing work, power-seeking and status — link with poor mental and physical health.",
+    "words": 41
+   },
+   {
+    "en": "Meanwhile, his friends and collaborators at Movember — a nonprofit research organization based in Richmond, Australia that encourages mustache-growing in November to spark conversations around men’s health issues — are poised for a 2027 launch of the Healthy Manhood Index.",
+    "words": 40
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-11-29T10:52:33",
+ "difficulty": {
+  "score": 83,
+  "level": "接近六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 323,
+    "asl": 9.8,
+    "flesch": 79.6,
+    "fkgl": 4.6,
+    "long_sent": 0.0,
+    "beyond": 0.077,
+    "in_band": true,
+    "score": 67
+   },
+   {
+    "type": "passage_listening",
+    "words": 316,
+    "asl": 15.8,
+    "flesch": 51.6,
+    "fkgl": 10.0,
+    "long_sent": 0.0,
+    "beyond": 0.066,
+    "in_band": true,
+    "score": 83
+   },
+   {
+    "type": "reading",
+    "words": 467,
+    "asl": 25.9,
+    "flesch": 41.0,
+    "fkgl": 14.0,
+    "long_sent": 0.278,
+    "beyond": 0.056,
+    "in_band": true,
+    "score": 96
+   },
+   {
+    "type": "banked_cloze",
+    "words": 285,
+    "asl": 16.8,
+    "flesch": 47.0,
+    "fkgl": 10.9,
+    "long_sent": 0.0,
+    "beyond": 0.06,
+    "in_band": true,
+    "score": 87
+   }
+  ]
+ }
+}
