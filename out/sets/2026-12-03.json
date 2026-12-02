@@ -1,0 +1,519 @@
+{
+ "id": "2026-12-03",
+ "date": "2026-12-03",
+ "title": "Eagles can prey on adult baboons. Did our ancestors face that threat?",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 671,
+  "sentences": 30,
+  "avg_sentence_len": 22.4,
+  "flesch_ease": 48.3,
+  "flesch_grade": 12.1,
+  "hard_word_ratio": 0.127,
+  "long_sent_ratio": 0.167,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "Two graduate students discuss a recent campus lecture on predator-prey dynamics and its relevance to their own research projects.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Did you make it to the biology department's public lecture last night? The one about how predators shape the behavior of their prey?"
+    },
+    {
+     "sp": "M",
+     "en": "I did, actually. I was skeptical at first—I thought it would be all about lions and cheetahs, which feels a bit overdone. But the speaker focused on birds of prey, and it was surprisingly relevant to my fieldwork."
+    },
+    {
+     "sp": "W",
+     "en": "Really? How so? I thought you were studying primate social structures, not birds."
+    },
+    {
+     "sp": "M",
+     "en": "Exactly. But the lecture made a compelling case that aerial predators may have been just as important as land-based ones in shaping early primate groups. The speaker described how eagles can take down prey that's much larger than themselves by using the cliffs to their advantage."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds dramatic. But isn't it hard to prove that ancient primates were actually hunted by eagles? I mean, fossils don't come with labels."
+    },
+    {
+     "sp": "M",
+     "en": "That's the challenge. The researcher showed skulls with puncture marks that matched eagle talons—clean holes through the eye socket. But critics argue those could come from other sources, like a fall or even a human weapon."
+    },
+    {
+     "sp": "W",
+     "en": "So the evidence is suggestive but not conclusive. That sounds like a lot of research in our field."
+    },
+    {
+     "sp": "M",
+     "en": "Right. But what struck me was the behavioral implication. If early humans and their relatives faced threats from the sky, that might explain why they developed complex vocal alarms—different calls for ground versus aerial predators."
+    },
+    {
+     "sp": "W",
+     "en": "That's fascinating. I'm working on vocal communication in modern primates, and we've documented similar alarm call systems. Maybe I should look into the eagle angle for my literature review."
+    },
+    {
+     "sp": "M",
+     "en": "You definitely should. The speaker's book is on reserve in the library. I can send you the chapter that covers the vocal alarm hypothesis."
+    },
+    {
+     "sp": "W",
+     "en": "Please do. And maybe we can discuss it over coffee later this week—I'd like to hear more about your fieldwork too."
+    },
+    {
+     "sp": "M",
+     "en": "Sounds like a plan."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the main topic of the conversation?",
+     "options": [
+      "The woman's upcoming fieldwork in primate habitats",
+      "The impact of a lecture on the man's research perspective",
+      "The controversy over fossil evidence in anthropology",
+      "The decline of bird populations in modern ecosystems"
+     ],
+     "answer": 1,
+     "explain": "对话围绕男士听完讲座后对其灵长类社会结构研究的启发展开，女士也表示要查阅相关文献，故 A 正确。B 项女士只是提到自己的研究领域，并非对话主线；C 项化石争议只是讲座中的一个细节；D 项文中未提及鸟类数量下降。",
+     "evidence": "But the lecture made a compelling case that aerial predators may have been just as important as land-based ones in shaping early primate groups."
+    },
+    {
+     "id": "l1_2",
+     "stem": "According to the man, what evidence did the speaker present?",
+     "options": [
+      "Stone tools used by early humans against birds",
+      "Fossilized feathers found near primate remains",
+      "Skulls with puncture marks matching eagle talons",
+      "Cave paintings depicting eagles attacking primates"
+     ],
+     "answer": 2,
+     "explain": "男士明确提到研究者展示了带有与鹰爪吻合的穿刺痕迹的头骨，故 A 正确。B 项羽毛化石、C 项石器、D 项洞穴壁画均未在对话中出现，属于无中生有。",
+     "evidence": "The researcher showed skulls with puncture marks that matched eagle talons—clean holes through the eye socket."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the man's attitude toward the lecture?",
+     "options": [
+      "He found it unexpectedly relevant to his own work",
+      "He dismissed it as lacking solid evidence",
+      "He was confused by the speaker's arguments",
+      "He thought it focused too much on modern birds"
+     ],
+     "answer": 0,
+     "explain": "男士说讲座“surprisingly relevant to my fieldwork”，表明他原本没料到会与自己的研究相关，故 A 正确。B 项他虽提到证据有争议，但整体态度积极；C 项他并未表示困惑；D 项他提到讲座聚焦猛禽，但并非批评其过度关注现代鸟类。",
+     "evidence": "But the speaker focused on birds of prey, and it was surprisingly relevant to my fieldwork."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward the eagle hypothesis?",
+     "options": [
+      "Cautiously interested but aware of evidentiary limits",
+      "Completely convinced by the fossil evidence",
+      "Openly hostile to the speaker's conclusions",
+      "Indifferent because it falls outside her field"
+     ],
+     "answer": 0,
+     "explain": "女士说证据“suggestive but not conclusive”，并认为这在本领域很常见，随后表示有兴趣查阅文献，说明她谨慎感兴趣但清楚证据局限，故 A 正确。B 项她并未完全信服；C 项她无敌意；D 项她明确表示要查文献，并非漠不关心。",
+     "evidence": "So the evidence is suggestive but not conclusive. That sounds like a lot of research in our field."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "In the remote sandstone cliffs of northeastern Chad, a team of biologists has uncovered evidence that challenges long-held assumptions about the food chain. The remains of adult male baboons, weighing between twenty-two and twenty-six kilograms, bear unmistakable signs of predation by a bird of prey. This discovery, published in the American Journal of Biological Anthropology, marks the first documented case of a raptor killing a primate of such large size. The predator in question is the Verreaux's eagle, a species known for its specialized hunting techniques. Despite weighing only about five kilograms, these eagles are capable of taking down prey four times their size. They achieve this through a combination of stealth and precision: using the cliffs to remain hidden, they launch surprise attacks, often driving their talons directly through the eye socket and into the brain. In some cases, they may even hunt in pairs, with one bird distracting the prey while the other strikes from below. The implications of this finding extend far beyond the cliffs of Chad. The baboons' body size is comparable to that of some early human ancestors, particularly the genus Australopithecus, which lived between four and two million years ago. If eagles could prey on baboons of this size, it is plausible that they also posed a threat to our ancient relatives. Indeed, a two-point-eight-million-year-old skull known as the Taung child bears puncture and scratch marks that some researchers attribute to a raptor attack. Such a threat would have exerted significant evolutionary pressure on early primates. The need to guard against aerial predators may have encouraged the formation of tighter social groups and the development of sophisticated vocal alarm systems. Modern primates use distinct calls to warn of different threats—one for predators on the ground, another for those in the sky. This vocal complexity may have been a crucial precursor to language itself. As researchers continue to piece together the evidence, the picture that emerges is one of early humans navigating a dangerous world not only from the ground but also from above."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The hunting techniques of Verreaux's eagles in African cliffs",
+      "Evidence that eagles hunted large primates and its evolutionary implications",
+      "The social structure of ancient baboon populations in Chad",
+      "The role of vocal alarms in modern primate communication"
+     ],
+     "answer": 1,
+     "explain": "全文以鹰捕食大型狒狒的化石证据为切入点，重点讨论其对早期人类祖先行为演化的启示，故B正确。A项仅涉及第二段细节；C项狒狒社会结构非重点；D项现代灵长类发声只是演化推论的一部分。",
+     "evidence": "The implications of this finding extend far beyond the cliffs of Chad.",
+     "id": "l2_1"
+    },
+    {
+     "type": "detail",
+     "stem": "How do Verreaux's eagles kill prey larger than themselves?",
+     "options": [
+      "By suffocating prey with their wings",
+      "By dragging prey off cliffs to fall to their death",
+      "By piercing the eye socket and brain with their talons",
+      "By attacking in large flocks to overwhelm prey"
+     ],
+     "answer": 2,
+     "explain": "第三段明确提到鹰用爪子刺穿眼窝和大脑来制服猎物，故C正确。A项“用翅膀窒息”文中未提；B项“拖下悬崖”是金雕的策略，且文中说“可能”，非主要击杀方式；D项成群攻击与文中“可能成对捕猎”不符。",
+     "evidence": "they launch surprise attacks, often driving their talons directly through the eye socket and into the brain.",
+     "id": "l2_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the evolutionary pressure from aerial predators?",
+     "options": [
+      "It may have contributed to the development of social and vocal complexity",
+      "It was less significant than pressure from land-based predators",
+      "It led directly to the extinction of Australopithecus",
+      "It had no lasting impact on modern primate behavior"
+     ],
+     "answer": 0,
+     "explain": "末段指出防御空中捕食者可能促使形成更紧密的社会群体和复杂的发声警报系统，故A正确。B项文中未比较空中与地面捕食者的压力大小；C项文中未提及灭绝；D项与现代灵长类发声的关联表明有持久影响。",
+     "evidence": "The need to guard against aerial predators may have encouraged the formation of tighter social groups and the development of sophisticated vocal alarm systems.",
+     "id": "l2_3"
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Eagles as Predators of Early Primates",
+   "passage": "For decades, researchers have portrayed large land carnivores—leopards, saber-toothed cats, and crocodiles—as the primary evolutionary drivers of primate behavior, including that of our ancient relatives. A new discovery from the sandstone cliffs of northeastern Chad, however, suggests that a threat from the skies may have been equally consequential. Adult male baboon remains recovered from the Ennedi Plateau bear unmistakable signs of predation by a raptor, specifically the Verreaux's eagle. These baboons, weighing roughly 22 to 26 kilograms in life, are twice the size of the largest primates previously known to fall victim to aerial hunters. Their size is comparable to that of some early human ancestors, raising the possibility that our own lineage faced similar dangers.\n\nThe evidence is striking. Three adult male baboon skulls examined by Cat Hobaiter and her colleagues display clean, circular punctures through the eye sockets—wounds that closely resemble those inflicted on smaller monkeys by eagles in other regions. Two specimens also show gashes across the shoulder bones, consistent with the grasp of powerful talons. While such damage could conceivably result from other causes, such as a bite or a bullet, the precision and shape of the holes align with the eagles' documented killing technique: driving their talons straight through the eye and into the brain. \"It's pretty brutal, but it's pretty quick,\" Hobaiter notes. The birds may also exploit the landscape, hugging cliffs to stay hidden and possibly hunting in pairs, with one eagle distracting the prey while another attacks from below.\n\nThis finding carries profound implications for our understanding of human evolution. The genus Australopithecus, which flourished between four and two million years ago and includes the famous fossil Lucy, had a body size similar to these baboons. A 2.8-million-year-old skull known as the Taung child, belonging to the species Australopithecus africanus, exhibits puncture and scratch marks that some researchers argue were likely made by a raptor. If eagles could prey on animals of this size, it is plausible that they also hunted our ancient cousins.\n\nSuch a threat would have exerted considerable selective pressure on early primates. Guarding against aerial predators may have encouraged the formation of tighter social groups, particularly to protect younger and more vulnerable individuals. It may also have driven the development of sophisticated vocal alarm systems. Modern primates use distinct sounds or combinations of sounds to warn of different threats—one call for a predator on the ground, another for one in the sky. This vocal complexity is widely regarded as a possible precursor to language itself.\n\nThe picture that emerges is one of early humans navigating a perilous world not only from the ground but also from above. While the evidence remains indirect and debate continues, the possibility that eagles once hunted our ancestors adds a critical dimension to our understanding of why we evolved the social and communicative behaviors that define us.",
+   "source": {
+    "name": "Science News",
+    "url": "https://www.sciencenews.org/article/eagles-prey-adult-baboon-human-ancestor"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The hunting techniques of Verreaux's eagles in Chad",
+      "A discovery of eagle predation on large primates and its evolutionary implications",
+      "The social structure of baboons in the Ennedi Plateau",
+      "The limitations of fossil evidence in evolutionary studies"
+     ],
+     "answer": 1,
+     "explain": "文章开篇提出鹰捕食大型狒狒的发现，随后讨论其对早期人类演化的启示，故B正确。A项仅概括第二段细节；C项狒狒社会结构非核心；D项化石证据的局限只在末段略有提及，非主旨。",
+     "evidence": "A new discovery from the sandstone cliffs of northeastern Chad, however, suggests that a threat from the skies may have been equally consequential.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What do the puncture marks in the baboon skulls resemble?",
+     "options": [
+      "Wounds made by leopards",
+      "Injuries from baboon fights",
+      "Damage inflicted by eagles on smaller monkeys",
+      "Marks caused by falling rocks"
+     ],
+     "answer": 2,
+     "explain": "第二段指出头骨上的圆形穿刺与鹰在其他地区捕杀小型猴类造成的伤口相似，故C正确。A项豹的咬伤文中未与穿刺比较；B项同类打斗文中未提；D项坠石是无关信息，文中未将其作为成因。",
+     "evidence": "Three adult male baboon skulls examined by Cat Hobaiter and her colleagues display clean, circular punctures through the eye sockets—wounds that closely resemble those inflicted on smaller monkeys by eagles in other regions.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "Why is the Taung child skull mentioned?",
+     "options": [
+      "To illustrate the fossilization process in sandstone",
+      "To prove that Australopithecus africanus lived in Chad",
+      "To show that early humans hunted eagles",
+      "To suggest that early human ancestors may have been attacked by raptors"
+     ],
+     "answer": 3,
+     "explain": "第三段引用汤恩幼儿头骨上的穿刺和抓痕，旨在说明早期人类祖先也可能遭受猛禽攻击，故D正确。A项与化石形成过程无关；B项该头骨发现于南非，非乍得；C项头骨显示被攻击而非人类捕鹰。",
+     "evidence": "A 2.8-million-year-old skull known as the Taung child, belonging to the species Australopithecus africanus, exhibits puncture and scratch marks that some researchers argue were likely made by a raptor.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the evolutionary impact of aerial predators?",
+     "options": [
+      "They may have promoted social cohesion and vocal communication",
+      "They were less dangerous than land-based carnivores",
+      "They caused the extinction of Australopithecus",
+      "They had no influence on modern primate behavior"
+     ],
+     "answer": 0,
+     "explain": "第四段指出防御空中捕食者可能促使形成更紧密的社会群体和复杂的发声警报系统，故A正确。B项文中强调空中威胁可能同等重要，未说较小；C项灭绝文中未提；D项现代灵长类发声的延续表明有影响。",
+     "evidence": "Guarding against aerial predators may have encouraged the formation of tighter social groups, particularly to protect younger and more vulnerable individuals.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"consequential\" in the first paragraph is closest in meaning to ______.",
+     "options": [
+      "significant",
+      "sequential",
+      "consequent",
+      "controversial"
+     ],
+     "answer": 0,
+     "explain": "consequential在句中意为“重要的、有重大影响的”，与significant同义，故A正确。B项sequential意为“连续的”，形近义异；C项consequent意为“随之发生的”，侧重因果；D项controversial意为“有争议的”，与语境不符。",
+     "evidence": "A new discovery from the sandstone cliffs of northeastern Chad, however, suggests that a threat from the skies may have been equally consequential.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Two specimens also show gashes across the shoulder bones, consistent with the grasp of [1] talons. While such damage could conceivably result from other causes, such as a bite or a bullet, the precision and shape of the holes align with the eagles' [2] killing technique: driving their talons straight through the eye and into the brain. \"It's pretty [3], but it's pretty quick,\" Hobaiter notes. The birds may also exploit the landscape, hugging cliffs to stay hidden and possibly hunting in pairs, with one eagle distracting the prey while another attacks from below.\n\nThis finding carries profound implications for our understanding of human [4]. The genus Australopithecus, which flourished between four and two million years ago and [5] the famous fossil Lucy, had a body size similar to these baboons. A 2.8-million-year-old skull known as the Taung child, belonging to the species Australopithecus africanus, [6] puncture and scratch marks that some researchers argue were likely made by a raptor. If eagles could prey on animals of this size, it is plausible that they also hunted our ancient cousins.\n\nSuch a threat would have exerted considerable selective pressure on early primates. Guarding against aerial [7] may have encouraged the formation of tighter social groups, particularly to protect younger and more vulnerable individuals. It may also have driven the [8] of sophisticated vocal alarm systems. Modern primates use distinct sounds or combinations of sounds to warn of different threats—one call for a [9] on the ground, another for one in the sky. This vocal complexity is widely [10] as a possible precursor to language itself.\n\nThe picture that emerges is one of early humans navigating a perilous world not only from the ground but also from above.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "brutal"
+    },
+    {
+     "label": "B",
+     "word": "certify"
+    },
+    {
+     "label": "C",
+     "word": "development"
+    },
+    {
+     "label": "D",
+     "word": "documented"
+    },
+    {
+     "label": "E",
+     "word": "evolution"
+    },
+    {
+     "label": "F",
+     "word": "exhibits"
+    },
+    {
+     "label": "G",
+     "word": "fitting"
+    },
+    {
+     "label": "H",
+     "word": "includes"
+    },
+    {
+     "label": "I",
+     "word": "modernize"
+    },
+    {
+     "label": "J",
+     "word": "outermost"
+    },
+    {
+     "label": "K",
+     "word": "porcelain"
+    },
+    {
+     "label": "L",
+     "word": "powerful"
+    },
+    {
+     "label": "M",
+     "word": "predator"
+    },
+    {
+     "label": "N",
+     "word": "predators"
+    },
+    {
+     "label": "O",
+     "word": "regarded"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "powerful",
+     "lower": "powerful",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "强有力的；有权威的",
+     "context": "Two specimens also show gashes across the shoulder bones, consistent with the grasp of powerful talons."
+    },
+    {
+     "index": 2,
+     "word": "documented",
+     "lower": "documented",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "文件",
+     "context": "While such damage could conceivably result from other causes, such as a bite or a bullet, the precision and shape of the holes align with the eagles' documented killing technique: driving their talons straight through the eye and into the brain."
+    },
+    {
+     "index": 3,
+     "word": "brutal",
+     "lower": "brutal",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "A",
+     "gloss": "残酷的",
+     "context": "\"It's pretty brutal, but it's pretty quick,\" Hobaiter notes."
+    },
+    {
+     "index": 4,
+     "word": "evolution",
+     "lower": "evolution",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "演变，进化",
+     "context": "This finding carries profound implications for our understanding of human evolution."
+    },
+    {
+     "index": 5,
+     "word": "includes",
+     "lower": "includes",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "包含",
+     "context": "The genus Australopithecus, which flourished between four and two million years ago and includes the famous fossil Lucy, had a body size similar to these baboons."
+    },
+    {
+     "index": 6,
+     "word": "exhibits",
+     "lower": "exhibits",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "显示；陈列，展览",
+     "context": "A 2.8-million-year-old skull known as the Taung child, belonging to the species Australopithecus africanus, exhibits puncture and scratch marks that some researchers argue were likely made by a raptor."
+    },
+    {
+     "index": 7,
+     "word": "predators",
+     "lower": "predators",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "N",
+     "gloss": "",
+     "context": "Guarding against aerial predators may have encouraged the formation of tighter social groups, particularly to protect younger and more vulnerable individuals."
+    },
+    {
+     "index": 8,
+     "word": "development",
+     "lower": "development",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "发展；开发；生长",
+     "context": "It may also have driven the development of sophisticated vocal alarm systems."
+    },
+    {
+     "index": 9,
+     "word": "predator",
+     "lower": "predator",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "Modern primates use distinct sounds or combinations of sounds to warn of different threats—one call for a predator on the ground, another for one in the sky."
+    },
+    {
+     "index": 10,
+     "word": "regarded",
+     "lower": "regarded",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "把…看作；尊敬",
+     "context": "This vocal complexity is widely regarded as a possible precursor to language itself."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Science News",
+  "url": "https://www.sciencenews.org/article/eagles-prey-adult-baboon-human-ancestor",
+  "long_sentences": [
+   {
+    "en": "The eagles stab their talons “straight through the eye, straight through the brain, and that’s a very effective control and kill.” The birds may also drag the baboons off the cliffs, a strategy that golden eagles use to hunt large mountain goats and sheep in the Alps.",
+    "words": 47
+   },
+   {
+    "en": "That’s twice the size of the largest primates previously known to be preyed upon by a raptor species and on par with some early human ancestors, researchers report November 18 in the American Journal of Biological Anthropology .",
+    "words": 38
+   },
+   {
+    "en": "While the punctures could come from something other than an eagle’s talon, such as a bite or a bullet, the clean circular holes in the skulls match similar damage to smaller monkeys hunted by eagles, Hobaiter says.",
+    "words": 37
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-03T01:18:53",
+ "difficulty": {
+  "score": 84,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 315,
+    "asl": 12.1,
+    "flesch": 69.4,
+    "fkgl": 6.6,
+    "long_sent": 0.0,
+    "beyond": 0.089,
+    "in_band": true,
+    "score": 94
+   },
+   {
+    "type": "passage_listening",
+    "words": 340,
+    "asl": 21.2,
+    "flesch": 46.4,
+    "fkgl": 12.1,
+    "long_sent": 0.125,
+    "beyond": 0.103,
+    "in_band": false,
+    "score": 64
+   },
+   {
+    "type": "reading",
+    "words": 476,
+    "asl": 21.6,
+    "flesch": 38.2,
+    "fkgl": 13.3,
+    "long_sent": 0.136,
+    "beyond": 0.101,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "banked_cloze",
+    "words": 287,
+    "asl": 20.5,
+    "flesch": 43.9,
+    "fkgl": 12.2,
+    "long_sent": 0.071,
+    "beyond": 0.087,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 84（接近六级），与六级区间有偏差。"
+}
