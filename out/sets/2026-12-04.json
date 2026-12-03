@@ -1,0 +1,520 @@
+{
+ "id": "2026-12-04",
+ "date": "2026-12-04",
+ "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 770,
+  "sentences": 36,
+  "avg_sentence_len": 21.4,
+  "flesch_ease": 54.6,
+  "flesch_grade": 11.0,
+  "hard_word_ratio": 0.11,
+  "long_sent_ratio": 0.194,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A graduate student discusses with a professor the possibility of studying neuron development in cephalopods after hatching.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Professor, I've been reading about how some animals, like cephalopods, continue growing their brains after they hatch. I'm wondering if I could focus my thesis on that."
+    },
+    {
+     "sp": "M",
+     "en": "That's an ambitious topic. What specifically interests you about post-hatching brain growth?"
+    },
+    {
+     "sp": "W",
+     "en": "Well, in most vertebrates, new neurons are produced inside the brain. But recent studies suggest that in squid, the new cells might come from outside. I'd like to explore whether that's true for other cephalopods."
+    },
+    {
+     "sp": "M",
+     "en": "I see. That would require a solid background in developmental neuroscience. Have you taken the advanced course on neural stem cells?"
+    },
+    {
+     "sp": "W",
+     "en": "Not yet, but I plan to take it next semester. I've also volunteered in a lab that works with zebrafish, so I have some hands-on experience with cell tracking."
+    },
+    {
+     "sp": "M",
+     "en": "Good. But you should be aware that cephalopod research is logistically challenging. They need special seawater facilities, and ethical approval can be complicated."
+    },
+    {
+     "sp": "W",
+     "en": "I know. That's why I was thinking of collaborating with the marine biology station. They already have the equipment and expertise."
+    },
+    {
+     "sp": "M",
+     "en": "That could work. If you can secure a co-supervisor there, I'd be willing to supervise the theoretical side. You'll need to write a detailed proposal by the end of the month."
+    },
+    {
+     "sp": "W",
+     "en": "Thank you! I'll start drafting it right away. Should I include a timeline for the experiments?"
+    },
+    {
+     "sp": "M",
+     "en": "Yes, and also a budget estimate for the seawater system and any staining reagents you might need. Be realistic—don't underestimate the costs."
+    },
+    {
+     "sp": "W",
+     "en": "I'll keep that in mind. I'm really excited about this opportunity. It feels like a chance to contribute something new to the field."
+    },
+    {
+     "sp": "M",
+     "en": "That enthusiasm is important, but remember that research often moves slowly. You might spend months just getting the techniques to work. Patience is key."
+    },
+    {
+     "sp": "W",
+     "en": "I understand. I'm prepared for the challenges. I'll email you the draft as soon as it's ready."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the main purpose of the conversation?",
+     "options": [
+      "To compare brain development in vertebrates and cephalopods.",
+      "To discuss the student's thesis topic and supervision plan.",
+      "To apply for funding for a marine biology project.",
+      "To request a recommendation for a lab position."
+     ],
+     "answer": 1,
+     "explain": "对话围绕学生提出以头足类动物孵化后脑生长为论文方向，教授询问背景并同意指导，最终要求提交计划书，故 A 正确。B 项是讨论中提到的背景信息，非主旨；C 项未提及申请经费；D 项未要求推荐信。",
+     "evidence": "If you can secure a co-supervisor there, I'd be willing to supervise the theoretical side. You'll need to write a detailed proposal by the end of the month."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the student mention as relevant experience?",
+     "options": [
+      "Teaching a course on neuroscience.",
+      "Publishing a paper on squid brains.",
+      "Working with zebrafish in a lab.",
+      "Designing seawater systems."
+     ],
+     "answer": 2,
+     "explain": "学生明确说曾在斑马鱼实验室做志愿者，有细胞追踪的动手经验，故 A 正确。B 项未提及已发表论文；C 项与教学无关；D 项是教授提醒的成本项，非学生经验。",
+     "evidence": "I've also volunteered in a lab that works with zebrafish, so I have some hands-on experience with cell tracking."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the professor's attitude toward the project?",
+     "options": [
+      "Supportive but cautious about practical difficulties.",
+      "Doubtful that the topic is worth pursuing.",
+      "Enthusiastic and ready to provide all equipment.",
+      "Indifferent to the student's research interests."
+     ],
+     "answer": 0,
+     "explain": "教授同意指导但强调设施、伦理、成本和耐心等挑战，可见支持中有谨慎，故 A 正确。B 项与同意指导矛盾；C 项教授未承诺提供设备；D 项教授积极回应，非漠不关心。",
+     "evidence": "That enthusiasm is important, but remember that research often moves slowly. You might spend months just getting the techniques to work. Patience is key."
+    },
+    {
+     "id": "l1_4",
+     "stem": "How does the student feel about the research opportunity?",
+     "options": [
+      "Excited but aware of the challenges.",
+      "Confident that results will come quickly.",
+      "Worried about the professor's strictness.",
+      "Disappointed by the lack of equipment."
+     ],
+     "answer": 0,
+     "explain": "学生说“非常兴奋”“感觉能贡献新东西”，同时表示“准备好面对挑战”，故 A 正确。B 项与教授提醒的缓慢进程矛盾；C 项未表现担忧；D 项学生已提出与海洋站合作解决设备问题。",
+     "evidence": "I'm really excited about this opportunity. It feels like a chance to contribute something new to the field."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Scientists have long assumed that new brain cells are generated inside the brain itself, as is the case in most vertebrates. However, a recent study on baby squid has challenged this assumption. Researchers at Johns Hopkins University and Harvard University discovered that in hummingbird bobtail squid, large numbers of new neurons originate from a pair of organs located between the eyes and the brain. These organs, called anterior chamber organs, or ACOs, were described anatomically some seventy years ago, but their function remained unknown until now. The research team bathed newly hatched squid in a chemical that marks dividing cells. To their surprise, they found almost no dividing cells inside the brain, yet tagged cells appeared there days later. This suggested that the neurons had been born elsewhere and then migrated into the brain. By tracking the tagged cells, the scientists identified two streams of neurons flowing from the ACOs into different brain regions. Removing parts of the ACOs confirmed that the front portion supplies the central brain, while the back portion supplies the optic lobe, the brain's visual processing center. This finding is significant because it upends the expectation that post-hatching brain growth in cephalopods would follow the vertebrate pattern. An independent expert noted that previous research on octopus embryos had shown neurons born outside the brain, but those neurons stopped being produced before hatching. The new study suggests that cephalopods may continue to produce neurons outside the brain even after they hatch. Such a mechanism could have implications for medicine. Building a large brain needs producing huge numbers of neurons and guiding each to the right place, which are the same challenges scientists face when trying to repair an injured human brain. Although any medical application is likely years away, the discovery opens a new avenue for understanding how complex brains develop."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A study revealing that baby squid grow brain cells outside the brain.",
+      "The anatomical structure of the anterior chamber organs in squid.",
+      "Comparisons of brain development between squid and humans.",
+      "The potential medical applications of cephalopod research."
+     ],
+     "answer": 0,
+     "explain": "短文首句引出传统假设，随后重点介绍一项发现鱿鱼新神经元来自脑外器官的研究，并说明其意义，故 A 正确。B 项只是细节；C 项文中未系统比较；D 项只是结尾提到的长远可能，非主旨。",
+     "evidence": "However, a recent study on baby squid has challenged this assumption. Researchers at Johns Hopkins University and Harvard University discovered that in hummingbird bobtail squid, large numbers of new neurons originate from a pair of organs located between the eyes and the brain."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What did the tagging experiment reveal?",
+     "options": [
+      "Tagged cells appeared in the brain days after hatching.",
+      "Dividing cells were abundant inside the brain.",
+      "The ACOs stopped producing neurons after hatching.",
+      "Neurons migrated from the brain to the ACOs."
+     ],
+     "answer": 0,
+     "explain": "文中说标记分裂细胞后，脑内几乎无分裂细胞，但数天后标记细胞出现在脑中，故 A 正确。B 项与原文相反；C 项未提及停止产生；D 项方向颠倒，是 ACO 到脑。",
+     "evidence": "To their surprise, they found almost no dividing cells inside the brain, yet tagged cells appeared there days later."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What does the independent expert imply about the new study?",
+     "options": [
+      "It revises the previous understanding of post-hatching neuron production.",
+      "It proves that octopus embryos produce neurons outside the brain.",
+      "It shows that medical applications are immediately available.",
+      "It confirms that vertebrates also produce neurons outside the brain."
+     ],
+     "answer": 0,
+     "explain": "专家指出此前认为孵化后神经元来自脑内，新研究却表明头足类孵化后可能继续在脑外产生神经元，改变了原有认识，故 A 正确。B 项是先前研究已发现，非新研究证明；C 项文中明确说医学应用尚需多年；D 项文中未提及脊椎动物脑外产生神经元。",
+     "evidence": "The new study suggests that cephalopods may continue to produce neurons outside the brain even after they hatch."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Squid Study Challenges Assumptions About Brain Cell Origins",
+   "passage": "Cephalopods, including squid, octopuses and cuttlefish, evolved large brains independently of vertebrates, the group that includes humans. Much of their brain growth occurs after hatching, a period when new neurons must be produced in large numbers. Until recently, scientists assumed that these new cells were generated inside the brain, following the pattern observed in vertebrates. A new study on baby squid, however, has overturned this expectation by showing that the neurons arise from organs located outside the brain.\n\nThe research team, led by scientists at Johns Hopkins University and Harvard University, studied the hummingbird bobtail squid. To track cell division, they bathed newly hatched squid in a chemical that marks dividing cells. They found almost no dividing cells inside the brain, yet tagged cells appeared there days later. This was an early indication that the neurons had been born elsewhere. Further tagging revealed two streams of neurons flowing from a pair of organs called the anterior chamber organs (ACOs), located near the optic lobe, the brain's visual processing center. Although the anatomy of these organs had been described some seventy years earlier, their function remained unknown.\n\nTo confirm the ACOs as the source, the researchers removed small parts from each organ. Removing the front of an ACO reduced the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe. Transplanting ACO tissue produced the same pattern: front portions sent cells to the central brain and back portions sent them to the optic lobe. These results suggest that the young squid brain relies on the two ACOs for its new neurons, with each organ feeding specific brain regions like a set of sink taps.\n\nThe finding upends the expectation that post-hatching neuron production in cephalopods would mirror the vertebrate pattern. An independent expert, Maxence Lanoizelet, noted that his earlier research on octopus embryos had shown neurons born outside the brain, but those neurons stopped being produced before hatching. Scientists therefore expected that after hatching, new neurons would come from inside the brain. The new squid findings instead suggest that cephalopods may keep making neurons outside the brain even after they hatch, which changes the picture in an important way.\n\nIn theory, this line of study could eventually matter for medicine. Building a large brain means producing huge numbers of neurons, giving each the right identity and guiding it to the right place. Scientists could face these same problems when attempting to repair an injured human brain. If cephalopods have innovated new solutions, researchers might eventually adapt some of them to repair damaged regions of the human brain. However, any potential medical benefit is likely years away, and the immediate value of the study lies in deepening our understanding of how complex brains develop.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main idea of the passage?",
+     "options": [
+      "Researchers have located the visual center in the squid brain.",
+      "A study finds baby squid make new brain cells outside the brain.",
+      "Cephalopods and vertebrates share a common brain growth pattern.",
+      "Medical uses of squid research are already within reach."
+     ],
+     "answer": 1,
+     "explain": "正确项依据首段核心发现：幼鱿鱼新神经元来自脑外器官。A项将文中视叶细节误作主旨；C项与原文头足类独立演化且模式不同相反；D项与结尾“years away”矛盾。",
+     "evidence": "A new study on baby squid, however, has overturned this expectation by showing that the neurons arise from organs located outside the brain.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did researchers observe after bathing hatchlings in the chemical?",
+     "options": [
+      "The chemical stopped neurons from migrating into the brain.",
+      "Dividing cells were concentrated in the central brain right after hatching.",
+      "Almost no dividing cells were in the brain, but tagged cells appeared later.",
+      "Tagged cells were found only in the ACOs and never reached the brain."
+     ],
+     "answer": 2,
+     "explain": "正确项依据原文：脑内几乎无分裂细胞，但数天后标记细胞出现在脑内。A项化学物质只标记不阻止，属偷换概念；B项与原文相反；D项与标记细胞后来出现在脑内矛盾。",
+     "evidence": "They found almost no dividing cells inside the brain, yet tagged cells appeared there days later.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What did the removal experiments show about the ACOs?",
+     "options": [
+      "The ACOs produce neurons only before the squid hatches.",
+      "The whole organ supplies neurons evenly to every brain region.",
+      "Removing the ACOs increased new cell production in the brain.",
+      "The front part feeds the central brain and the back the optic lobe."
+     ],
+     "answer": 3,
+     "explain": "正确项依据原文：移除ACO前部减少中央脑新细胞，移除后部切断视叶供应。A项与孵化后仍产生神经元矛盾；B项与器官分区供应的实验相反；C项移除是减少而非增加，属因果倒置。",
+     "evidence": "Removing the front of an ACO reduced the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the significance of the study?",
+     "options": [
+      "Cephalopods may keep producing neurons outside the brain after hatching.",
+      "Octopus embryos produce neurons outside the brain until hatching.",
+      "Human brains can already be repaired using squid neurons.",
+      "Vertebrates produce new neurons outside the brain after hatching."
+     ],
+     "answer": 0,
+     "explain": "正确项依据原文：新发现表明头足类孵化后可能继续在脑外产生神经元。B项是先前研究已知事实，非本研究推断；C项与“years away”矛盾，属过度推断；D项文中未提及脊椎动物脑外产生神经元。",
+     "evidence": "The new squid findings instead suggest that cephalopods may keep making neurons outside the brain even after they hatch, which changes the picture in an important way.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"upends\" in the passage is closest in meaning to ______.",
+     "options": [
+      "overturns",
+      "supports",
+      "complicates",
+      "delays"
+     ],
+     "answer": 0,
+     "explain": "正确项依据语境：upends指发现推翻了原有预期，与overturns同义。B项“支持”与语境相反；C项“使复杂化”方向不符；D项“延迟”属无关信息。",
+     "evidence": "The finding upends the expectation that post-hatching neuron production in cephalopods would mirror the vertebrate pattern.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Although the anatomy of these organs had been described some seventy years earlier, their [1] remained unknown. To confirm the ACOs as the source, the researchers removed small parts from each organ. Removing the front of an ACO [2] the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe. Transplanting ACO tissue [3] the same pattern: front portions sent cells to the central brain and back portions sent them to the optic lobe. These results suggest that the young squid brain relies on the two ACOs for its new neurons, with each organ feeding specific brain regions like a set of sink taps.\n\nThe finding upends the [4] that post-hatching neuron production in cephalopods would mirror the [5] pattern. An independent expert, Maxence Lanoizelet, noted that his earlier research on octopus embryos had shown neurons born outside the brain, but those neurons stopped being produced before hatching. Scientists therefore expected that after hatching, new neurons would come from inside the brain. The new squid findings instead suggest that cephalopods may keep making neurons outside the brain even after they hatch, which changes the picture in an important way.\n\nIn theory, this line of study could eventually matter for [6]. Building a large brain means producing huge numbers of neurons, giving each the right [7] and guiding it to the right place. Scientists could face these same problems when attempting to repair an injured human brain. If cephalopods have [8] new solutions, researchers might eventually adapt some of them to repair damaged regions of the human brain.\n\nHowever, any [9] medical benefit is likely years away, and the [10] value of the study lies in deepening our understanding of how complex brains develop.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "bestow"
+    },
+    {
+     "label": "B",
+     "word": "expectation"
+    },
+    {
+     "label": "C",
+     "word": "function"
+    },
+    {
+     "label": "D",
+     "word": "identity"
+    },
+    {
+     "label": "E",
+     "word": "immediate"
+    },
+    {
+     "label": "F",
+     "word": "innovated"
+    },
+    {
+     "label": "G",
+     "word": "maintenance"
+    },
+    {
+     "label": "H",
+     "word": "medicine"
+    },
+    {
+     "label": "I",
+     "word": "overpass"
+    },
+    {
+     "label": "J",
+     "word": "potential"
+    },
+    {
+     "label": "K",
+     "word": "produced"
+    },
+    {
+     "label": "L",
+     "word": "reduced"
+    },
+    {
+     "label": "M",
+     "word": "regenerate"
+    },
+    {
+     "label": "N",
+     "word": "thresh"
+    },
+    {
+     "label": "O",
+     "word": "vertebrate"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "function",
+     "lower": "function",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "& n 功能，运行",
+     "context": "Although the anatomy of these organs had been described some seventy years earlier, their function remained unknown."
+    },
+    {
+     "index": 2,
+     "word": "reduced",
+     "lower": "reduced",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "减少",
+     "context": "Removing the front of an ACO reduced the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe."
+    },
+    {
+     "index": 3,
+     "word": "produced",
+     "lower": "produced",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "K",
+     "gloss": "生产；产生；展现",
+     "context": "Transplanting ACO tissue produced the same pattern: front portions sent cells to the central brain and back portions sent them to the optic lobe."
+    },
+    {
+     "index": 4,
+     "word": "expectation",
+     "lower": "expectation",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "期望",
+     "context": "The finding upends the expectation that post-hatching neuron production in cephalopods would mirror the [5] pattern."
+    },
+    {
+     "index": 5,
+     "word": "vertebrate",
+     "lower": "vertebrate",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "The finding upends the [4] that post-hatching neuron production in cephalopods would mirror the vertebrate pattern."
+    },
+    {
+     "index": 6,
+     "word": "medicine",
+     "lower": "medicine",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "内服药；医学",
+     "context": "In theory, this line of study could eventually matter for medicine."
+    },
+    {
+     "index": 7,
+     "word": "identity",
+     "lower": "identity",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "身份",
+     "context": "Building a large brain means producing huge numbers of neurons, giving each the right identity and guiding it to the right place."
+    },
+    {
+     "index": 8,
+     "word": "innovated",
+     "lower": "innovated",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "创新，革新",
+     "context": "If cephalopods have innovated new solutions, researchers might eventually adapt some of them to repair damaged regions of the human brain."
+    },
+    {
+     "index": 9,
+     "word": "potential",
+     "lower": "potential",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "潜力；adj 有可能的；潜在的",
+     "context": "However, any potential medical benefit is likely years away, and the [10] value of the study lies in deepening our understanding of how complex brains develop."
+    },
+    {
+     "index": 10,
+     "word": "immediate",
+     "lower": "immediate",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "立即的；直接的",
+     "context": "However, any [9] medical benefit is likely years away, and the immediate value of the study lies in deepening our understanding of how complex brains develop."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
+  "long_sentences": [
+   {
+    "en": "\"We demonstrate, for the first time, that the large number of new neurons … arises from a collection of organs positioned outside of the brain,\" study co-author Loyal Goff , a neuroscientist at Johns Hopkins University School of Medicine, told Live Science in an email.",
+    "words": 45
+   },
+   {
+    "en": "\"I think it was most surprising at first because this [the brain] is simply where we expected to find them based on the decades of work that had been performed in other large brain species,\" such as vertebrates, Goff said.",
+    "words": 40
+   },
+   {
+    "en": "\"Before this study, post-hatching brain growth was known to be significant, but the field lacked a clearly identified structure that could help explain how this growth occurs.\" In theory, this line of study could eventually matter for medicine.",
+    "words": 38
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-04T05:23:44",
+ "difficulty": {
+  "score": 85,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 302,
+    "asl": 10.1,
+    "flesch": 63.6,
+    "fkgl": 6.9,
+    "long_sent": 0.0,
+    "beyond": 0.106,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "passage_listening",
+    "words": 304,
+    "asl": 20.3,
+    "flesch": 48.5,
+    "fkgl": 11.5,
+    "long_sent": 0.133,
+    "beyond": 0.115,
+    "in_band": false,
+    "score": 64
+   },
+   {
+    "type": "reading",
+    "words": 465,
+    "asl": 20.2,
+    "flesch": 50.8,
+    "fkgl": 11.2,
+    "long_sent": 0.087,
+    "beyond": 0.116,
+    "in_band": true,
+    "score": 96
+   },
+   {
+    "type": "banked_cloze",
+    "words": 296,
+    "asl": 21.1,
+    "flesch": 51.3,
+    "fkgl": 11.4,
+    "long_sent": 0.143,
+    "beyond": 0.108,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 85（接近六级），与六级区间有偏差。"
+}

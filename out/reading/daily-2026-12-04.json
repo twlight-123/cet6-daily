@@ -1,0 +1,55 @@
+{
+ "id": "daily-2026-12-04",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-04",
+ "source_label": "每日一文 · Live Science",
+ "title_en": "The brain cells of baby squid grow in an unexpected place, study finds",
+ "title_zh": "",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "Cephalopods , such as squid , octopuses and cuttlefish, evolved large brains independently of vertebrates, meaning animals with backbones, including humans. And much of cephalopods' brain growth happens after hatching.",
+   "zh": "头足类动物（如鱿鱼、章鱼和乌贼）的大脑独立于脊椎动物（即包括人类在内的有脊椎动物）演化出了较大的规模。而且，头足类动物的大脑发育大部分发生在孵化之后。"
+  },
+  {
+   "en": "\"We demonstrate, for the first time, that the large number of new neurons … arises from a collection of organs positioned outside of the brain,\" study co-author Loyal Goff , a neuroscientist at Johns Hopkins University School of Medicine, told Live Science in an email.",
+   "zh": "“我们首次证明，大量新神经元……来源于位于大脑之外的一组器官，”该研究的合著者、约翰斯·霍普金斯大学医学院神经科学家洛亚尔·戈夫（Loyal Goff）在给《生活科学》的电子邮件中说。"
+  },
+  {
+   "en": "After forming in a pair of organs located between the eyes and brain, these newborn neurons migrate into the brain along two separate routes. This finding, published Thursday (Dec. 3) in the journal Science , upends the expectation that these neurons would be made inside the brain, as they are in vertebrates.",
+   "zh": "这些新生神经元在一对位于眼睛和大脑之间的器官中形成后，沿着两条不同的路径迁移进入大脑。这一发现于周四（12月3日）发表在《科学》杂志上，颠覆了人们此前的预期——即这些神经元会像在脊椎动物中那样在大脑内部产生。"
+  },
+  {
+   "en": "The researchers behind the study studied the hummingbird bobtail squid ( Euprymna berryi ), which is bred at the Marine Biological Laboratory in Woods Hole, Massachusetts. To investigate brain-cell growth in the squid, the team bathed hatchlings in a chemical that marks dividing cells.",
+   "zh": "这项研究的研究人员研究了蜂鸟短尾鱿鱼（Euprymna berryi），这种鱿鱼在马萨诸塞州伍兹霍尔的海洋生物实验室繁育。为了研究鱿鱼脑细胞的生长，团队将幼鱿浸泡在一种能标记分裂细胞的化学物质中。"
+  },
+  {
+   "en": "They found almost no dividing cells inside the brain, yet tagged cells appeared there days later. This was an early sign that these neurons had been born outside the brain.",
+   "zh": "他们发现大脑内部几乎没有分裂细胞，但几天后标记细胞却出现在那里。这是这些神经元在大脑外部诞生的早期迹象。"
+  },
+  {
+   "en": "\"I think it was most surprising at first because this [the brain] is simply where we expected to find them based on the decades of work that had been performed in other large brain species,\" such as vertebrates, Goff said.",
+   "zh": "“我认为这最初最令人惊讶，因为根据数十年来在其他大型大脑物种（如脊椎动物）中进行的研究，我们原本就预期会在大脑中找到它们，”戈夫说。"
+  },
+  {
+   "en": "Tagging cells for three days after hatching revealed two streams of neurons flowing from two organs located near the optic lobe, or the brain's visual processing center. The anatomy of these two organs, called the anterior chamber organs (ACOs), was described by scientists some 70 years ago, but their function was unknown, Goff said.",
+   "zh": "在孵化后对细胞进行三天的标记，揭示了从位于视叶（大脑的视觉处理中心）附近的两个器官流出的两股神经元流。戈夫说，这两个器官被称为前房器官（ACOs），其解剖结构在大约70年前就被科学家描述过，但其功能未知。"
+  },
+  {
+   "en": "To confirm the ACOs were the source of the neurons, the researchers removed bits from each organ. Removing the front of an ACO reduced the number of new cells in the central brain on its corresponding side, while removing the back cut the supply to the optic lobe at the back of the head.",
+   "zh": "为了确认ACOs是神经元的来源，研究人员从每个器官上切除了部分组织。切除ACO前部会减少同侧中央大脑中新细胞的数量，而切除后部则切断了向头后部视叶的供应。"
+  },
+  {
+   "en": "The team then tried transplanting ACO tissue into hatchlings, finding the same results: front portions of the ACO sent cells to the central brain and back portions sent them to the optic lobe. Together, the results suggest that the young squid brain relies on the two ACOs for its new neurons. The organs work like a set of sink taps, each feeding its own brain regions.",
+   "zh": "团队随后尝试将ACO组织移植到幼鱿体内，发现了相同的结果：ACO前部将细胞送往中央大脑，后部则将细胞送往视叶。综合来看，结果表明幼鱿大脑依赖这两个ACO来提供新神经元。这些器官就像一组水槽龙头，各自供应其对应的大脑区域。"
+  },
+  {
+   "en": "The ACO \"is not a uniform neurogenic tissue,\" study co-author Jessica Stock , a biologist at Harvard University, told Live Science in an email. Instead, where a stem cell sits inside the organ determines what kind of neuron it gives rise to and where in the brain it ends up, she said.",
+   "zh": "ACO“不是一个均一的神经发生组织，”该研究的合著者、哈佛大学生物学家杰西卡·斯托克（Jessica Stock）在给《生活科学》的电子邮件中说。相反，干细胞在器官内的位置决定了它会产生哪种神经元以及最终到达大脑的哪个位置，她说。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds"
+}
