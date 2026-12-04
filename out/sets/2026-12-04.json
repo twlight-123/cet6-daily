@@ -1,140 +1,132 @@
 {
  "id": "2026-12-04",
  "date": "2026-12-04",
- "title": "The brain cells of baby squid grow in an unexpected place, study finds",
+ "title": "Marco Rubio says Russia-Ukraine war could spill into other countries",
  "source": "auto",
  "engine": "llm",
  "topics": [
   "历史人文",
-  "调查研究"
+  "时事新闻"
  ],
  "minutes": 35,
  "measure": {
-  "words": 770,
-  "sentences": 36,
-  "avg_sentence_len": 21.4,
-  "flesch_ease": 54.6,
-  "flesch_grade": 11.0,
-  "hard_word_ratio": 0.11,
-  "long_sent_ratio": 0.194,
+  "words": 486,
+  "sentences": 28,
+  "avg_sentence_len": 17.4,
+  "flesch_ease": 52.7,
+  "flesch_grade": 10.2,
+  "hard_word_ratio": 0.103,
+  "long_sent_ratio": 0.107,
   "level": "六级",
   "in_band": true,
-  "distance": 0.0,
+  "distance": 0.24,
   "issues": [],
-  "score": 100
+  "score": 87
  },
  "sections": [
   {
    "id": "sec_l1",
    "type": "long_conversation",
    "title": "Conversation 1",
-   "scene": "A graduate student discusses with a professor the possibility of studying neuron development in cephalopods after hatching.",
+   "scene": "A graduate student and a career advisor discuss a campus forum on international security and its relevance to career planning.",
    "script": [
     {
      "sp": "W",
-     "en": "Professor, I've been reading about how some animals, like cephalopods, continue growing their brains after they hatch. I'm wondering if I could focus my thesis on that."
+     "en": "Professor Chen, I attended the campus forum on international security last night. The speaker kept stressing that regional conflicts can spill over into unexpected areas. I found it fascinating but also a bit unsettling."
     },
     {
      "sp": "M",
-     "en": "That's an ambitious topic. What specifically interests you about post-hatching brain growth?"
+     "en": "I’m glad you went, Li. That forum was organized by the career center and the political science department. The idea was to help students see how global risks might shape their future workplaces, not to scare anyone."
     },
     {
      "sp": "W",
-     "en": "Well, in most vertebrates, new neurons are produced inside the brain. But recent studies suggest that in squid, the new cells might come from outside. I'd like to explore whether that's true for other cephalopods."
+     "en": "I see. But honestly, I went because I’m considering an internship with an international NGO. Now I’m wondering whether it’s wise to enter such an unpredictable field."
     },
     {
      "sp": "M",
-     "en": "I see. That would require a solid background in developmental neuroscience. Have you taken the advanced course on neural stem cells?"
+     "en": "That’s a reasonable concern. But remember, unpredictability is exactly why organizations need well-trained analysts and communicators. The speaker wasn’t suggesting we avoid the field; he was urging us to prepare for complexity."
     },
     {
      "sp": "W",
-     "en": "Not yet, but I plan to take it next semester. I've also volunteered in a lab that works with zebrafish, so I have some hands-on experience with cell tracking."
+     "en": "So you mean the forum was more about building awareness than predicting doom?"
     },
     {
      "sp": "M",
-     "en": "Good. But you should be aware that cephalopod research is logistically challenging. They need special seawater facilities, and ethical approval can be complicated."
+     "en": "Exactly. The career center will post a summary and a list of related courses on its website by Friday. I’d encourage you to read it before your internship interview. It might help you frame your answers more confidently."
     },
     {
      "sp": "W",
-     "en": "I know. That's why I was thinking of collaborating with the marine biology station. They already have the equipment and expertise."
+     "en": "That sounds practical. But I’m also worried that my background in environmental science might not fit an NGO focused on security issues."
     },
     {
      "sp": "M",
-     "en": "That could work. If you can secure a co-supervisor there, I'd be willing to supervise the theoretical side. You'll need to write a detailed proposal by the end of the month."
+     "en": "Actually, many NGOs now look for people who understand climate and resource pressures. Your background could be an asset, not a drawback. The key is to show how your knowledge connects to their mission."
     },
     {
      "sp": "W",
-     "en": "Thank you! I'll start drafting it right away. Should I include a timeline for the experiments?"
+     "en": "That’s reassuring. I’ll review the summary and maybe schedule a mock interview with the career center."
     },
     {
      "sp": "M",
-     "en": "Yes, and also a budget estimate for the seawater system and any staining reagents you might need. Be realistic—don't underestimate the costs."
+     "en": "Good plan. And if you want, I can introduce you to a former student who now works for an international relief organization. She often mentors applicants."
     },
     {
      "sp": "W",
-     "en": "I'll keep that in mind. I'm really excited about this opportunity. It feels like a chance to contribute something new to the field."
-    },
-    {
-     "sp": "M",
-     "en": "That enthusiasm is important, but remember that research often moves slowly. You might spend months just getting the techniques to work. Patience is key."
-    },
-    {
-     "sp": "W",
-     "en": "I understand. I'm prepared for the challenges. I'll email you the draft as soon as it's ready."
+     "en": "I’d appreciate that very much. Thank you, Professor Chen."
     }
    ],
    "questions": [
     {
      "id": "l1_1",
-     "stem": "What is the main purpose of the conversation?",
+     "stem": "What is the conversation mainly about?",
      "options": [
-      "To compare brain development in vertebrates and cephalopods.",
-      "To discuss the student's thesis topic and supervision plan.",
-      "To apply for funding for a marine biology project.",
-      "To request a recommendation for a lab position."
+      "The schedule of upcoming international security courses",
+      "The impact of a campus forum on the woman’s career thinking",
+      "The professor’s research on regional conflicts",
+      "The woman’s decision to abandon an NGO internship"
      ],
      "answer": 1,
-     "explain": "对话围绕学生提出以头足类动物孵化后脑生长为论文方向，教授询问背景并同意指导，最终要求提交计划书，故 A 正确。B 项是讨论中提到的背景信息，非主旨；C 项未提及申请经费；D 项未要求推荐信。",
-     "evidence": "If you can secure a co-supervisor there, I'd be willing to supervise the theoretical side. You'll need to write a detailed proposal by the end of the month."
+     "explain": "对话围绕女生参加安全论坛后对职业选择的思考展开，教授给予建议。B 项课程安排只是细节；C 项教授研究未提及；D 项女生并未放弃实习，只是犹豫。",
+     "evidence": "I attended the campus forum on international security last night. The speaker kept stressing that regional conflicts can spill over into unexpected areas."
     },
     {
      "id": "l1_2",
-     "stem": "What does the student mention as relevant experience?",
+     "stem": "Why was the forum organized according to the man?",
      "options": [
-      "Teaching a course on neuroscience.",
-      "Publishing a paper on squid brains.",
-      "Working with zebrafish in a lab.",
-      "Designing seawater systems."
+      "To warn students against working in conflict zones",
+      "To recruit students for a political science research project",
+      "To help students understand how global risks affect careers",
+      "To promote internships at international NGOs"
      ],
      "answer": 2,
-     "explain": "学生明确说曾在斑马鱼实验室做志愿者，有细胞追踪的动手经验，故 A 正确。B 项未提及已发表论文；C 项与教学无关；D 项是教授提醒的成本项，非学生经验。",
-     "evidence": "I've also volunteered in a lab that works with zebrafish, so I have some hands-on experience with cell tracking."
+     "explain": "男士明确说论坛旨在帮助学生认识全球风险对未来职场的影响。B 项招募研究项目无依据；C 项“警告不要去冲突区”过度推断；D 项推广实习并非论坛目的。",
+     "evidence": "The idea was to help students see how global risks might shape their future workplaces, not to scare anyone."
     },
     {
      "id": "l1_3",
-     "stem": "What can be inferred about the professor's attitude toward the project?",
+     "stem": "What can be inferred about the woman’s attitude toward the internship?",
      "options": [
-      "Supportive but cautious about practical difficulties.",
-      "Doubtful that the topic is worth pursuing.",
-      "Enthusiastic and ready to provide all equipment.",
-      "Indifferent to the student's research interests."
+      "She is hesitant but willing to prepare more thoroughly",
+      "She has firmly decided to reject the opportunity",
+      "She believes her major is irrelevant to the NGO",
+      "She thinks the forum was a waste of time"
      ],
      "answer": 0,
-     "explain": "教授同意指导但强调设施、伦理、成本和耐心等挑战，可见支持中有谨慎，故 A 正确。B 项与同意指导矛盾；C 项教授未承诺提供设备；D 项教授积极回应，非漠不关心。",
-     "evidence": "That enthusiasm is important, but remember that research often moves slowly. You might spend months just getting the techniques to work. Patience is key."
+     "explain": "女生表示担忧但愿意看摘要、参加模拟面试，说明她犹豫却愿准备。B 项“坚决拒绝”与原文相反；C 项她担心专业不匹配，但教授说可成为优势；D 项她认为论坛有趣而非浪费。",
+     "evidence": "I’ll review the summary and maybe schedule a mock interview with the career center."
     },
     {
      "id": "l1_4",
-     "stem": "How does the student feel about the research opportunity?",
+     "stem": "What is the man’s attitude toward the woman’s concerns?",
      "options": [
-      "Excited but aware of the challenges.",
-      "Confident that results will come quickly.",
-      "Worried about the professor's strictness.",
-      "Disappointed by the lack of equipment."
+      "Supportive and encouraging",
+      "Dismissive and impatient",
+      "Cautious but indifferent",
+      "Critical of her major choice"
      ],
      "answer": 0,
-     "explain": "学生说“非常兴奋”“感觉能贡献新东西”，同时表示“准备好面对挑战”，故 A 正确。B 项与教授提醒的缓慢进程矛盾；C 项未表现担忧；D 项学生已提出与海洋站合作解决设备问题。",
-     "evidence": "I'm really excited about this opportunity. It feels like a chance to contribute something new to the field."
+     "explain": "男士耐心解释并主动提供资源和人脉，态度支持鼓励。B 项“不耐烦”无依据；C 项“漠不关心”与主动帮助矛盾；D 项他肯定其专业背景，并非批评。",
+     "evidence": "Your background could be an asset, not a drawback."
     }
    ]
   },
@@ -146,129 +138,132 @@
    "script": [
     {
      "sp": "N",
-     "en": "Scientists have long assumed that new brain cells are generated inside the brain itself, as is the case in most vertebrates. However, a recent study on baby squid has challenged this assumption. Researchers at Johns Hopkins University and Harvard University discovered that in hummingbird bobtail squid, large numbers of new neurons originate from a pair of organs located between the eyes and the brain. These organs, called anterior chamber organs, or ACOs, were described anatomically some seventy years ago, but their function remained unknown until now. The research team bathed newly hatched squid in a chemical that marks dividing cells. To their surprise, they found almost no dividing cells inside the brain, yet tagged cells appeared there days later. This suggested that the neurons had been born elsewhere and then migrated into the brain. By tracking the tagged cells, the scientists identified two streams of neurons flowing from the ACOs into different brain regions. Removing parts of the ACOs confirmed that the front portion supplies the central brain, while the back portion supplies the optic lobe, the brain's visual processing center. This finding is significant because it upends the expectation that post-hatching brain growth in cephalopods would follow the vertebrate pattern. An independent expert noted that previous research on octopus embryos had shown neurons born outside the brain, but those neurons stopped being produced before hatching. The new study suggests that cephalopods may continue to produce neurons outside the brain even after they hatch. Such a mechanism could have implications for medicine. Building a large brain needs producing huge numbers of neurons and guiding each to the right place, which are the same challenges scientists face when trying to repair an injured human brain. Although any medical application is likely years away, the discovery opens a new avenue for understanding how complex brains develop."
+     "en": "In recent years, analysts have increasingly warned that regional conflicts may not remain confined to their original borders. The war in Ukraine has become a case study in how modern warfare can generate risks that reach far beyond the battlefield. Sabotage, arson, and even attempted assassination have been reported across Europe, prompting NATO members to reconsider their defensive posture. Eastern flank countries argue that waiting for threats to arrive is no longer enough; they want the alliance to anticipate and neutralize dangers before they cross into allied territory. This shift in thinking reflects a broader recognition that security is interconnected. A missile fired in one country’s airspace can crash into another’s farmland, as happened in Poland. Such incidents blur the line between aggression and accident, making deterrence more complicated. Some officials advocate shooting down incoming drones or missiles while they are still outside the alliance’s borders, arguing that a country has the right to defend itself even before an attack lands. Others caution that such actions could escalate tensions and create new battlegrounds. The debate is not merely military; it is also political and psychological. Public opinion in many NATO countries remains wary of direct involvement, yet citizens expect their governments to protect them from spillover violence. Leaders must therefore balance solidarity with Ukraine against the risk of widening the war. The challenge is to craft a response that is persuasive to allies, credible to adversaries, and acceptable to voters. in the end, the question is whether NATO can move from reactive defense to proactive protection without triggering the very escalation it seeks to prevent. That dilemma will shape security policy for years to come."
     }
    ],
    "questions": [
     {
-     "id": "l2_1",
+     "type": "main",
      "stem": "What is the passage mainly about?",
      "options": [
-      "A study revealing that baby squid grow brain cells outside the brain.",
-      "The anatomical structure of the anterior chamber organs in squid.",
-      "Comparisons of brain development between squid and humans.",
-      "The potential medical applications of cephalopod research."
+      "NATO’s debate over proactive defense against spillover threats",
+      "The historical expansion of NATO’s eastern flank",
+      "The legal justification for intercepting foreign missiles",
+      "Public resistance to increased military spending in Europe"
      ],
      "answer": 0,
-     "explain": "短文首句引出传统假设，随后重点介绍一项发现鱿鱼新神经元来自脑外器官的研究，并说明其意义，故 A 正确。B 项只是细节；C 项文中未系统比较；D 项只是结尾提到的长远可能，非主旨。",
-     "evidence": "However, a recent study on baby squid has challenged this assumption. Researchers at Johns Hopkins University and Harvard University discovered that in hummingbird bobtail squid, large numbers of new neurons originate from a pair of organs located between the eyes and the brain."
+     "explain": "正确项是对全文主旨的同义概括：北约是否应主动防御外溢威胁。B项将东翼国家立场偷换为历史扩张；C项把军事辩论窄化为法律依据；D项军费开支文中未涉及，属无关信息。",
+     "evidence": "in the end, the question is whether NATO can move from reactive defense to proactive protection without triggering the very escalation it seeks to prevent.",
+     "id": "l2_1"
     },
     {
-     "id": "l2_2",
-     "stem": "What did the tagging experiment reveal?",
+     "type": "detail",
+     "stem": "What incident in Poland illustrates the war’s spillover?",
      "options": [
-      "Tagged cells appeared in the brain days after hatching.",
-      "Dividing cells were abundant inside the brain.",
-      "The ACOs stopped producing neurons after hatching.",
-      "Neurons migrated from the brain to the ACOs."
+      "A missile from one country’s airspace crashed into farmland",
+      "Drones attacked a NATO airbase in Polish territory",
+      "Saboteurs destroyed a railway bridge near the border",
+      "An assassination attempt targeted a foreign diplomat"
      ],
      "answer": 0,
-     "explain": "文中说标记分裂细胞后，脑内几乎无分裂细胞，但数天后标记细胞出现在脑中，故 A 正确。B 项与原文相反；C 项未提及停止产生；D 项方向颠倒，是 ACO 到脑。",
-     "evidence": "To their surprise, they found almost no dividing cells inside the brain, yet tagged cells appeared there days later."
+     "explain": "原文明确以波兰事件说明外溢：一国空域的导弹落入另一国农田。B项无人机袭击基地、C项破坏铁路桥、D项暗杀外交官均属张冠李戴，原文仅泛提破坏与暗杀，未涉及这些具体对象。",
+     "evidence": "A missile fired in one country’s airspace can crash into another’s farmland, as happened in Poland.",
+     "id": "l2_2"
     },
     {
-     "id": "l2_3",
-     "stem": "What does the independent expert imply about the new study?",
+     "type": "infer",
+     "stem": "What can be inferred about the proposed shoot-down policy?",
      "options": [
-      "It revises the previous understanding of post-hatching neuron production.",
-      "It proves that octopus embryos produce neurons outside the brain.",
-      "It shows that medical applications are immediately available.",
-      "It confirms that vertebrates also produce neurons outside the brain."
+      "It may deter attacks but risks escalating tensions",
+      "It has been unanimously accepted by NATO members",
+      "It is solely a legal issue with no political impact",
+      "It would eliminate all spillover risks immediately"
      ],
      "answer": 0,
-     "explain": "专家指出此前认为孵化后神经元来自脑内，新研究却表明头足类孵化后可能继续在脑外产生神经元，改变了原有认识，故 A 正确。B 项是先前研究已发现，非新研究证明；C 项文中明确说医学应用尚需多年；D 项文中未提及脊椎动物脑外产生神经元。",
-     "evidence": "The new study suggests that cephalopods may continue to produce neurons outside the brain even after they hatch."
+     "explain": "原文既提支持者主张自卫，也提反对者担心升级，可推断该政策有利有弊。B项“一致接受”与文中分歧矛盾；C项“仅法律问题”过于绝对；D项“立即消除所有风险”绝对化且过度推断。",
+     "evidence": "Others caution that such actions could escalate tensions and create new battlegrounds.",
+     "id": "l2_3"
     }
    ]
   },
   {
    "id": "sec_r",
    "type": "reading",
-   "title": "Squid Study Challenges Assumptions About Brain Cell Origins",
-   "passage": "Cephalopods, including squid, octopuses and cuttlefish, evolved large brains independently of vertebrates, the group that includes humans. Much of their brain growth occurs after hatching, a period when new neurons must be produced in large numbers. Until recently, scientists assumed that these new cells were generated inside the brain, following the pattern observed in vertebrates. A new study on baby squid, however, has overturned this expectation by showing that the neurons arise from organs located outside the brain.\n\nThe research team, led by scientists at Johns Hopkins University and Harvard University, studied the hummingbird bobtail squid. To track cell division, they bathed newly hatched squid in a chemical that marks dividing cells. They found almost no dividing cells inside the brain, yet tagged cells appeared there days later. This was an early indication that the neurons had been born elsewhere. Further tagging revealed two streams of neurons flowing from a pair of organs called the anterior chamber organs (ACOs), located near the optic lobe, the brain's visual processing center. Although the anatomy of these organs had been described some seventy years earlier, their function remained unknown.\n\nTo confirm the ACOs as the source, the researchers removed small parts from each organ. Removing the front of an ACO reduced the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe. Transplanting ACO tissue produced the same pattern: front portions sent cells to the central brain and back portions sent them to the optic lobe. These results suggest that the young squid brain relies on the two ACOs for its new neurons, with each organ feeding specific brain regions like a set of sink taps.\n\nThe finding upends the expectation that post-hatching neuron production in cephalopods would mirror the vertebrate pattern. An independent expert, Maxence Lanoizelet, noted that his earlier research on octopus embryos had shown neurons born outside the brain, but those neurons stopped being produced before hatching. Scientists therefore expected that after hatching, new neurons would come from inside the brain. The new squid findings instead suggest that cephalopods may keep making neurons outside the brain even after they hatch, which changes the picture in an important way.\n\nIn theory, this line of study could eventually matter for medicine. Building a large brain means producing huge numbers of neurons, giving each the right identity and guiding it to the right place. Scientists could face these same problems when attempting to repair an injured human brain. If cephalopods have innovated new solutions, researchers might eventually adapt some of them to repair damaged regions of the human brain. However, any potential medical benefit is likely years away, and the immediate value of the study lies in deepening our understanding of how complex brains develop.",
+   "title": "The Spillover Dilemma: NATO’s Search for a Persuasive Defense",
+   "passage": "When foreign ministers from NATO’s eastern flank gathered in Brussels, they sought a more robust response to a rising tide of sabotage, arson, and even attempted murder that they attribute to the Kremlin. Secretary of State Marco Rubio did not name names, but his warning was unmistakable: a war that is already devastating could metastasize and spread to other places in ways that are almost unimaginable. The meeting thus became a forum for debating how far the alliance should go in anticipating threats rather than merely reacting to them.\n\nFor Poland, the war has already arrived. Three Russian cruise missiles crashed into its territory last month, though Moscow rejected any accusation of involvement. Polish foreign minister Radek Sikorski argued that the alliance needs a persuasive answer and should anticipate how to neutralize threats, not just wait for them. His proposal—to shoot down Russian drones and missiles while they are still in Ukrainian airspace—found an empathetic listener in Rubio, who observed that if a country fires a missile at another, the target has a right to shoot it down. He added that he would do so if he had the capability, and imagined Poland would if it could.\n\nYet the proposal is not without controversy. Finnish foreign minister Elina Valtonen said her country was open to new ideas as long as they did not create new battlegrounds. She stressed that the message was clear: the goal is peace, not escalation, neither in Ukraine nor outside it. This caution reflects a broader anxiety that proactive defense could be interpreted as aggression, thereby widening the conflict rather than containing it.\n\nThe debate is also political and psychological. Public opinion in many NATO countries remains wary of direct involvement, yet citizens expect their governments to shield them from spillover violence. Leaders must therefore balance solidarity with Ukraine against the risk of widening the war. The challenge is to craft a response that is persuasive to allies, credible to adversaries, and acceptable to voters—a trilemma that few policymakers relish.\n\nUkrainian foreign minister Andrii Sybiha made his country’s evergreen pitch: provide Ukraine with sufficient air defense capabilities so that nothing would get through to the rest of Europe. His argument implies that protecting Ukraine’s skies is the most efficient way to protect NATO’s. Whether allies will embrace that logic remains uncertain, but the conversation in Brussels has clearly shifted from whether to intervene to how to prevent the war from metastasizing.\n\nUltimately, the question is whether NATO can move from reactive defense to proactive protection without triggering the very escalation it seeks to prevent. That dilemma will shape security policy for years to come.",
    "source": {
-    "name": "Live Science",
-    "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds"
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries"
    },
    "questions": [
     {
      "type": "main",
-     "stem": "What is the main idea of the passage?",
+     "stem": "What is the passage mainly about?",
      "options": [
-      "Researchers have located the visual center in the squid brain.",
-      "A study finds baby squid make new brain cells outside the brain.",
-      "Cephalopods and vertebrates share a common brain growth pattern.",
-      "Medical uses of squid research are already within reach."
+      "NATO’s debate over proactive defense against spillover threats",
+      "The historical expansion of NATO’s eastern flank",
+      "The legal justification for intercepting foreign missiles",
+      "Public resistance to higher military budgets in Europe"
      ],
-     "answer": 1,
-     "explain": "正确项依据首段核心发现：幼鱿鱼新神经元来自脑外器官。A项将文中视叶细节误作主旨；C项与原文头足类独立演化且模式不同相反；D项与结尾“years away”矛盾。",
-     "evidence": "A new study on baby squid, however, has overturned this expectation by showing that the neurons arise from organs located outside the brain.",
+     "answer": 0,
+     "explain": "文章围绕北约是否应从被动反应转向主动防御以阻止战争外溢展开辩论，A项概括准确。B项东翼扩张历史仅为开头背景；C项法律依据只是文中细节；D项军费开支全文未涉及。",
+     "evidence": "Ultimately, the question is whether NATO can move from reactive defense to proactive protection without triggering the very escalation it seeks to prevent.",
      "id": "r_1"
     },
     {
      "type": "detail",
-     "stem": "What did researchers observe after bathing hatchlings in the chemical?",
+     "stem": "What incident in Poland illustrates the war’s spillover?",
      "options": [
-      "The chemical stopped neurons from migrating into the brain.",
-      "Dividing cells were concentrated in the central brain right after hatching.",
-      "Almost no dividing cells were in the brain, but tagged cells appeared later.",
-      "Tagged cells were found only in the ACOs and never reached the brain."
+      "Saboteurs destroyed a railway bridge",
+      "Drones attacked a NATO airbase",
+      "Russian cruise missiles struck Polish soil",
+      "An assassination attempt targeted a diplomat"
      ],
      "answer": 2,
-     "explain": "正确项依据原文：脑内几乎无分裂细胞，但数天后标记细胞出现在脑内。A项化学物质只标记不阻止，属偷换概念；B项与原文相反；D项与标记细胞后来出现在脑内矛盾。",
-     "evidence": "They found almost no dividing cells inside the brain, yet tagged cells appeared there days later.",
+     "explain": "原文明确提到三枚俄罗斯巡航导弹落入波兰领土，C项为同义改写。A项破坏铁路是泛指行为，非波兰具体事件；B项无人机袭击基地文中未提；D项暗杀外交官属张冠李戴。",
+     "evidence": "Three Russian cruise missiles crashed into its territory last month, though Moscow rejected any accusation of involvement.",
      "id": "r_2"
     },
     {
      "type": "detail",
-     "stem": "What did the removal experiments show about the ACOs?",
+     "stem": "According to the passage, what does Sikorski want NATO to do?",
      "options": [
-      "The ACOs produce neurons only before the squid hatches.",
-      "The whole organ supplies neurons evenly to every brain region.",
-      "Removing the ACOs increased new cell production in the brain.",
-      "The front part feeds the central brain and the back the optic lobe."
+      "Negotiate directly with Moscow over missile incidents",
+      "Wait for threats to enter allied territory",
+      "Avoid any involvement in Ukrainian airspace",
+      "Anticipate and neutralize threats before they arrive"
      ],
      "answer": 3,
-     "explain": "正确项依据原文：移除ACO前部减少中央脑新细胞，移除后部切断视叶供应。A项与孵化后仍产生神经元矛盾；B项与器官分区供应的实验相反；C项移除是减少而非增加，属因果倒置。",
-     "evidence": "Removing the front of an ACO reduced the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe.",
+     "explain": "西科尔斯基主张联盟应预判并化解威胁，而非坐等，D项为同义改写。A项直接谈判文中未提；B项与原文相反；C项他提议在乌领空拦截，并非避免介入。",
+     "evidence": "Polish foreign minister Radek Sikorski argued that the alliance needs a persuasive answer and should anticipate how to neutralize threats, not just wait for them.",
      "id": "r_3"
     },
     {
      "type": "infer",
-     "stem": "What can be inferred about the significance of the study?",
+     "stem": "What can be inferred about Valtonen’s position?",
      "options": [
-      "Cephalopods may keep producing neurons outside the brain after hatching.",
-      "Octopus embryos produce neurons outside the brain until hatching.",
-      "Human brains can already be repaired using squid neurons.",
-      "Vertebrates produce new neurons outside the brain after hatching."
+      "She supports new ideas only if they avoid creating new battlegrounds",
+      "She rejects any form of military assistance to Ukraine",
+      "She believes escalation is inevitable and acceptable",
+      "She wants NATO to shoot down missiles without conditions"
      ],
      "answer": 0,
-     "explain": "正确项依据原文：新发现表明头足类孵化后可能继续在脑外产生神经元。B项是先前研究已知事实，非本研究推断；C项与“years away”矛盾，属过度推断；D项文中未提及脊椎动物脑外产生神经元。",
-     "evidence": "The new squid findings instead suggest that cephalopods may keep making neurons outside the brain even after they hatch, which changes the picture in an important way.",
+     "explain": "瓦尔托宁表示只要不制造新战场就愿意接受新想法，A项为同义改写。B项她并非拒绝一切援助；C项她强调避免升级；D项她主张审慎而非无条件拦截。",
+     "evidence": "Finnish foreign minister Elina Valtonen said her country was open to new ideas as long as they did not create new battlegrounds.",
      "id": "r_4"
     },
     {
      "type": "vocab",
-     "stem": "The word \"upends\" in the passage is closest in meaning to ______.",
+     "stem": "The word “metastasize” in the first paragraph is closest in meaning to ______.",
      "options": [
-      "overturns",
-      "supports",
-      "complicates",
-      "delays"
+      "spread and worsen uncontrollably",
+      "shrink and disappear gradually",
+      "remain confined to one area",
+      "become less dangerous over time"
      ],
      "answer": 0,
-     "explain": "正确项依据语境：upends指发现推翻了原有预期，与overturns同义。B项“支持”与语境相反；C项“使复杂化”方向不符；D项“延迟”属无关信息。",
-     "evidence": "The finding upends the expectation that post-hatching neuron production in cephalopods would mirror the vertebrate pattern.",
+     "explain": "metastasize原指癌细胞转移，此处比喻战争扩散恶化，A项最贴近。B项“缩小消失”相反；C项“局限于一处”相反；D项“危险降低”相反。",
+     "evidence": "a war that is already devastating could metastasize and spread to other places in ways that are almost unimaginable",
      "id": "r_5"
     }
    ]
@@ -278,243 +273,243 @@
    "type": "banked_cloze",
    "title": "选词填空",
    "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
-   "passage": "Although the anatomy of these organs had been described some seventy years earlier, their [1] remained unknown. To confirm the ACOs as the source, the researchers removed small parts from each organ. Removing the front of an ACO [2] the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe. Transplanting ACO tissue [3] the same pattern: front portions sent cells to the central brain and back portions sent them to the optic lobe. These results suggest that the young squid brain relies on the two ACOs for its new neurons, with each organ feeding specific brain regions like a set of sink taps.\n\nThe finding upends the [4] that post-hatching neuron production in cephalopods would mirror the [5] pattern. An independent expert, Maxence Lanoizelet, noted that his earlier research on octopus embryos had shown neurons born outside the brain, but those neurons stopped being produced before hatching. Scientists therefore expected that after hatching, new neurons would come from inside the brain. The new squid findings instead suggest that cephalopods may keep making neurons outside the brain even after they hatch, which changes the picture in an important way.\n\nIn theory, this line of study could eventually matter for [6]. Building a large brain means producing huge numbers of neurons, giving each the right [7] and guiding it to the right place. Scientists could face these same problems when attempting to repair an injured human brain. If cephalopods have [8] new solutions, researchers might eventually adapt some of them to repair damaged regions of the human brain.\n\nHowever, any [9] medical benefit is likely years away, and the [10] value of the study lies in deepening our understanding of how complex brains develop.",
+   "passage": "When foreign ministers from NATO’s eastern flank gathered in Brussels, they sought a more robust response to a rising tide of sabotage, arson, and even [1] murder that they attribute to the Kremlin. Secretary of State Marco Rubio did not name names, but his warning was unmistakable: a war that is already devastating could [2] and spread to other places in ways that are almost unimaginable. The meeting thus became a forum for debating how far the [3] should go in anticipating threats rather than merely reacting to them.\n\nFor Poland, the war has already arrived. Three Russian cruise missiles crashed into its territory last month, though Moscow rejected any accusation of [4]. Polish foreign minister Radek Sikorski argued that the alliance needs a persuasive answer and should anticipate how to [5] threats, not just wait for them. His proposal—to shoot down Russian drones and missiles while they are still in Ukrainian airspace—found an empathetic [6] in Rubio, who observed that if a country fires a missile at another, the target has a right to shoot it down. He added that he would do so if he had the capability, and [7] Poland would if it could.\n\nYet the proposal is not without [8]. Finnish foreign minister Elina Valtonen said her country was open to new ideas as long as they did not create new battlegrounds. She stressed that the message was clear: the goal is peace, not escalation, neither in Ukraine nor outside it. This caution reflects a broader anxiety that [9] defense could be interpreted as aggression, thereby widening the conflict rather than containing it.\n\nThe debate is also political and [10]. Public opinion in many NATO countries remains wary of direct involvement, yet citizens expect their governments to shield them from spillover violence.",
    "bank": [
     {
      "label": "A",
-     "word": "bestow"
+     "word": "alliance"
     },
     {
      "label": "B",
-     "word": "expectation"
+     "word": "astonishment"
     },
     {
      "label": "C",
-     "word": "function"
+     "word": "attempted"
     },
     {
      "label": "D",
-     "word": "identity"
+     "word": "controversy"
     },
     {
      "label": "E",
-     "word": "immediate"
+     "word": "imagined"
     },
     {
      "label": "F",
-     "word": "innovated"
+     "word": "involvement"
     },
     {
      "label": "G",
-     "word": "maintenance"
+     "word": "listener"
     },
     {
      "label": "H",
-     "word": "medicine"
+     "word": "metastasize"
     },
     {
      "label": "I",
-     "word": "overpass"
+     "word": "neutralize"
     },
     {
      "label": "J",
-     "word": "potential"
+     "word": "overload"
     },
     {
      "label": "K",
-     "word": "produced"
+     "word": "proactive"
     },
     {
      "label": "L",
-     "word": "reduced"
+     "word": "profess"
     },
     {
      "label": "M",
-     "word": "regenerate"
+     "word": "psychological"
     },
     {
      "label": "N",
-     "word": "thresh"
+     "word": "remnant"
     },
     {
      "label": "O",
-     "word": "vertebrate"
+     "word": "underestimate"
     }
    ],
    "answers": [
     {
      "index": 1,
-     "word": "function",
-     "lower": "function",
-     "pos": "n",
+     "word": "attempted",
+     "lower": "attempted",
+     "pos": "v",
      "tier": "cet4",
      "label": "C",
-     "gloss": "& n 功能，运行",
-     "context": "Although the anatomy of these organs had been described some seventy years earlier, their function remained unknown."
+     "gloss": "& v 尝试，试图",
+     "context": "When foreign ministers from NATO’s eastern flank gathered in Brussels, they sought a more robust response to a rising tide of sabotage, arson, and even attempted murder that they attribute to the Kremlin."
     },
     {
      "index": 2,
-     "word": "reduced",
-     "lower": "reduced",
+     "word": "metastasize",
+     "lower": "metastasize",
      "pos": "v",
-     "tier": "cet4",
-     "label": "L",
-     "gloss": "减少",
-     "context": "Removing the front of an ACO reduced the number of new cells in the central brain on the corresponding side, while removing the back cut the supply to the optic lobe."
+     "tier": "beyond",
+     "label": "H",
+     "gloss": "",
+     "context": "Secretary of State Marco Rubio did not name names, but his warning was unmistakable: a war that is already devastating could metastasize and spread to other places in ways that are almost unimaginable."
     },
     {
      "index": 3,
-     "word": "produced",
-     "lower": "produced",
-     "pos": "v",
+     "word": "alliance",
+     "lower": "alliance",
+     "pos": "n",
      "tier": "cet4",
-     "label": "K",
-     "gloss": "生产；产生；展现",
-     "context": "Transplanting ACO tissue produced the same pattern: front portions sent cells to the central brain and back portions sent them to the optic lobe."
+     "label": "A",
+     "gloss": "结盟， 联盟",
+     "context": "The meeting thus became a forum for debating how far the alliance should go in anticipating threats rather than merely reacting to them."
     },
     {
      "index": 4,
-     "word": "expectation",
-     "lower": "expectation",
+     "word": "involvement",
+     "lower": "involvement",
      "pos": "n",
      "tier": "cet4",
-     "label": "B",
-     "gloss": "期望",
-     "context": "The finding upends the expectation that post-hatching neuron production in cephalopods would mirror the [5] pattern."
+     "label": "F",
+     "gloss": "连累； 包含",
+     "context": "Three Russian cruise missiles crashed into its territory last month, though Moscow rejected any accusation of involvement."
     },
     {
      "index": 5,
-     "word": "vertebrate",
-     "lower": "vertebrate",
+     "word": "neutralize",
+     "lower": "neutralize",
      "pos": "v",
      "tier": "beyond",
-     "label": "O",
+     "label": "I",
      "gloss": "",
-     "context": "The finding upends the [4] that post-hatching neuron production in cephalopods would mirror the vertebrate pattern."
+     "context": "Polish foreign minister Radek Sikorski argued that the alliance needs a persuasive answer and should anticipate how to neutralize threats, not just wait for them."
     },
     {
      "index": 6,
-     "word": "medicine",
-     "lower": "medicine",
+     "word": "listener",
+     "lower": "listener",
      "pos": "n",
      "tier": "cet4",
-     "label": "H",
-     "gloss": "内服药；医学",
-     "context": "In theory, this line of study could eventually matter for medicine."
+     "label": "G",
+     "gloss": "听者，听众之一",
+     "context": "His proposal—to shoot down Russian drones and missiles while they are still in Ukrainian airspace—found an empathetic listener in Rubio, who observed that if a country fires a missile at another, the target has a right to shoot it down."
     },
     {
      "index": 7,
-     "word": "identity",
-     "lower": "identity",
-     "pos": "n",
+     "word": "imagined",
+     "lower": "imagined",
+     "pos": "v",
      "tier": "cet4",
-     "label": "D",
-     "gloss": "身份",
-     "context": "Building a large brain means producing huge numbers of neurons, giving each the right identity and guiding it to the right place."
+     "label": "E",
+     "gloss": "想象，设想；料想",
+     "context": "He added that he would do so if he had the capability, and imagined Poland would if it could."
     },
     {
      "index": 8,
-     "word": "innovated",
-     "lower": "innovated",
-     "pos": "v",
+     "word": "controversy",
+     "lower": "controversy",
+     "pos": "n",
      "tier": "cet4",
-     "label": "F",
-     "gloss": "创新，革新",
-     "context": "If cephalopods have innovated new solutions, researchers might eventually adapt some of them to repair damaged regions of the human brain."
+     "label": "D",
+     "gloss": "争论， 辩论",
+     "context": "Yet the proposal is not without controversy."
     },
     {
      "index": 9,
-     "word": "potential",
-     "lower": "potential",
-     "pos": "n",
-     "tier": "cet4",
-     "label": "J",
-     "gloss": "潜力；adj 有可能的；潜在的",
-     "context": "However, any potential medical benefit is likely years away, and the [10] value of the study lies in deepening our understanding of how complex brains develop."
+     "word": "proactive",
+     "lower": "proactive",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "K",
+     "gloss": "",
+     "context": "This caution reflects a broader anxiety that proactive defense could be interpreted as aggression, thereby widening the conflict rather than containing it."
     },
     {
      "index": 10,
-     "word": "immediate",
-     "lower": "immediate",
+     "word": "psychological",
+     "lower": "psychological",
      "pos": "adj",
      "tier": "cet4",
-     "label": "E",
-     "gloss": "立即的；直接的",
-     "context": "However, any [9] medical benefit is likely years away, and the immediate value of the study lies in deepening our understanding of how complex brains develop."
+     "label": "M",
+     "gloss": "心理上的",
+     "context": "The debate is also political and psychological."
     }
    ]
   }
  ],
  "reading_ref": {
-  "source": "Live Science",
-  "url": "https://www.livescience.com/animals/squids/the-brain-cells-of-baby-squid-grow-in-an-unexpected-place-study-finds",
+  "source": "NPR World",
+  "url": "https://www.npr.org/2026/12/03/nx-s1-6062210/marco-rubio-says-russia-ukraine-war-could-spill-into-other-countries",
   "long_sentences": [
    {
-    "en": "\"We demonstrate, for the first time, that the large number of new neurons … arises from a collection of organs positioned outside of the brain,\" study co-author Loyal Goff , a neuroscientist at Johns Hopkins University School of Medicine, told Live Science in an email.",
+    "en": "TERI SCHULTZ, BYLINE: Foreign ministers from NATO's eastern flank countries got a boost from Secretary of State Rubio as they sought a more muscular response from NATO to the rising number of acts, such as sabotage, arson, even attempted murder, they blame on the Kremlin.",
     "words": 45
    },
    {
-    "en": "\"I think it was most surprising at first because this [the brain] is simply where we expected to find them based on the decades of work that had been performed in other large brain species,\" such as vertebrates, Goff said.",
-    "words": 40
+    "en": "(SOUNDBITE OF ARCHIVED RECORDING) MARCO RUBIO: Suddenly, a war that's bad enough as it is now has the threat of metastasizing and spreading to other places in ways that are almost unimaginable in the dangers that it poses.",
+    "words": 38
    },
    {
-    "en": "\"Before this study, post-hatching brain growth was known to be significant, but the field lacked a clearly identified structure that could help explain how this growth occurs.\" In theory, this line of study could eventually matter for medicine.",
-    "words": 38
+    "en": "Please note that NPR platforms and products also include some programming produced by third parties; NPR cannot guarantee transcripts for that content and some transcripts may be produced using automated or other tools.",
+    "words": 33
    }
   ]
  },
  "reading_draft": null,
- "generated_at": "2026-12-04T05:23:44",
+ "generated_at": "2026-12-04T18:58:01",
  "difficulty": {
-  "score": 85,
+  "score": 80,
   "level": "接近六级",
   "in_band": false,
   "sections": [
    {
     "type": "long_conversation",
-    "words": 302,
-    "asl": 10.1,
-    "flesch": 63.6,
-    "fkgl": 6.9,
+    "words": 299,
+    "asl": 12.0,
+    "flesch": 56.9,
+    "fkgl": 8.3,
     "long_sent": 0.0,
-    "beyond": 0.106,
-    "in_band": true,
-    "score": 80
-   },
-   {
-    "type": "passage_listening",
-    "words": 304,
-    "asl": 20.3,
-    "flesch": 48.5,
-    "fkgl": 11.5,
-    "long_sent": 0.133,
-    "beyond": 0.115,
+    "beyond": 0.084,
     "in_band": false,
     "score": 64
    },
    {
+    "type": "passage_listening",
+    "words": 278,
+    "asl": 18.5,
+    "flesch": 38.9,
+    "fkgl": 12.4,
+    "long_sent": 0.067,
+    "beyond": 0.104,
+    "in_band": false,
+    "score": 58
+   },
+   {
     "type": "reading",
-    "words": 465,
-    "asl": 20.2,
-    "flesch": 50.8,
-    "fkgl": 11.2,
-    "long_sent": 0.087,
-    "beyond": 0.116,
+    "words": 445,
+    "asl": 21.2,
+    "flesch": 42.0,
+    "fkgl": 12.7,
+    "long_sent": 0.143,
+    "beyond": 0.083,
     "in_band": true,
-    "score": 96
+    "score": 100
    },
    {
     "type": "banked_cloze",
-    "words": 296,
-    "asl": 21.1,
-    "flesch": 51.3,
-    "fkgl": 11.4,
-    "long_sent": 0.143,
-    "beyond": 0.108,
+    "words": 299,
+    "asl": 21.4,
+    "flesch": 44.8,
+    "fkgl": 12.3,
+    "long_sent": 0.214,
+    "beyond": 0.07,
     "in_band": true,
     "score": 100
    }
   ]
  },
- "notice": " 注意：今日自动题难度评分 85（接近六级），与六级区间有偏差。"
+ "notice": " 注意：今日自动题难度评分 80（接近六级），与六级区间有偏差。"
 }
