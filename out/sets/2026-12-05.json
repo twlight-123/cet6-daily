@@ -1,0 +1,508 @@
+{
+ "id": "2026-12-05",
+ "date": "2026-12-05",
+ "title": "Reed Timmer on 30 years chasing storms, the last frontier of tornado science — and why he wants to ride out the most violent twisters inside a 'flying saucer'",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 706,
+  "sentences": 33,
+  "avg_sentence_len": 21.4,
+  "flesch_ease": 59.3,
+  "flesch_grade": 10.3,
+  "hard_word_ratio": 0.112,
+  "long_sent_ratio": 0.212,
+  "level": "六级",
+  "in_band": true,
+  "distance": 2.3,
+  "issues": [],
+  "score": 87
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university meteorology student talks with her professor about a summer storm-chasing field course.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Professor, I'm really interested in the summer field course on storm interception, but I'm a bit worried about the safety requirements. Could you tell me more about what students actually do out there?"
+    },
+    {
+     "sp": "M",
+     "en": "Of course. The course is designed to give you hands-on experience with mobile radar and instrument deployment, but we never put students in harm's way. You'll be part of a team that stays at a safe distance while the research vehicle goes in."
+    },
+    {
+     "sp": "W",
+     "en": "That's a relief. I've read about armored vehicles driving directly into tornadoes, and I wasn't sure whether students were expected to do that."
+    },
+    {
+     "sp": "M",
+     "en": "No, that's a highly specialized operation led by experienced researchers. Your role will be to help analyze the data streams in real time and learn how to interpret radar signatures. It's more about the science than the adrenaline."
+    },
+    {
+     "sp": "W",
+     "en": "I see. And what kind of background should I have before applying? I've taken atmospheric dynamics, but I haven't done much fieldwork."
+    },
+    {
+     "sp": "M",
+     "en": "That course is a good foundation. We also expect you to complete a short online module on severe weather safety before you go. Most students find the fieldwork intense but manageable, as long as they follow the protocols."
+    },
+    {
+     "sp": "W",
+     "en": "How about the cost? I heard there might be additional fees for equipment and travel."
+    },
+    {
+     "sp": "M",
+     "en": "There is a lab fee, but we offer scholarships for students who demonstrate financial need. I'd encourage you to apply early and talk to the department about funding options."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds great. One last thing—will we get to work with the same vehicles that researchers use in the field?"
+    },
+    {
+     "sp": "M",
+     "en": "You'll see them in action and learn how they're operated, but you won't be driving them. The focus is on observation and data collection from a safe distance. It's a unique opportunity to see cutting-edge research up close."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The details of a summer field course on storm interception.",
+      "The safety protocols for driving armored vehicles into tornadoes.",
+      "The professor's own experience as a storm chaser.",
+      "The financial aid available for meteorology students."
+     ],
+     "answer": 0,
+     "explain": "对话围绕暑期风暴拦截野外课程的内容、安全要求、背景条件和费用展开，B 项概括准确。A 项只涉及安全细节，且对话明确学生不参与驾车；C 项教授未提自身经历；D 项只涉及费用部分，过于片面。",
+     "evidence": "The course is designed to give you hands-on experience with mobile radar and instrument deployment, but we never put students in harm's way."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What will students primarily do during the course?",
+     "options": [
+      "Drive armored vehicles into tornadoes.",
+      "Deploy instruments directly inside tornadoes.",
+      "Analyze data and interpret radar signatures.",
+      "Conduct interviews with storm chasers."
+     ],
+     "answer": 2,
+     "explain": "教授明确说学生的任务是帮助实时分析数据流并学习解读雷达信号，C 项正确。A、B 项是专业研究人员的操作，学生不参与；D 项对话未提及。",
+     "evidence": "Your role will be to help analyze the data streams in real time and learn how to interpret radar signatures."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the professor's attitude toward student safety?",
+     "options": [
+      "He believes students should take risks to learn.",
+      "He is confident that safety protocols are sufficient.",
+      "He thinks safety concerns are exaggerated.",
+      "He is uncertain about the effectiveness of the protocols."
+     ],
+     "answer": 1,
+     "explain": "教授强调“never put students in harm's way”，并说明学生保持安全距离、遵守规程即可，可推断他对安全规程有信心，B 项正确。A 项与“never put students in harm's way”矛盾；C 项无依据；D 项与教授肯定的语气不符。",
+     "evidence": "The course is designed to give you hands-on experience with mobile radar and instrument deployment, but we never put students in harm's way."
+    },
+    {
+     "id": "l1_4",
+     "stem": "How does the professor feel about the course's educational value?",
+     "options": [
+      "It is mainly an adrenaline-filled adventure.",
+      "It offers a unique chance to engage with research.",
+      "It is too demanding for most students.",
+      "It is less useful than classroom learning."
+     ],
+     "answer": 1,
+     "explain": "教授最后说“It's a unique opportunity to see cutting-edge research up close”，表明他认为课程有独特科研价值，B 项正确。A 项与“more about the science than the adrenaline”相反；C 项他说“manageable”；D 项无依据。",
+     "evidence": "It's a unique opportunity to see cutting-edge research up close."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Storm chasing has evolved from a daring hobby into a sophisticated scientific enterprise. In the early days, enthusiasts relied on little more than binoculars and a keen eye, often putting themselves at considerable risk. Today, however, the field is transformed by advanced technology. Mobile radar systems, satellite imagery, and sophisticated computer models allow researchers to track severe weather with unprecedented accuracy. This technological shift has not only improved safety but also deepened our understanding of tornado formation and behavior. One of the most significant developments is the use of armored vehicles designed to withstand extreme winds. These vehicles, equipped with scientific instruments, can be driven directly into the path of a tornado, collecting data that would otherwise be impossible to get. Researchers hope that such close-range observations will eventually reveal the precise mechanisms that trigger tornado genesis and intensification. Yet, despite these advances, predicting exactly when and where a tornado will touch down remains a formidable challenge. The integration of drones and portable sensors has further expanded the scope of storm research. Drones can fly into areas too dangerous for manned aircraft, capturing high-resolution images and atmospheric measurements. Portable sensors, dropped from aircraft or carried by vehicles, provide real-time data on pressure, temperature, and wind speed. Together, these tools are helping scientists build a more complete picture of the storm environment, and however, technology alone cannot solve all the problems. The sheer complexity of atmospheric systems means that even with the best instruments, uncertainty remains. Researchers emphasize that field observations must be combined with theoretical models and laboratory experiments to yield meaningful insights. also, the increasing frequency of extreme weather events underscores the urgency of this work. As one meteorologist puts it, 'We are not just chasing storms; we are chasing answers that could save lives.'"
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The dangers of storm chasing as a hobby.",
+      "The technological transformation of storm research.",
+      "The limitations of current tornado prediction models.",
+      "The role of drones in weather forecasting."
+     ],
+     "answer": 1,
+     "explain": "短文从技术变革角度讲述风暴研究从早期靠肉眼到现代雷达、装甲车、无人机等的发展，B 项概括全面。A 项只涉及早期情况；C 项只涉及局限；D 项只涉及无人机，均片面。",
+     "evidence": "Storm chasing has evolved from a daring hobby into a sophisticated scientific enterprise."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What is one benefit of using armored vehicles in storm research?",
+     "options": [
+      "They can predict tornado paths accurately.",
+      "They allow data collection from inside tornadoes.",
+      "They reduce the need for theoretical models.",
+      "They replace the role of drones entirely."
+     ],
+     "answer": 1,
+     "explain": "文中提到装甲车可直接驶入龙卷风路径收集数据，B 项正确。A 项文中说预测仍是巨大挑战；C 项文中强调需结合理论模型；D 项无人机与装甲车是互补关系，并非替代。",
+     "evidence": "These vehicles, equipped with scientific instruments, can be driven directly into the path of a tornado, collecting data that would otherwise be impossible to get."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about the future of tornado science?",
+     "options": [
+      "Technology will soon eliminate all uncertainty.",
+      "Field observations alone will be sufficient.",
+      "A combination of methods is essential for progress.",
+      "Extreme weather events will become less frequent."
+     ],
+     "answer": 2,
+     "explain": "文中指出“field observations must be combined with theoretical models and laboratory experiments”，可推断多方法结合是必要路径，C 项正确。A 项与“uncertainty remains”矛盾；B 项与原文强调结合相反；D 项文中说极端天气频率增加。",
+     "evidence": "Researchers emphasize that field observations must be combined with theoretical models and laboratory experiments to yield meaningful insights."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Evolving Science of Storm Interception",
+   "passage": "For decades, storm chasing was regarded as a perilous pursuit driven by curiosity and adrenaline. Early chasers relied on visual observation and rudimentary equipment, often placing themselves in harm's way to capture a glimpse of a tornado. Over time, however, the field has matured into a rigorous scientific discipline, with researchers employing sophisticated tools to probe the inner workings of severe storms. A central figure in this transformation is meteorologist Reed Timmer, who has been intercepting tornadoes since the late 1990s. His team operates heavily armored vehicles, known as Dominators, which are designed to withstand extreme winds and allow researchers to deploy instruments directly inside a tornado. These vehicles, equipped with spikes to anchor them to the ground, have enabled scientists to collect data from the very core of these violent storms—a feat once thought impossible. Yet the pursuit is far from risk-free. Timmer acknowledges that even the most robust vehicle offers no guarantee of survival in an EF5 tornado, whose winds exceed 200 miles per hour. The Dominator 3 can handle winds up to about 190 miles per hour, leaving little margin for error. Inside a tornado, the experience is overwhelming: dramatic pressure drops can damage eardrums, and the sheer force of the wind makes humans feel utterly insignificant. The calm center, when it exists, is short-lived and often obscured by condensation, appearing as a translucent pipe of mist rather than the sunlit tube depicted in Hollywood films. Technological advances have revolutionized the way storms are tracked and studied. In the early days, chasers had no mobile internet or real-time radar and depended solely on their eyes to diagnose storm structure. Today, mobile radar, satellite imagery, and computer models provide unprecedented accuracy, enhancing both safety and scientific yield. Drones and portable sensors further extend the reach of researchers, capturing data from areas too dangerous for manned aircraft, and however, technology alone cannot unravel the mysteries of tornado genesis. The complexity of atmospheric systems means that uncertainty persists, and field observations must be integrated with theoretical models and laboratory experiments. As extreme weather events become more frequent, the urgency of this research intensifies. Timmer's forthcoming film, Never Stop Chasing, chronicles his journey and underscores a broader message: the quest to understand tornadoes is in the end a quest to save lives. In the end, storm interception represents a delicate balance between daring and discipline. The armored vehicles and advanced instruments are not merely tools of adventure but instruments of scientific inquiry, pushing the boundaries of what we know about nature's most violent storms.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What does the passage mainly discuss?",
+     "options": [
+      "The evolution of storm chasing into a scientific discipline.",
+      "The personal adventures of a famous storm chaser.",
+      "The risks of driving armored vehicles into tornadoes.",
+      "The limitations of modern tornado prediction tools."
+     ],
+     "answer": 0,
+     "explain": "文章开篇指出风暴追逐已从危险的好奇行为发展为严谨的科学学科，随后围绕技术手段、科学挑战等展开，A 项概括准确。B 项只涉及 Timmer 个人经历；C 项只涉及风险细节；D 项只涉及预测局限，均属以偏概全。",
+     "evidence": "Over time, however, the field has matured into a rigorous scientific discipline, with researchers employing sophisticated tools to probe the inner workings of severe storms.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What is a key function of the Dominator vehicles?",
+     "options": [
+      "They enable instruments to be deployed inside a tornado.",
+      "They can predict the exact path of a tornado.",
+      "They remove the need for mobile radar systems.",
+      "They guarantee safety during an EF5 tornado."
+     ],
+     "answer": 1,
+     "explain": "文中明确说 Dominator 车辆使科学家能从风暴核心收集数据，B 项为其同义改写。A 项文中未提精确预测路径；C 项移动雷达仍是重要工具；D 项文中说 EF5 中无法保证安全，属绝对化。",
+     "evidence": "These vehicles, equipped with spikes to anchor them to the ground, have enabled scientists to collect data from the very core of these violent storms—a feat once thought impossible.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What was a challenge for early storm chasers?",
+     "options": [
+      "They lacked real-time radar and mobile internet.",
+      "They had no access to armored vehicles.",
+      "They were unable to identify storm structure.",
+      "They could not afford satellite imagery."
+     ],
+     "answer": 2,
+     "explain": "文中指出早期追逐者没有移动互联网或实时雷达，只能靠肉眼诊断风暴结构，C 项正确。A 项装甲车是后来才有的，但文中强调的是缺乏实时雷达；B 项他们靠肉眼仍能识别结构；D 项卫星图像费用未提及。",
+     "evidence": "In the early days, chasers had no mobile internet or real-time radar and depended solely on their eyes to diagnose storm structure.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the inside of a mature tornado?",
+     "options": [
+      "It may contain a brief calm center obscured by mist.",
+      "It is always filled with bright sunlight.",
+      "It is completely silent and clear.",
+      "It is identical to Hollywood's depiction."
+     ],
+     "answer": 3,
+     "explain": "文中说成熟龙卷风中心有短暂平静，但被凝结物遮挡，呈半透明雾状，D 项正确。A 项与“not like a tube of sunshine”相反；B 项文中说压力骤降、风力猛烈；C 项明确说与电影描绘不同。",
+     "evidence": "The calm center, when it exists, is short-lived and often obscured by condensation, appearing as a translucent pipe of mist rather than the sunlit tube depicted in Hollywood films.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"rudimentary\" in the first paragraph is closest in meaning to ______.",
+     "options": [
+      "basic",
+      "advanced",
+      "expensive",
+      "dangerous"
+     ],
+     "answer": 0,
+     "explain": "rudimentary 意为“基本的、初步的”，与 basic 同义，A 项正确。B 项 advanced 是反义；C 项 expensive 文中未提费用；D 项 dangerous 虽符合语境但非词义，属偷换概念。",
+     "evidence": "Early chasers relied on visual observation and rudimentary equipment, often placing themselves in harm's way to capture a glimpse of a tornado.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Early chasers relied on visual observation and rudimentary equipment, often placing themselves in harm's way to capture a [1] of a tornado. Over time, however, the field has matured into a rigorous scientific discipline, with researchers employing sophisticated tools to probe the inner workings of severe storms.\n\nA central figure in this transformation is [2] Reed Timmer, who has been intercepting tornadoes since the late 1990s. His team operates heavily armored vehicles, known as Dominators, which are designed to [3] extreme winds and allow researchers to deploy instruments directly inside a tornado. These vehicles, [4] with spikes to anchor them to the ground, have enabled scientists to collect data from the very core of these violent storms—a feat once thought impossible.\n\nYet the [5] is far from risk-free. Timmer acknowledges that even the most robust vehicle offers no guarantee of survival in an EF5 tornado, whose winds exceed 200 miles per hour. The Dominator 3 can handle winds up to about 190 miles per hour, leaving little margin for error. Inside a tornado, the experience is overwhelming: dramatic pressure drops can damage eardrums, and the sheer force of the wind makes humans feel utterly [6]. The calm center, when it exists, is short-lived and often obscured by [7], appearing as a translucent pipe of mist rather than the sunlit tube [8] in Hollywood films.\n\nTechnological advances have revolutionized the way storms are tracked and studied. In the early days, chasers had no mobile internet or real-time radar and depended solely on their eyes to diagnose storm structure. Today, mobile radar, [9] imagery, and computer models provide unprecedented accuracy, enhancing both safety and scientific yield. Drones and portable sensors further extend the reach of researchers, capturing data from areas too [10] for manned aircraft.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "bitterness"
+    },
+    {
+     "label": "B",
+     "word": "condensation"
+    },
+    {
+     "label": "C",
+     "word": "dangerous"
+    },
+    {
+     "label": "D",
+     "word": "depicted"
+    },
+    {
+     "label": "E",
+     "word": "dissipate"
+    },
+    {
+     "label": "F",
+     "word": "equipped"
+    },
+    {
+     "label": "G",
+     "word": "glimpse"
+    },
+    {
+     "label": "H",
+     "word": "immigrate"
+    },
+    {
+     "label": "I",
+     "word": "insignificant"
+    },
+    {
+     "label": "J",
+     "word": "meteorologist"
+    },
+    {
+     "label": "K",
+     "word": "negotiate"
+    },
+    {
+     "label": "L",
+     "word": "principle"
+    },
+    {
+     "label": "M",
+     "word": "pursuit"
+    },
+    {
+     "label": "N",
+     "word": "satellite"
+    },
+    {
+     "label": "O",
+     "word": "withstand"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "glimpse",
+     "lower": "glimpse",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "瞥见；n 一瞥，一看",
+     "context": "Early chasers relied on visual observation and rudimentary equipment, often placing themselves in harm's way to capture a glimpse of a tornado."
+    },
+    {
+     "index": 2,
+     "word": "meteorologist",
+     "lower": "meteorologist",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "J",
+     "gloss": "",
+     "context": "A central figure in this transformation is meteorologist Reed Timmer, who has been intercepting tornadoes since the late 1990s."
+    },
+    {
+     "index": 3,
+     "word": "withstand",
+     "lower": "withstand",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "抵挡，反抗",
+     "context": "His team operates heavily armored vehicles, known as Dominators, which are designed to withstand extreme winds and allow researchers to deploy instruments directly inside a tornado."
+    },
+    {
+     "index": 4,
+     "word": "equipped",
+     "lower": "equipped",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "装备，配备",
+     "context": "These vehicles, equipped with spikes to anchor them to the ground, have enabled scientists to collect data from the very core of these violent storms—a feat once thought impossible."
+    },
+    {
+     "index": 5,
+     "word": "pursuit",
+     "lower": "pursuit",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "M",
+     "gloss": "追求",
+     "context": "Yet the pursuit is far from risk-free."
+    },
+    {
+     "index": 6,
+     "word": "insignificant",
+     "lower": "insignificant",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "I",
+     "gloss": "无意义的；低微的",
+     "context": "Inside a tornado, the experience is overwhelming: dramatic pressure drops can damage eardrums, and the sheer force of the wind makes humans feel utterly insignificant."
+    },
+    {
+     "index": 7,
+     "word": "condensation",
+     "lower": "condensation",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "B",
+     "gloss": "",
+     "context": "The calm center, when it exists, is short-lived and often obscured by condensation, appearing as a translucent pipe of mist rather than the sunlit tube [8] in Hollywood films."
+    },
+    {
+     "index": 8,
+     "word": "depicted",
+     "lower": "depicted",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "描绘， 描述",
+     "context": "The calm center, when it exists, is short-lived and often obscured by [7], appearing as a translucent pipe of mist rather than the sunlit tube depicted in Hollywood films."
+    },
+    {
+     "index": 9,
+     "word": "satellite",
+     "lower": "satellite",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "N",
+     "gloss": "卫星；人造卫星",
+     "context": "Today, mobile radar, satellite imagery, and computer models provide unprecedented accuracy, enhancing both safety and scientific yield."
+    },
+    {
+     "index": 10,
+     "word": "dangerous",
+     "lower": "dangerous",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "危险的，不安全的",
+     "context": "Drones and portable sensors further extend the reach of researchers, capturing data from areas too dangerous for manned aircraft."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/planet-earth/weather/reed-timmer-on-30-years-chasing-storms-the-last-frontier-of-tornado-science-and-why-he-wants-to-ride-out-the-most-violent-twisters-inside-a-flying-saucer",
+  "long_sentences": [
+   {
+    "en": "EF0 tornadoes reach a maximum speed of 85 mph, while EF5 exceed 200 mph ] I think we can only handle winds up to about 190 miles an hour [305 km/h] in the Dominator 3, but it's so hard to find tornadoes and intercept them.",
+    "words": 45
+   },
+   {
+    "en": "It can mean that those types of tornadoes will not have an eye, but once they mature and fully plant to the ground, you basically get a pure cyclonic spinning tube of low pressure, then it has a calm center that's very short-lived.",
+    "words": 43
+   },
+   {
+    "en": "There are dramatic pressure falls inside of the tornado that could blow your eardrums out when you're in there, so it is kind of a scary experience right at the last second, but the vehicle keeps us anchored to the ground.",
+    "words": 41
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-05T11:24:32",
+ "difficulty": {
+  "score": 76,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 300,
+    "asl": 13.0,
+    "flesch": 64.7,
+    "fkgl": 7.5,
+    "long_sent": 0.0,
+    "beyond": 0.093,
+    "in_band": true,
+    "score": 94
+   },
+   {
+    "type": "passage_listening",
+    "words": 296,
+    "asl": 17.4,
+    "flesch": 29.4,
+    "fkgl": 13.5,
+    "long_sent": 0.0,
+    "beyond": 0.098,
+    "in_band": false,
+    "score": 58
+   },
+   {
+    "type": "reading",
+    "words": 421,
+    "asl": 21.1,
+    "flesch": 33.4,
+    "fkgl": 13.8,
+    "long_sent": 0.1,
+    "beyond": 0.105,
+    "in_band": false,
+    "score": 64
+   },
+   {
+    "type": "banked_cloze",
+    "words": 291,
+    "asl": 20.8,
+    "flesch": 37.2,
+    "fkgl": 13.2,
+    "long_sent": 0.071,
+    "beyond": 0.11,
+    "in_band": true,
+    "score": 87
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 76（接近六级），与六级区间有偏差。"
+}
