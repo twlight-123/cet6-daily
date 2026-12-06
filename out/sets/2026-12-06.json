@@ -1,0 +1,518 @@
+{
+ "id": "2026-12-06",
+ "date": "2026-12-06",
+ "title": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 467,
+  "sentences": 21,
+  "avg_sentence_len": 22.2,
+  "flesch_ease": 49.5,
+  "flesch_grade": 11.9,
+  "hard_word_ratio": 0.051,
+  "long_sent_ratio": 0.238,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "Two students discuss a history assignment on ancient siege warfare and the role of supply lines.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hi Mark, do you have a minute? I’m trying to finalize my part of the group presentation on Alexander the Great, and I’m stuck on the logistics of the siege of Tyre."
+    },
+    {
+     "sp": "M",
+     "en": "Sure, I’m working on the same section. What’s the problem?"
+    },
+    {
+     "sp": "W",
+     "en": "Well, I understand that Alexander eventually won, but I keep reading that the siege dragged on for seven months. That seems really long for such a powerful army. Why did it take so long?"
+    },
+    {
+     "sp": "M",
+     "en": "From what I’ve gathered, it wasn’t just about the army’s strength on land. Tyre was an island city, so Alexander needed ships to blockade it. Without naval resources, his forces were basically stuck."
+    },
+    {
+     "sp": "W",
+     "en": "So it was a resource problem, not a strategy problem?"
+    },
+    {
+     "sp": "M",
+     "en": "Not exactly. The strategy was fine, but the resources—specifically ships—were limited at first. Once he got ships from the Macedonian vassal states, the situation changed. Those states acted like suppliers, and their support made the difference."
+    },
+    {
+     "sp": "W",
+     "en": "Interesting. So the local populations weren’t just passive bystanders. They actually influenced the outcome by providing resources."
+    },
+    {
+     "sp": "M",
+     "en": "Exactly. And that’s what the new model in the paper we’re reading tries to capture. It shows that an army has to balance taking enough resources to keep fighting and not taking so much that the locals stop supporting them."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds counterintuitive. You’d think taking more would always help."
+    },
+    {
+     "sp": "M",
+     "en": "Right, but the model suggests that excessive demands can erode support and reduce future supplies. So sometimes demanding less can actually lead to a better long-term outcome."
+    },
+    {
+     "sp": "W",
+     "en": "Okay, that makes sense. I’ll incorporate that into our analysis. Thanks for clarifying."
+    },
+    {
+     "sp": "M",
+     "en": "No problem. Let’s meet tomorrow to go over the slides."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The naval strategies used by Alexander the Great",
+      "The reasons behind the lengthy siege of Tyre",
+      "The role of local populations in ancient warfare",
+      "The challenges of writing a group presentation"
+     ],
+     "answer": 1,
+     "explain": "对话围绕泰尔围城战为何耗时长久展开，重点讨论资源（尤其是船只）的作用。B 项只涉及海军策略这一细节；C 项范围过大，对话聚焦于资源与支持；D 项是引子而非主旨。",
+     "evidence": "Why did it take so long?"
+    },
+    {
+     "id": "l1_2",
+     "stem": "According to the man, what was the initial obstacle for Alexander’s army?",
+     "options": [
+      "The island city’s strong walls",
+      "A shortage of food supplies",
+      "A lack of naval resources",
+      "Poor strategic planning"
+     ],
+     "answer": 2,
+     "explain": "男士明确指出泰尔是岛屿城市，亚历山大需要船只进行封锁，初期缺乏海军资源导致军队受困。B 项食物短缺未提及；C 项城墙坚固未提及；D 项与原文“战略没问题”相反。",
+     "evidence": "Without naval resources, his forces were basically stuck."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the Macedonian vassal states?",
+     "options": [
+      "They provided crucial ships that shifted the balance",
+      "They remained neutral throughout the siege",
+      "They were the main source of Alexander’s troops",
+      "They opposed Alexander’s rule over Tyre"
+     ],
+     "answer": 0,
+     "explain": "男士说这些城邦提供船只后局势改变，可推断其关键作用。B 项与“提供资源”矛盾；C 项未提及兵源；D 项与“支持”相反。",
+     "evidence": "Once he got ships from the Macedonian vassal states, the situation changed."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman’s attitude toward the model’s conclusion?",
+     "options": [
+      "Initially skeptical but eventually convinced",
+      "Openly dismissive of its simplicity",
+      "Enthusiastic from the start",
+      "Indifferent to its implications"
+     ],
+     "answer": 0,
+     "explain": "女士先说“听起来反直觉”，经男士解释后表示“有道理”，体现从怀疑到接受。B 项“公开蔑视”过度；C 项“一开始就热情”与“反直觉”矛盾；D 项“漠不关心”与追问不符。",
+     "evidence": "That sounds counterintuitive."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "A recent study in PLOS One used math models to study the ancient siege of Tyre. It offers new ideas on how resource management shaped military results in a famous conflict. The researchers built a model with two armies, Blue and Red. It also includes a neutral civilian population, Green. Green produces limited resources that both sides need to keep their campaigns going, and both armies use these resources. But if they demand too much, civilian support can drop, and that reduces future supplies. This creates a complex feedback loop that shapes strategic decisions over time, and the model shows a surprising pattern. An army with more initial support may actually give its opponent more chances if it keeps resource demands low. Restraint lets the civilian population recover and keep producing. However, even a small rise in demand can secure victory for the stronger side. This suggests the line between restraint and exploitation is very narrow. The team then tested the model against historical records of Alexander the Great’s siege of Tyre in 332 BCE. Ancient historians documented this case well. They found the siege stalled at first because of a lack of naval resources. Then ships arrived from Macedonian vassal states, and this increased capacity and changed the situation. This matches the model’s predictions about resource thresholds, and the researchers stress that the model is simple. Still, it shows why short-term helpful decisions may hurt long-term success in ways decision-makers do not immediately see. The study highlights the delicate balance between taking resources and keeping local support. This lesson goes beyond ancient warfare to modern strategic thinking."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A model that explains resource dynamics in siege warfare",
+      "The historical significance of Alexander’s military campaigns",
+      "The limitations of using simplified models in historical analysis",
+      "The role of civilian populations in ancient Mediterranean conflicts"
+     ],
+     "answer": 0,
+     "explain": "短文首句即点明数学模型应用于泰尔围城，后文围绕模型机制与验证展开。B 项范围过大，偏离模型核心；C 项与原文“提供新见解”相反；D 项是模型的一部分而非主旨。",
+     "evidence": "A recent study in PLOS One used math models to study the ancient siege of Tyre.",
+     "id": "l2_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What does the model suggest about an army with higher initial support?",
+     "options": [
+      "It may create more chances for the opponent if demands are low",
+      "It will inevitably win if it demands more resources",
+      "It should always maximize resource extraction",
+      "It will lose civilian support regardless of demands"
+     ],
+     "answer": 0,
+     "explain": "原文指出初始支持较高的军队若保持低资源需求，反而可能给对手更多机会。B 项“必然胜利”绝对化；C 项与“过度索取侵蚀支持”矛盾；D 项“无论需求如何都失去支持”过度推断。",
+     "evidence": "An army with more initial support may actually give its opponent more chances if it keeps resource demands low.",
+     "id": "l2_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the siege of Tyre from the passage?",
+     "options": [
+      "Naval resources were decisive in breaking the stalemate",
+      "Alexander’s army was initially well-supplied with ships",
+      "The civilian population remained hostile throughout",
+      "The siege ended quickly due to superior strategy"
+     ],
+     "answer": 0,
+     "explain": "原文指出围城因缺乏海军资源而停滞，后因船只到达扭转局势，可推断海军资源的关键作用。B 项与“缺乏”相反；C 项“始终敌对”无据；D 项与“停滞”矛盾。",
+     "evidence": "They found the siege stalled at first because of a lack of naval resources.",
+     "id": "l2_3"
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Mathematics of Siege Warfare",
+   "passage": "In 332 BCE, Alexander the Great laid siege to the island city of Tyre for seven months, a frustrating campaign that ultimately ended in victory. Now, a paper published in PLOS One proposes a new mathematical model to analyze this siege and others like it, shedding light on the delicate balance between resource extraction and civilian support.\n\nThe model simulates conflict between two forces, Blue and Red, with a neutral civilian population, Green, caught in between. The Green population produces the limited resources both armies need to continue fighting. While not formally aligned with either side, there are Red and Blue sympathizers among those who wish to stay neutral. Both armies start at full strength, and one side loses strength as the other gains, ending only when one force declines to zero or resources are exhausted. Armies can gain strength by demanding provisions from the Green population, which can be replenished but has a ceiling.\n\nThe more support Blue and Red have among the Green population, the more resources they can draw out. However, the civilians’ support for either army goes up when that army is strong and resources are available, but goes down when the army takes too much. This creates a dynamic where armies must strike a balance between taking enough resources for immediate troop support and taking less to keep the local population on their side. As study author Sergiy Shelyag explains, “Demanding more resources doesn’t necessarily make an army stronger. Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.”\n\nCrunching the numbers led to a counterintuitive outcome. When one side, say Blue, has higher initial support among the Green population, it can actually open up more avenues for a Red win, but only if Blue keeps its resource demand low. Upping their appetite even slightly can seal a Blue victory. This finding challenges the intuitive assumption that more resources always translate into greater military advantage.\n\nThe team then applied their model to Alexander’s siege of Tyre. They argue the siege went poorly at first because of a lack of naval resources, leading to a stalled conflict. Ships provided by Macedonian vassal states increased the capacity enough to turn the tide, in accordance with their model. Although deliberately simplified, the approach offers insights into resource competition and strategic decision-making, demonstrating why decisions that appear beneficial in the short term may undermine success over time.",
+   "source": {
+    "name": "Nautilus",
+    "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A model simulating resource competition in siege warfare",
+      "The historical details of Alexander’s siege of Tyre",
+      "The limitations of simplified models in military history",
+      "The role of civilians in ancient Mediterranean conflicts"
+     ],
+     "answer": 0,
+     "explain": "文章首段提出数学模型分析围城战，后文围绕模型机制与历史验证展开，故A正确。B项是模型应用的例证；C项与原文“提供见解”相反；D项仅是模型的一部分。",
+     "evidence": "Now, a paper published in PLOS One proposes a new mathematical model to analyze this siege and others like it, shedding light on the delicate balance between resource extraction and civilian support.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What happens when an army demands excessive resources from the Green population?",
+     "options": [
+      "Civilian support declines and future supplies are reduced",
+      "The Green population formally aligns with the opposing side",
+      "The army’s strength increases permanently",
+      "Resources become unlimited and replenish automatically"
+     ],
+     "answer": 0,
+     "explain": "原文明确指出“Excessive demands can erode local support and reduce future supplies”，故A正确。B项“正式结盟”无据；C项“永久增强”与原文“不一定更强”矛盾；D项与“有限资源”矛盾。",
+     "evidence": "Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the model, what is required for Blue to secure victory when it has higher initial support?",
+     "options": [
+      "A slight increase in resource demand",
+      "A reduction in the Green population’s capacity",
+      "A complete withdrawal of Red forces",
+      "A decrease in civilian support for Red"
+     ],
+     "answer": 0,
+     "explain": "原文指出“Upping their appetite even slightly can seal a Blue victory”，故A正确。B项“降低容量”与胜利条件相反；C项“红方完全撤退”未提及；D项“红方支持下降”非条件。",
+     "evidence": "Upping their appetite even slightly can seal a Blue victory.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about Alexander’s initial failure at Tyre?",
+     "options": [
+      "It resulted from insufficient naval capacity rather than poor strategy",
+      "It was caused by the Green population’s refusal to provide food",
+      "It demonstrated the superiority of Red’s military tactics",
+      "It was inevitable given the island’s natural defenses"
+     ],
+     "answer": 0,
+     "explain": "原文指出围城因缺乏海军资源而停滞，后因船只到达扭转，可推断初期失败源于资源不足而非战略，故A正确。B项食物拒绝未提及；C项红方战术无据；D项“不可避免”过度推断。",
+     "evidence": "They argue the siege went poorly at first because of a lack of naval resources, leading to a stalled conflict.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word “erode” in the passage is closest in meaning to ______.",
+     "options": [
+      "gradually weaken",
+      "suddenly increase",
+      "formally establish",
+      "completely ignore"
+     ],
+     "answer": 0,
+     "explain": "erode意为“侵蚀、逐渐削弱”，与“gradually weaken”同义，故A正确。B项“突然增加”相反；C项“正式建立”无关；D项“完全忽视”程度过重。",
+     "evidence": "Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Both armies start at full strength, and one side loses strength as the other gains, ending only when one force [1] to zero or resources are exhausted. Armies can gain strength by demanding [2] from the Green population, which can be replenished but has a ceiling. The more support Blue and Red have among the Green population, the more resources they can draw out. However, the [3]’ support for either army goes up when that army is strong and resources are available, but goes down when the army takes too much.\n\nThis creates a dynamic where armies must [4] a balance between taking enough resources for immediate troop support and taking less to keep the local population on their side. As study author Sergiy Shelyag explains, “Demanding more resources doesn’t necessarily make an army stronger. Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force [5] to sustain operations.”\n\nCrunching the numbers led to a counterintuitive outcome. When one side, say Blue, has higher initial support among the Green population, it can actually open up more avenues for a Red win, but only if Blue keeps its resource demand low. Upping their [6] even slightly can seal a Blue victory. This finding challenges the intuitive assumption that more resources always [7] into greater military advantage.\n\nThe team then applied their model to Alexander’s siege of Tyre. They argue the siege went poorly at first because of a lack of naval resources, leading to a [8] conflict. Ships provided by Macedonian vassal states [9] the capacity enough to turn the tide, in accordance with their model.\n\nAlthough deliberately simplified, the approach offers insights into resource competition and strategic decision-making, demonstrating why decisions that appear [10] in the short term may undermine success over time.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "analogue"
+    },
+    {
+     "label": "B",
+     "word": "appetite"
+    },
+    {
+     "label": "C",
+     "word": "beneficial"
+    },
+    {
+     "label": "D",
+     "word": "civilians"
+    },
+    {
+     "label": "E",
+     "word": "converge"
+    },
+    {
+     "label": "F",
+     "word": "declines"
+    },
+    {
+     "label": "G",
+     "word": "increased"
+    },
+    {
+     "label": "H",
+     "word": "obscure"
+    },
+    {
+     "label": "I",
+     "word": "platform"
+    },
+    {
+     "label": "J",
+     "word": "provisions"
+    },
+    {
+     "label": "K",
+     "word": "stalled"
+    },
+    {
+     "label": "L",
+     "word": "strike"
+    },
+    {
+     "label": "M",
+     "word": "translate"
+    },
+    {
+     "label": "N",
+     "word": "unable"
+    },
+    {
+     "label": "O",
+     "word": "witness"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "declines",
+     "lower": "declines",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "下降，减少；拒绝",
+     "context": "Both armies start at full strength, and one side loses strength as the other gains, ending only when one force declines to zero or resources are exhausted."
+    },
+    {
+     "index": 2,
+     "word": "provisions",
+     "lower": "provisions",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "供应；预备；存粮",
+     "context": "Armies can gain strength by demanding provisions from the Green population, which can be replenished but has a ceiling."
+    },
+    {
+     "index": 3,
+     "word": "civilians",
+     "lower": "civilians",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "平民，百姓",
+     "context": "However, the civilians’ support for either army goes up when that army is strong and resources are available, but goes down when the army takes too much."
+    },
+    {
+     "index": 4,
+     "word": "strike",
+     "lower": "strike",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "L",
+     "gloss": "罢工",
+     "context": "This creates a dynamic where armies must strike a balance between taking enough resources for immediate troop support and taking less to keep the local population on their side."
+    },
+    {
+     "index": 5,
+     "word": "unable",
+     "lower": "unable",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "N",
+     "gloss": "",
+     "context": "Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.” Crunching the numbers led to a counterintuitive outcome."
+    },
+    {
+     "index": 6,
+     "word": "appetite",
+     "lower": "appetite",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "欲望, 胃口",
+     "context": "Upping their appetite even slightly can seal a Blue victory."
+    },
+    {
+     "index": 7,
+     "word": "translate",
+     "lower": "translate",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "This finding challenges the intuitive assumption that more resources always translate into greater military advantage."
+    },
+    {
+     "index": 8,
+     "word": "stalled",
+     "lower": "stalled",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "K",
+     "gloss": "货摊，书摊；马厩",
+     "context": "They argue the siege went poorly at first because of a lack of naval resources, leading to a stalled conflict."
+    },
+    {
+     "index": 9,
+     "word": "increased",
+     "lower": "increased",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "vt&vi&n 增加",
+     "context": "Ships provided by Macedonian vassal states increased the capacity enough to turn the tide, in accordance with their model."
+    },
+    {
+     "index": 10,
+     "word": "beneficial",
+     "lower": "beneficial",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "有利的，有益的",
+     "context": "Although deliberately simplified, the approach offers insights into resource competition and strategic decision-making, demonstrating why decisions that appear beneficial in the short term may undermine success over time."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Nautilus",
+  "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/",
+  "long_sentences": [
+   {
+    "en": "The Green population produces the limited resources both armies need to continue the fight, and while it’s not formally aligned with either side, there are Red and Blue sympathizers among those who wish to stay neutral.",
+    "words": 36
+   },
+   {
+    "en": "“Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.” Crunching the numbers led to a few different outcomes, including a counterintuitive one.",
+    "words": 35
+   },
+   {
+    "en": "When one side, let’s say Blue, has higher initial support among the Green population, it can actually open up more avenues for a Red win, but only if Blue keeps their resources demand low.",
+    "words": 34
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-06T11:00:18",
+ "difficulty": {
+  "score": 90,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 287,
+    "asl": 11.0,
+    "flesch": 69.5,
+    "fkgl": 6.3,
+    "long_sent": 0.0,
+    "beyond": 0.105,
+    "in_band": true,
+    "score": 82
+   },
+   {
+    "type": "passage_listening",
+    "words": 269,
+    "asl": 14.2,
+    "flesch": 57.5,
+    "fkgl": 8.8,
+    "long_sent": 0.0,
+    "beyond": 0.063,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "reading",
+    "words": 411,
+    "asl": 21.6,
+    "flesch": 46.3,
+    "fkgl": 12.2,
+    "long_sent": 0.158,
+    "beyond": 0.044,
+    "in_band": true,
+    "score": 99
+   },
+   {
+    "type": "banked_cloze",
+    "words": 303,
+    "asl": 21.6,
+    "flesch": 46.4,
+    "fkgl": 12.2,
+    "long_sent": 0.143,
+    "beyond": 0.043,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}

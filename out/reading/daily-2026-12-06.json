@@ -1,0 +1,47 @@
+{
+ "id": "daily-2026-12-06",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-06",
+ "source_label": "每日一文 · Nautilus",
+ "title_en": "Mathematicians Take on the Siege Warfare Strategies of Alexander the Great",
+ "title_zh": "数学家研究亚历山大大帝的攻城战术",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "In 332 BCE, Alexander the Great laid siege to the island city of Tyre in the Mediterranean Sea for seven months. It was a frustrating endeavor for the young king, but he finally emerged victorious. Now a new paper published in PLOS One proposes a new model to analyze this particular siege and others like it.",
+   "zh": "公元前332年，亚历山大大帝对地中海上的岛城提尔（Tyre）展开了长达七个月的围城。对这位年轻的国王来说，这是一场令人沮丧的行动，但他最终还是取得了胜利。如今，一篇发表在《PLOS One》上的新论文提出了一种新模型，用来分析这场特定的围城以及其他类似的围城战。"
+  },
+  {
+   "en": "A team of defense scientists and mathematicians modeled conflict between two forces (Blue and Red), with a neutral civilian population (Green) caught in between. The Green population produces the limited resources both armies need to continue the fight, and while it’s not formally aligned with either side, there are Red and Blue sympathizers among those who wish to stay neutral.",
+   "zh": "一个由国防科学家和数学家组成的团队对两支力量（蓝方和红方）之间的冲突进行了建模，中间夹着中立的平民人口（绿方）。绿方人口生产双方军队维持战斗所需的有限资源，虽然它并未正式与任何一方结盟，但在那些希望保持中立的人当中，存在红方和蓝方的同情者。"
+  },
+  {
+   "en": "In the model, both Blue and Red start at 100 percent force strength. As the conflict continues one side loses force strength when the other side gains, ending only when one force declines to 0 percent (or when resources are exhausted). The armies can gain strength by demanding provisions (κ) from the Green population, which can be replenished, but has a ceiling (capacity or ν).",
+   "zh": "在模型中，蓝方和红方一开始的兵力强度都是100%。随着冲突持续，一方兵力减弱时另一方就会增强，直到一方兵力降至0%（或资源耗尽）才结束。军队可以通过向绿方人口索取给养（κ）来增强力量，这些给养可以补充，但有上限（容量或ν）。"
+  },
+  {
+   "en": "The more support Blue and Red have among the Green population, the more resources they can draw out (which they burn through by fighting). The Green civilians’ support for either army (affinity or κ) goes up when that army is strong and the populace has available resources but goes down when the army takes too much. This creates a dynamic where armies need to strike a balance between taking too many resources for immediate increased troop support, and taking less to keep the local farm folk on their side.",
+   "zh": "蓝方和红方在绿方人口中获得的支持越多，他们能抽取的资源就越多（这些资源在战斗中消耗掉）。绿方平民对任一方军队的支持（亲和力或κ）会随着该军队强大且民众拥有可用资源而上升，但当军队索取过多时则会下降。这就形成了一种动态：军队需要在为立即增加兵力支持而索取过多资源，与为保持当地农民站在自己一边而少取资源之间取得平衡。"
+  },
+  {
+   "en": "“The findings highlight a counterintuitive problem. Demanding more resources doesn’t necessarily make an army stronger,” study author Sergiy Shelyag of Flinders University explained in a statement. “Excessive demands can erode local support and reduce future supplies, while demanding too little may leave a force unable to sustain operations.”",
+   "zh": "“研究结果突显了一个反直觉的问题。索取更多资源并不一定能让军队更强，”研究作者、弗林德斯大学（Flinders University）的谢尔盖·谢利亚格（Sergiy Shelyag）在一份声明中解释道。“过度索取会侵蚀当地支持并减少未来供应，而索取过少则可能使一支部队无法维持行动。”"
+  },
+  {
+   "en": "Crunching the numbers led to a few different outcomes, including a counterintuitive one. When one side, let’s say Blue, has higher initial support among the Green population, it can actually open up more avenues for a Red win, but only if Blue keeps their resources demand low. Upping their appetite even slightly can seal a Blue victory.",
+   "zh": "对数据进行计算后得出了几种不同结果，其中包括一个反直觉的结果。当一方（比如蓝方）在绿方人口中拥有更高的初始支持时，实际上反而可能为红方获胜开辟更多途径，但前提是蓝方保持较低的资源需求。哪怕稍微提高他们的胃口，也可能锁定蓝方的胜利。"
+  },
+  {
+   "en": "The team then used their model to look at Alexander the Great’s sieges of Tyre. The researchers argue the siege went poorly for Alexander at first because of a lack of naval resources (low ν) leading to a stalled conflict. Ships provided by Macedonian vassal states (the Green populations) increased the capacity enough to turn the tide, in accordance with their model.",
+   "zh": "随后，团队用他们的模型来考察亚历山大大帝对提尔的围城。研究人员认为，围城一开始对亚历山大不利，是因为缺乏海军资源（低ν），导致冲突陷入僵局。马其顿附庸国（绿方人口）提供的船只足够增加了容量，从而扭转了局势，这与他们的模型相符。"
+  },
+  {
+   "en": "“Although deliberately simplified, the approach offers insights into resource competition and strategic decision-making,” Shelyag said. “Above all, it demonstrates why decisions that appear beneficial in the short term may undermine success over time.”",
+   "zh": "“尽管有意简化，这种方法仍提供了对资源竞争和战略决策的洞见，”谢利亚格说。“最重要的是，它说明了为什么那些短期内看似有利的决策可能会随着时间的推移损害成功。”"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://nautil.us/mathematicians-take-on-the-siege-warfare-strategies-of-alexander-the-great-1287320/"
+}
