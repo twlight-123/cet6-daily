@@ -1,0 +1,532 @@
+{
+ "id": "2026-12-07",
+ "date": "2026-12-07",
+ "title": "Making Fashion for the Soviet Citizen",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 510,
+  "sentences": 24,
+  "avg_sentence_len": 21.2,
+  "flesch_ease": 38.3,
+  "flesch_grade": 13.2,
+  "hard_word_ratio": 0.088,
+  "long_sent_ratio": 0.125,
+  "level": "六级",
+  "in_band": true,
+  "distance": 1.7,
+  "issues": [],
+  "score": 88
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A student and a career advisor discuss an internship at a fashion museum.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hi, Professor Chen. I'm here about the summer internship at the city fashion museum. I saw the posting last week, but I'm not sure if my background fits."
+    },
+    {
+     "sp": "M",
+     "en": "Well, let's take a look. Your major is history, and you've taken a couple of courses on material culture, right? That's actually a strong foundation for what they're looking for."
+    },
+    {
+     "sp": "W",
+     "en": "Really? The description mentioned cataloging garments and writing exhibition labels. I assumed they wanted art history students."
+    },
+    {
+     "sp": "M",
+     "en": "Not necessarily. The museum's curator told me they value research skills more than a specific degree. They need someone who can trace the provenance of items and write clearly for the public."
+    },
+    {
+     "sp": "W",
+     "en": "That makes sense. But I've never worked with textiles. Wouldn't that be a problem?"
+    },
+    {
+     "sp": "M",
+     "en": "They provide training on handling and storage. What they can't teach quickly is how to contextualize a garment historically. That's where your coursework comes in."
+    },
+    {
+     "sp": "W",
+     "en": "I see. So how should I approach the application essay? The prompt asks about a challenge I've overcome."
+    },
+    {
+     "sp": "M",
+     "en": "Avoid the cliché of a difficult exam. Think of a time you had to interpret incomplete evidence—maybe a research paper where sources contradicted each other. Show how you reasoned through it."
+    },
+    {
+     "sp": "W",
+     "en": "Actually, last semester I wrote a paper on postwar clothing rationing, and the primary documents were full of gaps. I had to infer a lot from factory records."
+    },
+    {
+     "sp": "M",
+     "en": "Perfect. That's exactly the kind of analytical thinking they want. Also, mention that you're comfortable giving presentations, since interns lead gallery talks."
+    },
+    {
+     "sp": "W",
+     "en": "I'm a bit nervous about public speaking, but I've done it in class. Should I address that weakness directly?"
+    },
+    {
+     "sp": "M",
+     "en": "Frame it as growth. Say you've been working on it and give an example of improvement. Authenticity matters more than claiming to be flawless."
+    },
+    {
+     "sp": "W",
+     "en": "Okay. One last thing—should I email the curator directly or just submit through the portal?"
+    },
+    {
+     "sp": "M",
+     "en": "Follow the portal instructions, but a brief, polite email to express interest is acceptable if you've met the curator at an event. Don't overdo it."
+    },
+    {
+     "sp": "W",
+     "en": "Got it. Thanks so much. I feel much more confident now."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "How to prepare a competitive internship application",
+      "Why history majors should avoid art museums",
+      "What to complain about in the internship program",
+      "How to catalog garments without any training"
+     ],
+     "answer": 0,
+     "explain": "对话围绕如何申请时尚博物馆实习展开，涉及背景匹配、文书写作和联系策展人，故A项正确。B项把建议曲解为劝阻历史专业学生进入艺术行业；C项无中生有，对话未提抱怨；D项只涉及培训细节，不能概括主旨。",
+     "evidence": "I'm here about the summer internship at the city fashion museum.",
+     "id": "l1_1"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the man, what do museum curators value most?",
+     "options": [
+      "A degree in art history",
+      "Research and writing abilities",
+      "Experience with textile handling",
+      "Knowledge of public speaking"
+     ],
+     "answer": 1,
+     "explain": "男士说博物馆更看重研究技能而非特定学位，需要能追溯来源并清晰写作的人，故B项正确。A项与原文相反；C项原文说博物馆会提供培训；D项是申请建议中的加分项，并非最看重的内容。",
+     "evidence": "Not necessarily. The museum's curator told me they value research skills more than a specific degree. They need someone who can trace the provenance of items and write clearly for the public.",
+     "id": "l1_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What does the man imply about the application essay?",
+     "options": [
+      "It should highlight academic awards.",
+      "It should hide the applicant's weaknesses.",
+      "It should demonstrate analytical reasoning.",
+      "It should list all relevant coursework."
+     ],
+     "answer": 2,
+     "explain": "男士建议写解读不完整证据的经历，并说明如何推理，暗示文书应展示分析能力，故C项正确。A项未提及奖项；B项与原文建议坦诚面对弱点相反；D项只是背景信息，并非文书重点。",
+     "evidence": "Show how you reasoned through it.",
+     "id": "l1_3"
+    },
+    {
+     "type": "attitude",
+     "stem": "How does the woman feel at the end of the conversation?",
+     "options": [
+      "Relieved and more assured",
+      "Confused and uncertain",
+      "Disappointed by the advice",
+      "Anxious about the deadline"
+     ],
+     "answer": 0,
+     "explain": "女士最后说现在自信多了，表明她感到宽慰并更有把握，故A项正确。B项与结尾情绪相反；C项无依据，她对建议表示感激；D项对话未提及截止日期带来的焦虑。",
+     "evidence": "Got it. Thanks so much. I feel much more confident now.",
+     "id": "l1_4"
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "In the decades following the Second World War, many newly independent nations confronted a common and deeply complicated challenge: how to dress their citizens in a manner that reflected both the promise of modernity and a distinctive sense of national identity. Colonial rule had often imposed foreign styles and imported tastes, and independence naturally brought with it a strong desire to break from that lingering legacy. Yet simply rejecting imported clothing was not a practical option, especially at a time when local textile industries were still in their early stages of development and could hardly meet national demand. Governments therefore responded with a range of strategies. Some established state-run design institutes that were specifically tasked with creating a distinctive national wardrobe. These institutes employed artists and designers who carefully studied folk costumes, historical garments, and regional crafts, hoping to distill a recognizable style that could be mass-produced. The goal was not merely aesthetic; clothing was widely seen as a tool for building a shared sense of belonging in young and diverse states. However, the gap between design and daily life often proved wide. Factories, judged by output targets rather than quality, often produced garments that differed from the elegant prototypes shown in state magazines. Consumers, meanwhile, sometimes preferred imported or second-hand clothes, which they associated with better quality or higher status. As a result, the national style promoted by governments did not always take root in ordinary wardrobes. Still, the legacy of these efforts is visible today. Many postcolonial fashion houses have revived and reinterpreted the motifs and techniques that state institutes once documented. What began as a political project has, in some cases, evolved into a source of cultural pride and a foundation for contemporary design industries."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The economic causes of clothing shortages in new states",
+      "How postcolonial governments used fashion to build identity",
+      "Why imported clothes were superior to locally made ones",
+      "The decline of folk costume traditions in modern nations"
+     ],
+     "answer": 1,
+     "explain": "文章讨论新独立国家如何通过国家设计机构、民族服饰研究等方式利用时尚构建国家认同，并提及实施困难与当代遗产。B项正确。A项仅涉及工厂问题；C项是消费者偏好，非主旨；D项与原文相反。",
+     "evidence": "In the decades following the Second World War, many newly independent nations confronted a common and deeply complicated challenge: how to dress their citizens in a manner that reflected both the promise of modernity and a distinctive sense of national identity."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What did state-run design institutes aim to do?",
+     "options": [
+      "Ban all imported clothing immediately",
+      "Train workers for heavy industry",
+      "Create a mass-producible national style",
+      "Preserve folk costumes in museums"
+     ],
+     "answer": 2,
+     "explain": "原文说这些机构研究民间服饰，希望提炼出可大规模生产的民族风格。C项正确。A项过于绝对；B项张冠李戴；D项偷换概念，研究不等于博物馆保存。",
+     "evidence": "hoping to distill a recognizable style that could be mass-produced."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about consumers' response to national styles?",
+     "options": [
+      "They enthusiastically adopted state-designed clothes.",
+      "They were indifferent to clothing quality.",
+      "They sometimes favored foreign or used garments.",
+      "They demanded stricter output targets."
+     ],
+     "answer": 2,
+     "explain": "原文指出消费者有时偏好进口或二手服装，认为质量更好或地位更高，可推断民族风格未完全被接受。C项正确。A项与原文相反；B项曲解；D项无依据。",
+     "evidence": "Consumers, meanwhile, sometimes preferred imported or second-hand clothes, which they associated with better quality or higher status."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Soviet Fashion and the Planned Economy",
+   "passage": "In the early decades of the Soviet Union, Communist authorities generally dismissed fashion as a bourgeois affectation. That attitude shifted in the second half of the twentieth century, when the state cultivated fashion houses dedicated to developing distinctly Soviet styles. These institutions were not merely design studios; they were also instruments for shaping the \"new Soviet person,\" who would harmonize individual and social needs.\n\nThe first fashion house opened in Moscow in 1934 but soon closed because of World War II, reopening only in 1944. It expanded in the postwar years as clothing and shoe factories recovered. Over the following years, a dozen more houses opened across the Soviet republics, and by 1977 the number had reached thirty-eight. Some designed clothes of all kinds, while others specialized in products such as hosiery or women's outerwear. The original Moscow location became the All-Union Fashion House, a clearinghouse for developing and sharing ideas across the network.\n\nEmployees were instructed to use inexpensive materials, even when making samples for international exhibitions. Yet designers had room to explore creative ideas. They took group trips to culturally and historically significant locations for inspiration, and some received a free \"creative day\" once a week to visit museums or libraries or to spend time outdoors. Authorities also encouraged them to study folk traditions, viewing aesthetic principles that emerged \"organically\" as necessarily harmonious. Designers from Lviv, Ukraine, for example, traveled to villages in the Carpathian Mountains alongside scholars of folk art to study the materials and styles used by artisans. They also drew on patriotic motifs, for instance, using material from military overcoats in women's clothes.\n\nHowever, the designers' visions did not always translate to the streets. The Soviet Union focused much of its capital on heavy industry, which sometimes resulted in insufficient materials, equipment, and labor in light industries such as garment-making. also, under the metrics of the planned economy, factories were judged more on the quantity than on the quality of their products, which encouraged cutting corners to reach goals. As a result, the elegant prototypes shown in state magazines often differed from what ordinary citizens could buy.\n\nBeyond designing clothes, the fashion houses were tasked with helping to create the \"new Soviet person.\" They published magazines and booklets explaining Soviet fashion as simple, modest, convenient, and tasteful. They also communicated with the public domestically and with peers abroad using fashion shows. They opened exhibition halls and hired models, who were chosen not just for their looks but also for their standing as good Communist Party members with language skills that would allow them to represent their country internationally. Fashion shows were often held at factories, universities, and other public locations, and they included talks by art critics and designers who explained the appropriate situation for each item of clothing and how to style it.\n\nin the end, the fashion houses left a mixed legacy. They succeeded in documenting folk techniques and in training designers, yet their influence on everyday wardrobes was limited by economic constraints and by consumers' preference for imported or second-hand clothes.",
+   "source": {
+    "name": "JSTOR Daily",
+    "url": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen/"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What does the passage mainly discuss?",
+     "options": [
+      "The economic causes of clothing shortages in the USSR",
+      "How Soviet fashion houses pursued style under state planning",
+      "Why Soviet consumers rejected all domestically made clothes",
+      "The role of military uniforms in Soviet women's fashion"
+     ],
+     "answer": 1,
+     "explain": "文章围绕苏联时尚机构在计划经济下如何追求风格、面临限制及其遗产展开，B项正确。A项仅涉及第四段经济原因；C项绝对化，原文说“有时偏好”进口货；D项只是第三段细节。",
+     "evidence": "when the state cultivated fashion houses dedicated to developing distinctly Soviet styles.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What was the function of the All-Union Fashion House?",
+     "options": [
+      "It trained models for international shows.",
+      "It set quality standards for light industry.",
+      "It produced military overcoats for women.",
+      "It coordinated ideas across the fashion houses."
+     ],
+     "answer": 3,
+     "explain": "原文称莫斯科原址成为全联盟时装屋，是发展和分享理念的交流中心，D项正确。A项张冠李戴，模特由各时装屋雇用；B项偷换概念，原文未提设定质量标准；C项偷换概念，军用大衣只是设计灵感。",
+     "evidence": "The original Moscow location became the All-Union Fashion House, a clearinghouse for developing and sharing ideas across the network.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "Why did factory products often differ from design prototypes?",
+     "options": [
+      "Designers refused to share their patterns.",
+      "Factories were evaluated mainly on output quantity.",
+      "Materials for light industry were too expensive.",
+      "Consumers demanded foreign styles."
+     ],
+     "answer": 1,
+     "explain": "原文指出工厂按产量而非质量评判，导致偷工减料，产品与原型不符，B项正确。A项无依据；C项原文说材料不足而非太贵；D项是消费者偏好，非工厂产品差异原因。",
+     "evidence": "factories were judged more on the quantity than on the quality of their products, which encouraged cutting corners to reach goals.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the fashion houses' influence on daily wardrobes?",
+     "options": [
+      "It was stronger than their influence on design training.",
+      "It was limited by economic and consumer factors.",
+      "It eliminated the market for second-hand clothes.",
+      "It was greatest in the Carpathian Mountain villages."
+     ],
+     "answer": 1,
+     "explain": "末段指出其日常衣橱影响受经济约束和消费者偏好进口或二手服装的限制，B项正确。A项与原文相反；C项绝对化；D项张冠李戴，Carpathian是设计调研地。",
+     "evidence": "their influence on everyday wardrobes was limited by economic constraints and by consumers' preference for imported or second-hand clothes.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"clearinghouse\" in Paragraph 2 is closest in meaning to ______.",
+     "options": [
+      "a central hub for exchanging information",
+      "a factory for clearing textile waste",
+      "a bank for financing fashion shows",
+      "a museum for preserving old garments"
+     ],
+     "answer": 0,
+     "explain": "clearinghouse在语境中指发展和分享理念的交流中心，A项正确。B项望文生义，将clearing误解为清理；C项偷换概念，未提金融；D项张冠李戴，与保存旧衣无关。",
+     "evidence": "a clearinghouse for developing and sharing ideas across the network.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "The first fashion house opened in Moscow in 1934 but soon closed because of World War II, reopening only in 1944. It [1] in the postwar years as clothing and shoe factories [2]. Over the following years, a dozen more houses opened across the Soviet republics, and by 1977 the number had reached thirty-eight. Some designed clothes of all kinds, while others specialized in products such as hosiery or women's outerwear. The original Moscow [3] became the All-Union Fashion House, a clearinghouse for developing and sharing ideas across the network.\n\nEmployees were instructed to use [4] materials, even when making samples for international exhibitions. Yet designers had room to explore creative ideas. They took group trips to culturally and historically significant [5] for inspiration, and some received a free \"creative day\" once a week to visit museums or libraries or to spend time outdoors. Authorities also encouraged them to study folk traditions, viewing [6] principles that emerged \"organically\" as necessarily harmonious. Designers from Lviv, Ukraine, for example, traveled to villages in the Carpathian Mountains alongside scholars of folk art to study the materials and styles used by artisans. They also drew on patriotic motifs, for [7], using material from military overcoats in women's clothes.\n\nHowever, the designers' visions did not always [8] to the streets. The Soviet Union focused much of its capital on heavy industry, which sometimes resulted in insufficient materials, [9], and labor in light industries such as garment-making. Moreover, under the metrics of the planned economy, factories were judged more on the quantity than on the quality of their products, which encouraged cutting corners to reach goals. As a result, the elegant prototypes shown in state magazines often [10] from what ordinary citizens could buy.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "accessory"
+    },
+    {
+     "label": "B",
+     "word": "aesthetic"
+    },
+    {
+     "label": "C",
+     "word": "differed"
+    },
+    {
+     "label": "D",
+     "word": "distill"
+    },
+    {
+     "label": "E",
+     "word": "equipment"
+    },
+    {
+     "label": "F",
+     "word": "expanded"
+    },
+    {
+     "label": "G",
+     "word": "extensive"
+    },
+    {
+     "label": "H",
+     "word": "inexpensive"
+    },
+    {
+     "label": "I",
+     "word": "instance"
+    },
+    {
+     "label": "J",
+     "word": "location"
+    },
+    {
+     "label": "K",
+     "word": "locations"
+    },
+    {
+     "label": "L",
+     "word": "overcome"
+    },
+    {
+     "label": "M",
+     "word": "recovered"
+    },
+    {
+     "label": "N",
+     "word": "symposium"
+    },
+    {
+     "label": "O",
+     "word": "translate"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "expanded",
+     "lower": "expanded",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "扩大",
+     "context": "It expanded in the postwar years as clothing and shoe factories [2]."
+    },
+    {
+     "index": 2,
+     "word": "recovered",
+     "lower": "recovered",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "M",
+     "gloss": "恢复，重新获得",
+     "context": "It [1] in the postwar years as clothing and shoe factories recovered."
+    },
+    {
+     "index": 3,
+     "word": "location",
+     "lower": "location",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "位置，场所",
+     "context": "The original Moscow location became the All-Union Fashion House, a clearinghouse for developing and sharing ideas across the network."
+    },
+    {
+     "index": 4,
+     "word": "inexpensive",
+     "lower": "inexpensive",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "花费不多的，廉价的",
+     "context": "Employees were instructed to use inexpensive materials, even when making samples for international exhibitions."
+    },
+    {
+     "index": 5,
+     "word": "locations",
+     "lower": "locations",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "K",
+     "gloss": "位置，场所",
+     "context": "They took group trips to culturally and historically significant locations for inspiration, and some received a free \"creative day\" once a week to visit museums or libraries or to spend time outdoors."
+    },
+    {
+     "index": 6,
+     "word": "aesthetic",
+     "lower": "aesthetic",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "B",
+     "gloss": "美学的， 审美的； 悦目的， 雅致的",
+     "context": "Authorities also encouraged them to study folk traditions, viewing aesthetic principles that emerged \"organically\" as necessarily harmonious."
+    },
+    {
+     "index": 7,
+     "word": "instance",
+     "lower": "instance",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "I",
+     "gloss": "情况，例子",
+     "context": "They also drew on patriotic motifs, for instance, using material from military overcoats in women's clothes."
+    },
+    {
+     "index": 8,
+     "word": "translate",
+     "lower": "translate",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "However, the designers' visions did not always translate to the streets."
+    },
+    {
+     "index": 9,
+     "word": "equipment",
+     "lower": "equipment",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "装备，设备，配备",
+     "context": "The Soviet Union focused much of its capital on heavy industry, which sometimes resulted in insufficient materials, equipment, and labor in light industries such as garment-making."
+    },
+    {
+     "index": 10,
+     "word": "differed",
+     "lower": "differed",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "不同，相异",
+     "context": "As a result, the elegant prototypes shown in state magazines often differed from what ordinary citizens could buy."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "JSTOR Daily",
+  "url": "https://daily.jstor.org/making-fashion-for-the-soviet-citizen/",
+  "long_sentences": [
+   {
+    "en": "They opened exhibition halls and hired models, who were chosen not just for their looks but also for their standing as good Communist Party members with language skills that would allow them to represent their country internationally.",
+    "words": 37
+   },
+   {
+    "en": "They took group trips to culturally and historically significant locations for inspiration, and some designers got a free “creative day” once a week to visit museums or libraries or spend time outdoors.",
+    "words": 32
+   },
+   {
+    "en": "But, as historian Olha Korniienko writes, that changed in the second half of the twentieth century, when the USSR cultivated fashion houses that sought to develop distinctly Soviet styles .",
+    "words": 30
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-07T11:03:43",
+ "difficulty": {
+  "score": 74,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 341,
+    "asl": 9.7,
+    "flesch": 65.7,
+    "fkgl": 6.5,
+    "long_sent": 0.0,
+    "beyond": 0.088,
+    "in_band": true,
+    "score": 87
+   },
+   {
+    "type": "passage_listening",
+    "words": 288,
+    "asl": 20.6,
+    "flesch": 35.0,
+    "fkgl": 13.5,
+    "long_sent": 0.143,
+    "beyond": 0.056,
+    "in_band": false,
+    "score": 63
+   },
+   {
+    "type": "reading",
+    "words": 506,
+    "asl": 21.1,
+    "flesch": 36.3,
+    "fkgl": 13.4,
+    "long_sent": 0.208,
+    "beyond": 0.071,
+    "in_band": false,
+    "score": 57
+   },
+   {
+    "type": "banked_cloze",
+    "words": 285,
+    "asl": 19.0,
+    "flesch": 36.8,
+    "fkgl": 12.9,
+    "long_sent": 0.067,
+    "beyond": 0.084,
+    "in_band": true,
+    "score": 87
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 74（接近六级），与六级区间有偏差。"
+}
