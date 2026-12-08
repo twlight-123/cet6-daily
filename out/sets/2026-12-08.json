@@ -1,0 +1,523 @@
+{
+ "id": "2026-12-08",
+ "date": "2026-12-08",
+ "title": "Venus may have been habitable once, but not for long",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 533,
+  "sentences": 24,
+  "avg_sentence_len": 22.2,
+  "flesch_ease": 44.8,
+  "flesch_grade": 12.5,
+  "hard_word_ratio": 0.09,
+  "long_sent_ratio": 0.25,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A graduate student and her supervisor discuss a modeling project on planetary habitability.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Professor, I've been running the climate model for our exoplanet project, and I keep getting a shorter habitable period than the textbook estimates suggest."
+    },
+    {
+     "sp": "M",
+     "en": "That's interesting. Most textbooks assume the planet's rotation rate stays fixed over its entire history. Did you vary the spin in your simulations?"
+    },
+    {
+     "sp": "W",
+     "en": "Not at first. But then I noticed the atmospheric tides in my output were changing the rotation speed, so I coupled the rotation to the climate model."
+    },
+    {
+     "sp": "M",
+     "en": "Good catch. Atmospheric tides can transfer momentum from the day side to the night side. If the planet spins faster, what happens to its cloud layer?"
+    },
+    {
+     "sp": "W",
+     "en": "The clouds get thinner, so less sunlight is reflected away. The surface absorbs more heat, and the planet warms up faster than I expected."
+    },
+    {
+     "sp": "M",
+     "en": "So the very feedback that keeps the planet cool could actually undermine its habitability over time. How long did your habitable phase last on average?"
+    },
+    {
+     "sp": "W",
+     "en": "About 130 million years, with a maximum of 300 million when I tried to be conservative. That's much shorter than the billions of years some papers claim."
+    },
+    {
+     "sp": "M",
+     "en": "And that has implications for how likely we are to find life on such planets, doesn't it? A short window makes detection much harder."
+    },
+    {
+     "sp": "W",
+     "en": "Exactly. But I'm worried about the observational side. Even with future landers, the surface record may be erased by later geological activity."
+    },
+    {
+     "sp": "M",
+     "en": "That's a fair concern. For your paper, I'd suggest you present the model results clearly and then discuss the observational uncertainty as a separate section."
+    },
+    {
+     "sp": "W",
+     "en": "Should I also compare my results with the earlier Venus studies that assumed a constant rotation rate?"
+    },
+    {
+     "sp": "M",
+     "en": "Yes, definitely. That comparison will show why coupling rotation and climate matters. Just be careful not to overstate what a single model can prove."
+    },
+    {
+     "sp": "W",
+     "en": "Understood. I'll revise the discussion and send you a draft by Friday."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The supervisor's previous research on Venus",
+      "The student's modeling results and how to present them",
+      "The design of a future lander mission",
+      "The student's difficulty in finding a research topic"
+     ],
+     "answer": 1,
+     "explain": "对话围绕学生模型结果（可居住期短）及导师建议如何呈现展开，A 项同义概括。B 项张冠李戴，导师未谈自己研究；C 项偷换概念，lander 只是学生担忧的细节；D 项无中生有，学生已有明确课题。",
+     "evidence": "For your paper, I'd suggest you present the model results clearly and then discuss the observational uncertainty as a separate section."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What did the student initially fail to vary in her simulations?",
+     "options": [
+      "The amount of sunlight received",
+      "The thickness of the cloud layer",
+      "The planet's rotation speed",
+      "The length of the habitable period"
+     ],
+     "answer": 2,
+     "explain": "学生说“Not at first”后才把自转与气候模型耦合，说明最初未改变自转速度，A 项正确。B 项是结果而非初始变量；C 项是模型输入但非她忽略的；D 项是可居住期长度，非变量。",
+     "evidence": "Not at first. But then I noticed the atmospheric tides in my output were changing the rotation speed, so I coupled the rotation to the climate model."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the effect of faster rotation on habitability?",
+     "options": [
+      "It weakens the cooling cloud cover and accelerates warming",
+      "It strengthens cloud cover and extends the habitable period",
+      "It has no measurable impact on surface temperature",
+      "It directly causes geological activity to erase surface records"
+     ],
+     "answer": 0,
+     "explain": "学生指出自转加快使云层变薄、反射减少、表面升温，A 项为同义推断。B 项因果倒置；C 项与对话相反；D 项将地质活动与自转混为一谈，属偷换概念。",
+     "evidence": "The clouds get thinner, so less sunlight is reflected away. The surface absorbs more heat, and the planet warms up faster than I expected."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the supervisor's attitude toward the student's findings?",
+     "options": [
+      "Supportive but cautious about overclaiming",
+      "Doubtful that the model is worth pursuing",
+      "Indifferent to the observational uncertainty",
+      "Confident that the results prove past life"
+     ],
+     "answer": 0,
+     "explain": "导师肯定发现（Good catch）并建议比较，但提醒“be careful not to overstate”，A 项准确。B 项与鼓励态度相反；C 项导师明确称担忧“fair concern”；D 项导师未提生命证据。",
+     "evidence": "Just be careful not to overstate what a single model can prove."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When astronomers assess whether a distant planet could support life, they usually focus on its distance from its star and the composition of its atmosphere. A new line of research suggests that another factor deserves equal attention: the planet's rotation. According to a recent modeling study, a planet's spin can interact with its climate in ways that sharply limit how long it remains habitable. The researchers began with a simple observation. On a slowly rotating planet, heat from the sunlit side is carried to the night side by atmospheric tides. These tides can drag on the surface and gradually speed up the planet's rotation. As the spin increases, cloud cover thins, less sunlight is reflected back to space, and the surface absorbs more heat. The planet then warms until a runaway greenhouse effect makes it uninhabitable. In their simulations, the habitable phase lasted about 130 million years on average, with a maximum of 300 million years under conservative assumptions. That is far shorter than the billions of years assumed in many earlier studies, which tended to treat rotation as fixed. The finding matters for the search for life beyond Earth, because a short habitable window makes it much less likely that we will detect signs of biology on such planets. The work also carries a warning for our own understanding of Venus. If Venus once had liquid water, its habitable period may have been brief, and later geological activity may have erased most of the surface evidence. Even with future orbiters and landers, reconstructing that early history will be extremely difficult. The researchers therefore present their results not as a final answer but as a reason to rethink how planetary habitability is modeled."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "How rotation can shorten a planet's habitable period",
+      "Why Venus is unsuitable for future human settlement",
+      "How cloud cover alone determines surface temperature",
+      "Why astronomers should abandon the search for life"
+     ],
+     "answer": 0,
+     "explain": "文章开篇即指出自转与气候的相互作用会大幅限制行星的可居住时长，后文围绕此展开。B项过度推断，文中未谈人类定居；C项绝对化，云层只是因素之一；D项无中生有，文章未建议放弃搜索。",
+     "evidence": "According to a recent modeling study, a planet's spin can interact with its climate in ways that sharply limit how long it remains habitable.",
+     "id": "l2_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What role do atmospheric tides play according to the passage?",
+     "options": [
+      "They transfer heat and speed up the planet's rotation",
+      "They erase geological records on the surface",
+      "They reflect sunlight and cool the planet's surface",
+      "They prevent the formation of cloud cover"
+     ],
+     "answer": 0,
+     "explain": "原文明确说大气潮将热量从昼侧带到夜侧，并拖动表面加速自转。B项张冠李戴，是地质活动的作用；C项偷换概念，反射阳光的是云层；D项与原文相反，潮汐加速自转后云层才变薄。",
+     "evidence": "On a slowly rotating planet, heat from the sunlit side is carried to the night side by atmospheric tides. These tides can drag on the surface and gradually speed up the planet's rotation.",
+     "id": "l2_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What does the passage imply about finding life on Venus-like planets?",
+     "options": [
+      "A brief habitable window makes detection less likely",
+      "Life signs would be easy to detect with landers",
+      "Venus-like planets are too distant to study",
+      "Geological activity preserves evidence of early life"
+     ],
+     "answer": 0,
+     "explain": "原文指出短可居住窗口使探测生命迹象的可能性大大降低，A项为同义推断。B项与原文“extremely difficult”相反；C项无依据；D项因果倒置，地质活动是抹去而非保存证据。",
+     "evidence": "The finding matters for the search for life beyond Earth, because a short habitable window makes it much less likely that we will detect signs of biology on such planets.",
+     "id": "l2_3"
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Venus and the Fragility of Habitability",
+   "passage": "Venus may have been habitable once, but not for long. The very conditions that could have made it temperate in the past would have quickly ended that period, preventing our planetary neighbour from remaining the Earth twin it probably started out as.\n\nToday, the surface of Venus is profoundly hostile to life, with an average temperature of about 467°C. But some researchers have suggested that it could have been habitable, with temperatures low enough for liquid water, for billions of years before its atmosphere began trapping too much heat and triggered a runaway greenhouse effect.\n\nHowever, studies of the evolution of Venus's atmosphere tend to assume that its rotation has remained the same throughout its lifespan. Andrea Salazar and Robin Wordsworth suspected that this oversimplified things. They built a model that coupled atmospheric conditions and the planet's rotation to see how that might have affected its habitability.\n\nAfter running 50,000 simulations with varying initial conditions, they found a crucial interaction between habitability and rotation. When their simulated Venus had a habitable temperature, it created a powerful tide in the atmosphere as heat was redistributed from the sunlit side to the night side. This tide dragged along the surface, speeding up the planet's rotation.\n\nThe sped-up spin then weakened the very cloud cover that would have kept the planet cool by reflecting away sunlight. With that layer of protection gone, Venus gradually heated up and then underwent the runaway greenhouse effect that left it uninhabitable, as it is now.\n\nIn the simulations, Venus maintained its habitability early in its history for about 130 million years on average. \"The maximum duration we could achieve, even trying to be very conservative, was 300 million years,\" says Salazar. It is a far shorter temperate period than most previous research has suggested.\n\n\"Venus is this warning that planetary habitability can go really, really wrong,\" says Stephen Kane. \"You can actually ruin yourself by putting yourself in a habitable state.\" This isn't great news for anyone hoping to find signs of past life on Venus. \"Even 300 million years of Venus having oceans is pretty amazing, but if you're interested in an amount of time that's suitable for the development of life, then it becomes challenging,\" says Kane. It also means we are unlikely to find many habitable Venus-like planets around other stars, because the expected amount of time they spend in that temperate state is so small.\n\nHowever, it will be difficult to prove that this truly was what happened to Venus, regardless of how much data we get from planned orbiters or even landers. \"The entire surface of Venus has gone through dramatic changes over the past billion years, and that means that the history of Venus prior to that is very, very difficult to determine,\" says Kane.",
+   "source": {
+    "name": "New Scientist",
+    "url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main idea of the passage?",
+     "options": [
+      "Venus was never warm enough to support liquid water",
+      "Rotation-climate coupling may have made Venus habitable only briefly",
+      "Atmospheric tides are the sole cause of the runaway greenhouse effect",
+      "Future landers will easily reconstruct Venus's early history"
+     ],
+     "answer": 1,
+     "explain": "全文围绕自转与气候耦合导致可居住期短暂展开，B项准确概括。A项与原文相反；C项绝对化，潮汐只是机制之一；D项与末段“very difficult”矛盾。",
+     "evidence": "The very conditions that could have made it temperate in the past would have quickly ended that period, preventing our planetary neighbour from remaining the Earth twin it probably started out as.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did Salazar and Wordsworth's model couple?",
+     "options": [
+      "Solar radiation and geological activity",
+      "Surface temperature and cloud composition",
+      "Atmospheric conditions and planetary rotation",
+      "Ocean depth and atmospheric pressure"
+     ],
+     "answer": 2,
+     "explain": "原文明确说模型“coupled atmospheric conditions and the planet's rotation”，C项为同义改写。A项张冠李戴；B项无依据；D项偷换概念，原文未提海洋深度。",
+     "evidence": "They built a model that coupled atmospheric conditions and the planet's rotation to see how that might have affected its habitability.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What happened when the simulated planet's rotation sped up?",
+     "options": [
+      "The greenhouse effect weakened and the planet cooled",
+      "Cloud cover thickened and reflected more sunlight",
+      "Atmospheric tides stopped redistributing heat",
+      "Cloud cover thinned and more sunlight reached the surface"
+     ],
+     "answer": 3,
+     "explain": "原文说加速自转削弱云层，云层变薄后更多阳光到达表面，D项正确。A项因果倒置；B项与原文相反；C项与“dragged along the surface”矛盾。",
+     "evidence": "The sped-up spin then weakened the very cloud cover that would have kept the planet cool by reflecting away sunlight.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about finding habitable Venus-like planets?",
+     "options": [
+      "Their short temperate phase makes them rare to find",
+      "They are likely to host advanced life forms",
+      "Their rotation never changes over time",
+      "They are easier to detect than previously thought"
+     ],
+     "answer": 0,
+     "explain": "原文说温带期短使这类行星不易被发现，A项为同义推断。B项过度推断；C项与全文相反；D项与“unlikely to find many”矛盾。",
+     "evidence": "It also means we are unlikely to find many habitable Venus-like planets around other stars, because the expected amount of time they spend in that temperate state is so small.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"hostile\" in paragraph 2 is closest in meaning to ______.",
+     "options": [
+      "extremely unfavourable",
+      "mildly unpredictable",
+      "surprisingly attractive",
+      "relatively stable"
+     ],
+     "answer": 0,
+     "explain": "hostile在文中指金星表面环境对生命极端不利，A项“极其不利”最贴近。B项程度过轻；C项与文意相反；D项偷换概念，未体现敌意。",
+     "evidence": "Today, the surface of Venus is profoundly hostile to life, with an average temperature of about 467°C.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "When their simulated Venus had a habitable temperature, it created a powerful tide in the atmosphere as heat was redistributed from the sunlit side to the night side. This tide [1] along the surface, speeding up the planet's rotation. The sped-up spin then [2] the very cloud cover that would have kept the planet cool by reflecting away sunlight. With that layer of [3] gone, Venus gradually heated up and then [4] the runaway greenhouse effect that left it uninhabitable, as it is now.\n\nIn the simulations, Venus maintained its [5] early in its history for about 130 million years on average. \"The maximum [6] we could achieve, even trying to be very [7], was 300 million years,\" says Salazar. It is a far shorter [8] period than most previous research has suggested.\n\n\"Venus is this warning that [9] habitability can go really, really wrong,\" says Stephen Kane. \"You can actually ruin yourself by putting yourself in a habitable state.\"\n\nThis isn't great news for anyone hoping to find signs of past life on Venus. \"Even 300 million years of Venus having oceans is pretty amazing, but if you're interested in an amount of time that's suitable for the [10] of life, then it becomes challenging,\" says Kane. It also means we are unlikely to find many habitable Venus-like planets around other stars, because the expected amount of time they spend in that temperate state is so small.\n\nHowever, it will be difficult to prove that this truly was what happened to Venus, regardless of how much data we get from planned orbiters or even landers. \"The entire surface of Venus has gone through dramatic changes over the past billion years, and that means that the history of Venus prior to that is very, very difficult to determine,\" says Kane.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "conservative"
+    },
+    {
+     "label": "B",
+     "word": "development"
+    },
+    {
+     "label": "C",
+     "word": "dragged"
+    },
+    {
+     "label": "D",
+     "word": "duration"
+    },
+    {
+     "label": "E",
+     "word": "exposition"
+    },
+    {
+     "label": "F",
+     "word": "habitability"
+    },
+    {
+     "label": "G",
+     "word": "periodic"
+    },
+    {
+     "label": "H",
+     "word": "planetary"
+    },
+    {
+     "label": "I",
+     "word": "predict"
+    },
+    {
+     "label": "J",
+     "word": "protection"
+    },
+    {
+     "label": "K",
+     "word": "specimen"
+    },
+    {
+     "label": "L",
+     "word": "surpass"
+    },
+    {
+     "label": "M",
+     "word": "temperate"
+    },
+    {
+     "label": "N",
+     "word": "underwent"
+    },
+    {
+     "label": "O",
+     "word": "weakened"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "dragged",
+     "lower": "dragged",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "拖，拉；拖曳",
+     "context": "This tide dragged along the surface, speeding up the planet's rotation."
+    },
+    {
+     "index": 2,
+     "word": "weakened",
+     "lower": "weakened",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "减少，减弱",
+     "context": "The sped-up spin then weakened the very cloud cover that would have kept the planet cool by reflecting away sunlight."
+    },
+    {
+     "index": 3,
+     "word": "protection",
+     "lower": "protection",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "保护，警戒",
+     "context": "With that layer of protection gone, Venus gradually heated up and then [4] the runaway greenhouse effect that left it uninhabitable, as it is now."
+    },
+    {
+     "index": 4,
+     "word": "underwent",
+     "lower": "underwent",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "N",
+     "gloss": "",
+     "context": "With that layer of [3] gone, Venus gradually heated up and then underwent the runaway greenhouse effect that left it uninhabitable, as it is now."
+    },
+    {
+     "index": 5,
+     "word": "habitability",
+     "lower": "habitability",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "F",
+     "gloss": "",
+     "context": "In the simulations, Venus maintained its habitability early in its history for about 130 million years on average."
+    },
+    {
+     "index": 6,
+     "word": "duration",
+     "lower": "duration",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "持续，持久",
+     "context": "\"The maximum duration we could achieve, even trying to be very [7], was 300 million years,\" says Salazar."
+    },
+    {
+     "index": 7,
+     "word": "conservative",
+     "lower": "conservative",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "保守的，传统的",
+     "context": "\"The maximum [6] we could achieve, even trying to be very conservative, was 300 million years,\" says Salazar."
+    },
+    {
+     "index": 8,
+     "word": "temperate",
+     "lower": "temperate",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "It is a far shorter temperate period than most previous research has suggested."
+    },
+    {
+     "index": 9,
+     "word": "planetary",
+     "lower": "planetary",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "行星的",
+     "context": "\"Venus is this warning that planetary habitability can go really, really wrong,\" says Stephen Kane."
+    },
+    {
+     "index": 10,
+     "word": "development",
+     "lower": "development",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "发展；开发；生长",
+     "context": "\"Even 300 million years of Venus having oceans is pretty amazing, but if you're interested in an amount of time that's suitable for the development of life, then it becomes challenging,\" says Kane."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "New Scientist",
+  "url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "long_sentences": [
+   {
+    "en": "But some researchers have suggested that it could have been habitable, with temperatures low enough for liquid water on its surface, for billions of years before its atmosphere started trapping too much heat and kicked off a runaway greenhouse effect.",
+    "words": 40
+   },
+   {
+    "en": "The very conditions that could have made it habitable in the past would have quickly ended that period of habitability, preventing our planetary neighbour from remaining the Earth twin it probably started out as.",
+    "words": 34
+   },
+   {
+    "en": "“The entire surface of Venus has gone through dramatic changes over the past billion years, and that means that the history of Venus prior to that is very, very difficult to determine,” says Kane.",
+    "words": 34
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-08T15:28:07",
+ "difficulty": {
+  "score": 88,
+  "level": "六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 298,
+    "asl": 13.0,
+    "flesch": 58.6,
+    "fkgl": 8.3,
+    "long_sent": 0.0,
+    "beyond": 0.074,
+    "in_band": true,
+    "score": 86
+   },
+   {
+    "type": "passage_listening",
+    "words": 281,
+    "asl": 18.7,
+    "flesch": 47.5,
+    "fkgl": 11.3,
+    "long_sent": 0.067,
+    "beyond": 0.093,
+    "in_band": false,
+    "score": 66
+   },
+   {
+    "type": "reading",
+    "words": 460,
+    "asl": 21.9,
+    "flesch": 45.2,
+    "fkgl": 12.4,
+    "long_sent": 0.238,
+    "beyond": 0.085,
+    "in_band": true,
+    "score": 98
+   },
+   {
+    "type": "banked_cloze",
+    "words": 297,
+    "asl": 22.8,
+    "flesch": 48.3,
+    "fkgl": 12.2,
+    "long_sent": 0.231,
+    "beyond": 0.077,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 88（六级），与六级区间有偏差。"
+}

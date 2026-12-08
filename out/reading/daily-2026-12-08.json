@@ -1,0 +1,51 @@
+{
+ "id": "daily-2026-12-08",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-08",
+ "source_label": "每日一文 · New Scientist",
+ "title_en": "Venus may have been habitable once, but not for long",
+ "title_zh": "金星可能曾经适合居住，但时间不长",
+ "minutes": 4,
+ "paragraphs": [
+  {
+   "en": "Venus may have been hoist by its own petard. The very conditions that could have made it habitable in the past would have quickly ended that period of habitability, preventing our planetary neighbour from remaining the Earth twin it probably started out as.",
+   "zh": "金星或许是作茧自缚。过去那些本可以让它变得宜居的条件，恰恰会迅速终结那段宜居期，使这颗行星邻居无法一直保持它最初可能拥有的地球孪生状态。"
+  },
+  {
+   "en": "Today, the surface of Venus is profoundly hostile to life, with an average surface temperature of about 467°C (872°F). But some researchers have suggested that it could have been habitable, with temperatures low enough for liquid water on its surface, for billions of years before its atmosphere started trapping too much heat and kicked off a runaway greenhouse effect.",
+   "zh": "如今，金星表面对生命极为不友好，平均表面温度约为467°C（872°F）。但一些研究人员提出，金星曾经可能宜居，其表面温度低到足以存在液态水，并在大气开始截留过多热量、引发失控温室效应之前，维持了数十亿年。"
+  },
+  {
+   "en": "However, studies of the evolution of Venus’s atmosphere over time tend to assume that its rotation has remained the same for the entirety of its lifespan. Andrea Salazar at the Massachusetts Institute of Technology and Robin Wordsworth at Harvard University suspected that this oversimplified things. They built a model that coupled atmospheric conditions and the planet’s rotation to see how that might have affected its habitability.",
+   "zh": "然而，关于金星大气随时间演化的研究往往假定，在其整个寿命期间自转始终保持不变。麻省理工学院的安德烈娅·萨拉萨尔（Andrea Salazar）和哈佛大学的罗宾·华兹华斯（Robin Wordsworth）怀疑，这种假设把事情过度简化了。他们建立了一个将大气条件与行星自转耦合起来的模型，以考察这可能如何影响金星的宜居性。"
+  },
+  {
+   "en": "After running 50,000 simulations with varying initial conditions, they found there was a crucial interaction between the planet’s habitability and its rotation. When their simulated Venus had a habitable temperature, it created a powerful tide in the atmosphere as heat was redistributed from the sunlit side of the planet to the night side. This tide dragged along the surface, speeding up the planet’s rotation .",
+   "zh": "在用不同初始条件进行了5万次模拟后，他们发现，行星的宜居性与自转之间存在关键的相互作用。当模拟中的金星处于宜居温度时，随着热量从向阳面重新分布到夜面，大气中会产生强大的潮汐。这种潮汐拖曳地表，使行星自转加速。"
+  },
+  {
+   "en": "The sped-up spin then weakened the very cloud cover that would have kept the planet cool by reflecting away sunlight. With that layer of protection gone, Venus gradually heated up and then underwent the runaway greenhouse effect that left it uninhabitable, as it is now.",
+   "zh": "加速后的自转反过来削弱了那层本可通过反射阳光使行星保持凉爽的云层。随着这层保护消失，金星逐渐升温，随后经历了失控温室效应，最终变得像现在这样不宜居。"
+  },
+  {
+   "en": "In the simulations, Venus maintained its habitability early in its history for about 130 million years on average. “The maximum duration we could achieve, even trying to be very conservative, was 300 million years. That was very shocking to us,” says Salazar. It is a far shorter temperate period than most previous research has suggested.",
+   "zh": "在模拟中，金星在其历史早期平均维持了约1.3亿年的宜居状态。“即使尽量采取非常保守的设定，我们能达到的最长持续时间也只有3亿年。这让我们非常震惊，”萨拉萨尔说。这比此前大多数研究提出的温带期要短得多。"
+  },
+  {
+   "en": "“Venus is this warning that planetary habitability can go really, really wrong,” says Stephen Kane at the University of California, Riverside. “You can actually ruin yourself by putting yourself in a habitable state.”",
+   "zh": "“金星是一个警告：行星的宜居性可能出非常非常大的问题，”加州大学河滨分校的斯蒂芬·凯恩（Stephen Kane）说。“你实际上可能因为让自己进入宜居状态而毁掉自己。”"
+  },
+  {
+   "en": "This isn’t great news for anyone hoping to find signs of past life on Venus . “Even 300 million years of Venus having oceans is pretty amazing, but if you’re interested in an amount of time that’s suitable for the development of life, then it becomes challenging,” says Kane. It also means we are unlikely to find many habitable Venus-like planets around other stars, because the expected amount of time they spend in that temperate state is so small.",
+   "zh": "对于任何希望找到金星过去生命迹象的人来说，这都不是好消息。“即便金星有3亿年的海洋存在时间也相当惊人，但如果你感兴趣的是适合生命发展的时间长度，那就变得很有挑战性了，”凯恩说。这也意味着，我们不太可能在其他恒星周围找到许多宜居的类金星行星，因为它们在那种温带状态中预计停留的时间太短了。"
+  },
+  {
+   "en": "However, it will be difficult to prove that this truly was what happened to Venus, regardless of how much data we get from planned orbiters or even landers. “The entire surface of Venus has gone through dramatic changes over the past billion years, and that means that the history of Venus prior to that is very, very difficult to determine,” says Kane.",
+   "zh": "然而，无论我们从计划中的轨道器甚至着陆器获得多少数据，都很难证明金星确实经历了这样的过程。“金星整个表面在过去十亿年里经历了剧烈变化，这意味着金星在此之前的历史非常非常难以确定，”凯恩说。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://www.newscientist.com/article/2602741-venus-may-have-been-habitable-once-but-not-for-long/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS"
+}
