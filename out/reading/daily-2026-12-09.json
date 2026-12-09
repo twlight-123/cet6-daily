@@ -1,0 +1,39 @@
+{
+ "id": "daily-2026-12-09",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-09",
+ "source_label": "每日一文 · Science News",
+ "title_en": "Starting HPV shots earlier could protect more kids from cancer",
+ "title_zh": "更早接种HPV疫苗可以保护更多儿童免受癌症的侵害",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "The two-shot series of the human papillomavirus, or HPV, vaccine can prevent cervical, anal and other cancers. A study of more than 62,000 pediatric patients found that when children began the shots at 9- or 10-years-old, 62 percent completed the series by the age of 13 . That’s compared with only 45 percent of those who started at 11 or 12, researchers report December 2 in JAMA .",
+   "zh": "人乳头瘤病毒（HPV）疫苗的两剂次接种程序可预防宫颈癌、肛门癌及其他癌症。一项针对逾6.2万名儿科患者的研究发现，若儿童在9岁或10岁开始接种，62%能在13岁前完成全程接种；相比之下，11岁或12岁才开始接种者中，仅45%完成全程。研究人员于12月2日在《美国医学会杂志》（JAMA）上报告了这一结果。"
+  },
+  {
+   "en": "HPV is the most common sexually transmitted infection. While the immune system usually resolves an infection, occasionally the virus persists and can eventually cause cancer . The vaccine, recommended for girls and boys, is highly effective when given prior to HPV exposure. Health care providers aim to get kids fully vaccinated by 13, because the possibility of sexual activity rises in the early teen years and the immune response to the shots is greater in earlier compared with later adolescence .",
+   "zh": "HPV是最常见的性传播感染。免疫系统通常能清除感染，但病毒偶尔会持续存在，最终可能引发癌症。该疫苗推荐用于女孩和男孩，在接触HPV之前接种效果极佳。医务人员的目标是让儿童在13岁前完成全程接种，因为性行为发生的可能性在青春期早期就会上升，而且与青春期较晚阶段相比，较早阶段接种的免疫应答更强。"
+  },
+  {
+   "en": "The U.S. Advisory Committee for Immunization Practices recommends beginning the HPV shots at 11 or 12 but notes kids can start as early as 9. The American Academy of Pediatrics and the American Cancer Society recommend giving the shots from the ages of 9 to 12 .",
+   "zh": "美国免疫实践咨询委员会（ACIP）建议在11岁或12岁开始接种HPV疫苗，但指出儿童最早可从9岁开始。美国儿科学会（AAP）和美国癌症协会建议在9至12岁期间接种。"
+  },
+  {
+   "en": "Two other vaccines — Tdap, which protects against tetanus, diphtheria and whooping cough, and one to prevent meningococcal disease — are routinely given at 11 or 12. Around 89 percent of 13- to 17-year-olds had coverage with at least one dose of those in 2025. In comparison, receipt of the HPV vaccine lags: Only 78 percent of the teens were covered by at least one dose and only 63 percent were up to date with the HPV series in 2025.",
+   "zh": "另外两种疫苗——预防破伤风、白喉和百日咳的Tdap疫苗，以及预防脑膜炎球菌病的疫苗——通常在11岁或12岁常规接种。2025年，约89%的13至17岁青少年至少接种过其中一种疫苗的一剂。相比之下，HPV疫苗的接种率落后：2025年，仅78%的青少年至少接种过一剂，仅63%完成了最新推荐的HPV疫苗全程接种。"
+  },
+  {
+   "en": "Kempe and her colleagues conducted a clinical trial among 31 pediatric practices in Colorado and California from 2021 to 2026. The researchers randomized practices to start at the earlier or usual ages but kept other study interventions the same. The pediatricians in the 9 to 10 group reported that conversations with parents were shorter and easier, Kempe says, maybe because they could “focus more squarely on cancer prevention messaging.”",
+   "zh": "肯佩（Kempe）及其同事于2021年至2026年在科罗拉多州和加利福尼亚州的31家儿科诊所开展了一项临床试验。研究人员将各诊所随机分配至较早开始接种组或常规年龄开始接种组，其他研究干预措施保持一致。肯佩表示，9至10岁组的儿科医生报告称，与家长的沟通更简短、更轻松，或许是因为他们能够“更直接地聚焦于癌症预防信息”。"
+  },
+  {
+   "en": "The AAP is expected to release its latest child and adolescent immunization schedule in January 2027. There have been observational studies linking an earlier HPV vaccine start to completion by 13 , but the new study is the first to establish a direct effect. It may help convince the AAP committee updating the schedule “to give a preferential recommendation at 9 to 10” for the vaccine, Kempe says.",
+   "zh": "美国儿科学会预计将于2027年1月发布最新的儿童和青少年免疫接种时间表。此前已有观察性研究将较早开始接种HPV疫苗与13岁前完成全程接种联系起来，但这项新研究首次确立了直接的因果关系。肯佩表示，这可能有助于说服负责更新时间表的美国儿科学会委员会“优先推荐在9至10岁接种”该疫苗。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention"
+}

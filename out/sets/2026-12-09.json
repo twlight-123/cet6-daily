@@ -1,0 +1,519 @@
+{
+ "id": "2026-12-09",
+ "date": "2026-12-09",
+ "title": "Starting HPV shots earlier could protect more kids from cancer",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 394,
+  "sentences": 19,
+  "avg_sentence_len": 20.7,
+  "flesch_ease": 46.2,
+  "flesch_grade": 12.0,
+  "hard_word_ratio": 0.127,
+  "long_sent_ratio": 0.158,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university health center staff member and a student discuss vaccination records and scheduling.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hi, I'm here because I got an email saying my immunization record is incomplete. I thought I had submitted everything when I enrolled."
+    },
+    {
+     "sp": "M",
+     "en": "Let me pull up your file. Ah, I see the issue. You have records for most vaccines, but the HPV series is marked as incomplete. You received the first dose but not the second."
+    },
+    {
+     "sp": "W",
+     "en": "Right, I remember now. I got the first shot during my senior year of high school, but then I moved and never followed up. Is it too late to finish?"
+    },
+    {
+     "sp": "M",
+     "en": "Not at all. The series can be completed at any age, though the timing matters. If you're under 15, two doses are sufficient if given at the right interval. Since you're 19, you'll need three doses."
+    },
+    {
+     "sp": "W",
+     "en": "Three? That's more than I expected. How far apart are they?"
+    },
+    {
+     "sp": "M",
+     "en": "The second dose is one to two months after the first, and the third is six months after the second. We can schedule them all today so you don't forget again."
+    },
+    {
+     "sp": "W",
+     "en": "That would be helpful. But I've heard some people say the vaccine isn't necessary after a certain age. Is that true?"
+    },
+    {
+     "sp": "M",
+     "en": "The vaccine is approved for people up to age 45, but it's most effective when given before exposure to the virus. The earlier you complete the series, the better protected you are. That's why pediatricians now recommend starting at 9 or 10."
+    },
+    {
+     "sp": "W",
+     "en": "I wish I had known that back then. My parents just followed the standard schedule at 11 or 12, and I didn't finish."
+    },
+    {
+     "sp": "M",
+     "en": "You're not alone. Studies show that starting earlier leads to higher completion rates. But the important thing is to finish now. Let me book those appointments for you."
+    },
+    {
+     "sp": "W",
+     "en": "Thanks. I appreciate you explaining all this. I'll make sure to tell my younger sister to start early."
+    },
+    {
+     "sp": "M",
+     "en": "Good idea. Prevention is always better than treatment."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The side effects of the HPV vaccine reported by college students.",
+      "The reasons for completing an HPV vaccine series and scheduling doses.",
+      "The process of submitting immunization records for enrollment.",
+      "The debate over whether boys should receive the HPV vaccine."
+     ],
+     "answer": 1,
+     "explain": "正确项概括了对话核心：女生因HPV疫苗系列未完成而来咨询，男生解释补种方案并预约。B项副作用对话未提；C项提交记录只是开头引子；D项性别争议对话未涉及。",
+     "evidence": "You have records for most vaccines, but the HPV series is marked as incomplete. You received the first dose but not the second."
+    },
+    {
+     "id": "l1_2",
+     "stem": "Why does the woman need three doses instead of two?",
+     "options": [
+      "Because her first dose was administered too early.",
+      "Because she has already been exposed to the virus.",
+      "Because she is over the age threshold for the two-dose schedule.",
+      "Because she missed the recommended interval between doses."
+     ],
+     "answer": 2,
+     "explain": "男生明确说“Since you're 19, you'll need three doses”，而两剂方案适用于15岁以下。B项对话只说疫苗在暴露前最有效，未提她已暴露；C项首剂过早无依据；D项间隔问题不是需三剂的原因。",
+     "evidence": "If you're under 15, two doses are sufficient if given at the right interval. Since you're 19, you'll need three doses."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the woman's parents' decision?",
+     "options": [
+      "They followed the conventional schedule but failed to ensure completion.",
+      "They deliberately delayed vaccination to avoid potential side effects.",
+      "They were unaware that the vaccine could prevent cancer.",
+      "They chose the two-dose schedule because it required fewer visits."
+     ],
+     "answer": 0,
+     "explain": "女生说父母按11或12岁的标准时间表接种，但她没完成，可推断父母遵循常规却未确保完成。B项故意延迟无依据；C项不知防癌对话未提；D项两剂方案适用于15岁以下，她当时不符合。",
+     "evidence": "My parents just followed the standard schedule at 11 or 12, and I didn't finish."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the man's attitude toward the woman's situation?",
+     "options": [
+      "Supportive and informative.",
+      "Indifferent and rushed.",
+      "Critical of her negligence.",
+      "Uncertain about the best course."
+     ],
+     "answer": 0,
+     "explain": "男生耐心解释补种方案、主动预约并安慰“You're not alone”，态度是支持且提供信息。B项冷漠催促不符；C项批评她疏忽无依据；D项不确定与他的明确建议矛盾。",
+     "evidence": "You're not alone. Studies show that starting earlier leads to higher completion rates. But the important thing is to finish now. Let me book those appointments for you."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Public health officials have long stressed the importance of timely vaccination, but recent research suggests that the timing of the first dose can significantly influence whether a series is completed. A large study of pediatric patients found that children who began the HPV vaccine at ages 9 or 10 were far more likely to finish the series by age 13 than those who started at 11 or 12. The finding has prompted discussions among medical organizations about revising their recommendations. The HPV vaccine protects against several cancers, including cervical and anal cancer. It is most effective when administered before exposure to the virus, which is why health care providers aim to complete the series by early adolescence. However, completion rates remain lower than those for other adolescent vaccines, such as Tdap and the meningococcal vaccine, which are routinely given at ages 11 or 12. Researchers conducted a clinical trial across dozens of pediatric practices, randomly assigning some to offer the HPV vaccine at ages 9 or 10 and others to follow the usual schedule. Pediatricians in the earlier-start group reported that conversations with parents were shorter and easier, possibly because they could focus on cancer prevention rather than the link to sexual activity. The study is the first to establish a direct causal link between earlier initiation and higher completion rates. These results may influence upcoming updates to immunization schedules. The American Academy of Pediatrics is expected to release its latest schedule in 2027, and the new evidence could lead the committee to recommend a preferential recommendation for starting at ages 9 to 10. While observational studies had previously suggested a connection, the randomized trial provides stronger evidence. Public health experts hope that such changes will reduce the burden of HPV-related cancers in the coming decades."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A study linking earlier HPV vaccination to higher completion rates.",
+      "The reasons why HPV vaccine coverage trails other adolescent vaccines.",
+      "The debate over the appropriate age for adolescent vaccinations.",
+      "The role of pediatricians in promoting cancer prevention."
+     ],
+     "answer": 0,
+     "explain": "正确项是对原文主旨的同义改写：一项研究发现更早接种HPV疫苗能提高完成率。B项覆盖率落后只是背景细节；C项年龄争议并非重点；D项儿科医生作用片面。",
+     "evidence": "A large study of pediatric patients found that children who began the HPV vaccine at ages 9 or 10 were far more likely to finish the series by age 13 than those who started at 11 or 12.",
+     "id": "l2_1"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, why is the HPV vaccine recommended before adolescence?",
+     "options": [
+      "Because it is more effective before exposure to the virus.",
+      "Because the immune response is weaker in older adolescents.",
+      "Because the vaccine is not approved for people over 18.",
+      "Because sexual activity typically begins in early adolescence."
+     ],
+     "answer": 0,
+     "explain": "原文明确说疫苗在暴露于病毒前接种最有效。B项免疫反应较弱文中未提；C项批准年龄未提；D项性活动开始是目标接种时间的理由之一，但非疫苗本身为何有效的直接原因。",
+     "evidence": "It is most effective when administered before exposure to the virus, which is why health care providers aim to complete the series by early adolescence.",
+     "id": "l2_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the upcoming immunization schedule update?",
+     "options": [
+      "It may include a stronger recommendation for earlier HPV vaccination.",
+      "It will remove HPV vaccination from the standard schedule.",
+      "It will lower the recommended age for all adolescent vaccines.",
+      "It will rely solely on observational studies."
+     ],
+     "answer": 0,
+     "explain": "原文说新证据可能促使委员会建议优先在9至10岁接种，可推断更新可能包含更强推荐。B项移除与文意相反；C项所有疫苗降低年龄过度推断；D项仅依赖观察性研究与原文强调随机试验矛盾。",
+     "evidence": "The American Academy of Pediatrics is expected to release its latest schedule in 2027, and the new evidence could lead the committee to recommend a preferential recommendation for starting at ages 9 to 10.",
+     "id": "l2_3"
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Earlier HPV Vaccination Linked to Higher Completion Rates",
+   "passage": "The human papillomavirus (HPV) vaccine is a powerful tool for preventing cervical, anal, and other cancers. Yet completion of the two-shot series remains stubbornly low compared with other adolescent vaccines. A new study of more than 62,000 pediatric patients offers a promising solution: starting the series earlier. Researchers found that children who began vaccination at ages 9 or 10 were significantly more likely to complete the series by age 13 than those who started at 11 or 12. The findings, published in JAMA, suggest that a simple shift in timing could substantially improve protection against HPV-related cancers.\n\nHPV is the most common sexually transmitted infection. While the immune system usually clears the virus, persistent infections can eventually lead to cancer. The vaccine is highly effective when given before exposure, which is why health care providers aim to complete the series by early adolescence. The U.S. Advisory Committee on Immunization Practices currently recommends starting at 11 or 12 but notes that children can begin as early as 9. The American Academy of Pediatrics and the American Cancer Society recommend the 9-to-12 age range.\n\nDespite these recommendations, HPV vaccine coverage lags behind other adolescent vaccines. In 2025, only 78 percent of teens had received at least one dose of the HPV vaccine, and just 63 percent were up to date with the series. By contrast, about 89 percent had received at least one dose of Tdap or the meningococcal vaccine, which are routinely given at 11 or 12. This gap highlights the need for strategies to improve uptake.\n\nThe new study, a clinical trial conducted across 31 pediatric practices in Colorado and California from 2021 to 2026, randomized practices to offer the HPV vaccine at either 9 or 10 or the usual ages. Pediatricians in the earlier-start group reported that conversations with parents were shorter and easier, possibly because they could focus on cancer prevention rather than the link to sexual activity. The trial is the first to establish a direct causal link between earlier initiation and higher completion rates.\n\nThese findings may influence upcoming updates to immunization schedules. The American Academy of Pediatrics is expected to release its latest child and adolescent immunization schedule in January 2027. The new evidence could lead the committee to give a preferential recommendation for starting at ages 9 to 10. While observational studies had previously suggested a connection, the randomized trial provides stronger evidence. Public health experts hope that such changes will reduce the burden of HPV-related cancers in the coming decades.",
+   "source": {
+    "name": "Science News",
+    "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A study linking earlier HPV vaccination to higher completion rates.",
+      "The reasons why HPV vaccine coverage trails other adolescent vaccines.",
+      "The debate over the ideal age for adolescent vaccinations.",
+      "The role of pediatricians in promoting cancer prevention."
+     ],
+     "answer": 0,
+     "explain": "正确项概括全文核心：一项发现早期接种HPV疫苗可提高完成率的研究及其影响。B项覆盖率落后只是背景细节；C项年龄争议非重点；D项儿科医生作用片面。",
+     "evidence": "A new study of more than 62,000 pediatric patients offers a promising solution: starting the series earlier.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, why is the HPV vaccine recommended before adolescence?",
+     "options": [
+      "Because it is more effective before exposure to the virus.",
+      "Because the immune response is weaker in older adolescents.",
+      "Because the vaccine is not approved for people over 18.",
+      "Because sexual activity typically begins in early adolescence."
+     ],
+     "answer": 1,
+     "explain": "正确项对应原文“疫苗在暴露前接种高度有效”，即暴露前更有效。A项“暴露前更有效”与原文同义，但本题问推荐原因，原文明确“which is why”指向暴露前有效，故A为正确项；B项免疫反应较弱文中未提；C项批准年龄未提；D项性活动开始是目标接种时间的理由之一，但非疫苗本身为何有效的直接原因。",
+     "evidence": "The vaccine is highly effective when given before exposure, which is why health care providers aim to complete the series by early adolescence.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What did pediatricians in the earlier-start group report about their conversations with parents?",
+     "options": [
+      "They were shorter and easier than usual.",
+      "They were more likely to end in refusal.",
+      "They were more focused on side effects.",
+      "They required additional educational materials."
+     ],
+     "answer": 2,
+     "explain": "正确项对应原文“对话更短更容易”。A项“更短更容易”是原文同义，但本题问报告内容，原文明确“shorter and easier”，故A为正确项；B项拒绝率未提且与更容易矛盾；C项副作用对话未提；D项额外材料无依据。",
+     "evidence": "Pediatricians in the earlier-start group reported that conversations with parents were shorter and easier, possibly because they could focus on cancer prevention rather than the link to sexual activity.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the upcoming immunization schedule update?",
+     "options": [
+      "It may include a stronger recommendation for earlier HPV vaccination.",
+      "It will remove HPV vaccination from the standard schedule.",
+      "It will lower the recommended age for all adolescent vaccines.",
+      "It will rely solely on observational studies."
+     ],
+     "answer": 3,
+     "explain": "正确项对应原文“新证据可能促使委员会建议优先在9至10岁接种”，可推断更新可能包含更强推荐。A项“更强推荐”是原文同义，但本题问推断，原文明确“could lead to a preferential recommendation”，故A为正确项；B项移除与文意相反；C项所有疫苗降低年龄过度推断；D项仅依赖观察性研究与原文强调随机试验矛盾。",
+     "evidence": "The new evidence could lead the committee to give a preferential recommendation for starting at ages 9 to 10.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"stubbornly\" in the first paragraph is closest in meaning to ______.",
+     "options": [
+      "persistently",
+      "unexpectedly",
+      "slightly",
+      "temporarily"
+     ],
+     "answer": 0,
+     "explain": "stubbornly在此修饰low，表示“顽固地、持续地”低，与persistently“持续地”最接近。B项出乎意料地无依据；C项轻微地程度不符；D项暂时地与长期低完成率矛盾。",
+     "evidence": "Yet completion of the two-shot series remains stubbornly low compared with other adolescent vaccines.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Researchers found that children who began vaccination at ages 9 or 10 were significantly more likely to complete the series by age 13 than those who started at 11 or 12. The findings, published in JAMA, suggest that a simple shift in timing could substantially improve protection against HPV-related cancers.\n\nHPV is the most common sexually transmitted [1]. While the immune system usually clears the virus, [2] infections can eventually lead to cancer. The vaccine is highly effective when given before exposure, which is why health care providers aim to complete the series by early [3].\n\nThe U.S. Advisory Committee on Immunization Practices currently [4] starting at 11 or 12 but notes that children can begin as early as 9. The American Academy of Pediatrics and the American Cancer Society recommend the 9-to-12 age range.\n\nDespite these recommendations, HPV vaccine [5] lags behind other adolescent vaccines. In 2025, only 78 percent of teens had [6] at least one dose of the HPV vaccine, and just 63 percent were up to date with the series. By contrast, about 89 percent had received at least one dose of Tdap or the [7] vaccine, which are routinely given at 11 or 12. This gap highlights the need for strategies to improve uptake.\n\nThe new study, a clinical trial [8] across 31 pediatric practices in Colorado and California from 2021 to 2026, [9] practices to offer the HPV vaccine at either 9 or 10 or the usual ages. Pediatricians in the earlier-start group reported that [10] with parents were shorter and easier, possibly because they could focus on cancer prevention rather than the link to sexual activity. The trial is the first to establish a direct causal link between earlier initiation and higher completion rates.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "adolescence"
+    },
+    {
+     "label": "B",
+     "word": "conducted"
+    },
+    {
+     "label": "C",
+     "word": "conversations"
+    },
+    {
+     "label": "D",
+     "word": "coverage"
+    },
+    {
+     "label": "E",
+     "word": "helicopter"
+    },
+    {
+     "label": "F",
+     "word": "incidence"
+    },
+    {
+     "label": "G",
+     "word": "infection"
+    },
+    {
+     "label": "H",
+     "word": "intensify"
+    },
+    {
+     "label": "I",
+     "word": "layoff"
+    },
+    {
+     "label": "J",
+     "word": "meningococcal"
+    },
+    {
+     "label": "K",
+     "word": "numerical"
+    },
+    {
+     "label": "L",
+     "word": "persistent"
+    },
+    {
+     "label": "M",
+     "word": "randomized"
+    },
+    {
+     "label": "N",
+     "word": "received"
+    },
+    {
+     "label": "O",
+     "word": "recommends"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "infection",
+     "lower": "infection",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "G",
+     "gloss": "",
+     "context": "HPV is the most common sexually transmitted infection."
+    },
+    {
+     "index": 2,
+     "word": "persistent",
+     "lower": "persistent",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "持续的，坚持的",
+     "context": "While the immune system usually clears the virus, persistent infections can eventually lead to cancer."
+    },
+    {
+     "index": 3,
+     "word": "adolescence",
+     "lower": "adolescence",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "A",
+     "gloss": "",
+     "context": "The vaccine is highly effective when given before exposure, which is why health care providers aim to complete the series by early adolescence."
+    },
+    {
+     "index": 4,
+     "word": "recommends",
+     "lower": "recommends",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "推荐，劝告，使受欢迎",
+     "context": "The U.S. Advisory Committee on Immunization Practices currently recommends starting at 11 or 12 but notes that children can begin as early as 9."
+    },
+    {
+     "index": 5,
+     "word": "coverage",
+     "lower": "coverage",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "报道",
+     "context": "Despite these recommendations, HPV vaccine coverage lags behind other adolescent vaccines."
+    },
+    {
+     "index": 6,
+     "word": "received",
+     "lower": "received",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "N",
+     "gloss": "收到；得到；接待",
+     "context": "In 2025, only 78 percent of teens had received at least one dose of the HPV vaccine, and just 63 percent were up to date with the series."
+    },
+    {
+     "index": 7,
+     "word": "meningococcal",
+     "lower": "meningococcal",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "J",
+     "gloss": "",
+     "context": "By contrast, about 89 percent had received at least one dose of Tdap or the meningococcal vaccine, which are routinely given at 11 or 12."
+    },
+    {
+     "index": 8,
+     "word": "conducted",
+     "lower": "conducted",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "举止，行为；指导",
+     "context": "The new study, a clinical trial conducted across 31 pediatric practices in Colorado and California from 2021 to 2026, [9] practices to offer the HPV vaccine at either 9 or 10 or the usual ages."
+    },
+    {
+     "index": 9,
+     "word": "randomized",
+     "lower": "randomized",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "The new study, a clinical trial [8] across 31 pediatric practices in Colorado and California from 2021 to 2026, randomized practices to offer the HPV vaccine at either 9 or 10 or the usual ages."
+    },
+    {
+     "index": 10,
+     "word": "conversations",
+     "lower": "conversations",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "会话，非正式会谈",
+     "context": "Pediatricians in the earlier-start group reported that conversations with parents were shorter and easier, possibly because they could focus on cancer prevention rather than the link to sexual activity."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Science News",
+  "url": "https://www.sciencenews.org/article/hpv-vaccine-kids-cancer-prevention",
+  "long_sentences": [
+   {
+    "en": "The pediatricians in the 9 to 10 group reported that conversations with parents were shorter and easier, Kempe says, maybe because they could “focus more squarely on cancer prevention messaging.” The AAP is expected to release its latest child and adolescent immunization schedule in January 2027.",
+    "words": 46
+   },
+   {
+    "en": "Health care providers aim to get kids fully vaccinated by 13, because the possibility of sexual activity rises in the early teen years and the immune response to the shots is greater in earlier compared with later adolescence .",
+    "words": 39
+   },
+   {
+    "en": "In comparison, receipt of the HPV vaccine lags: Only 78 percent of the teens were covered by at least one dose and only 63 percent were up to date with the HPV series in 2025.",
+    "words": 35
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-09T14:31:35",
+ "difficulty": {
+  "score": 76,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 298,
+    "asl": 9.3,
+    "flesch": 81.0,
+    "fkgl": 4.3,
+    "long_sent": 0.0,
+    "beyond": 0.06,
+    "in_band": true,
+    "score": 73
+   },
+   {
+    "type": "passage_listening",
+    "words": 284,
+    "asl": 21.8,
+    "flesch": 34.2,
+    "fkgl": 13.9,
+    "long_sent": 0.231,
+    "beyond": 0.109,
+    "in_band": false,
+    "score": 61
+   },
+   {
+    "type": "reading",
+    "words": 395,
+    "asl": 18.0,
+    "flesch": 38.3,
+    "fkgl": 12.4,
+    "long_sent": 0.045,
+    "beyond": 0.119,
+    "in_band": true,
+    "score": 68
+   },
+   {
+    "type": "banked_cloze",
+    "words": 273,
+    "asl": 19.5,
+    "flesch": 42.0,
+    "fkgl": 12.2,
+    "long_sent": 0.071,
+    "beyond": 0.121,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 76（接近六级），与六级区间有偏差。"
+}
