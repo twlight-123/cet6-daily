@@ -1,0 +1,51 @@
+{
+ "id": "daily-2026-12-10",
+ "kind": "news",
+ "source": "daily",
+ "date": "2026-12-10",
+ "source_label": "每日一文 · ProPublica",
+ "title_en": "Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings",
+ "title_zh": "",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "The incoming heads of Congress’ veterans committees on Monday demanded that the Department of Veterans Affairs and its watchdog open investigations after ProPublica’s recent revelations about diminished care for veterans under the Trump administration. The lawmakers also pledged to hold hearings — which they will have the power to do in less than a month.",
+   "zh": "国会负责退伍军人事务的两个委员会即将上任的主席周一要求退伍军人事务部及其监督机构展开调查，此前ProPublica最近披露，在特朗普执政期间，退伍军人所获得的医疗服务有所减少。这些议员还承诺举行听证会——不到一个月后他们就将有权这样做。"
+  },
+  {
+   "en": "The letter from the soon-to-be heads of the Senate and House Veterans Affairs Committees adds significant pressure for the VA and Collins to address the critical staff shortages and rollbacks in care that ProPublica revealed.",
+   "zh": "参议院和众议院退伍军人事务委员会即将上任的负责人发出的这封信，给退伍军人事务部和柯林斯（Collins）增添了巨大压力，要求他们解决ProPublica所披露的严重人手短缺和医疗服务缩减问题。"
+  },
+  {
+   "en": "Last week, New Jersey’s Democratic congressional delegation — the state’s two senators and nine House members — also wrote to Collins , citing their concerns about the revelations in the story and demanding answers.",
+   "zh": "上周，新泽西州民主党国会代表团——该州的两名参议员和九名众议员——也致信柯林斯，对报道中披露的情况表示担忧并要求作出答复。"
+  },
+  {
+   "en": "The story profiled one VA hospital, in East Orange, New Jersey, which had to roll back surgeries and other services as it and its affiliated facilities in the state lost nearly a tenth of their staff, including doctors, nurses and many other positions that make the hospital run.",
+   "zh": "这篇报道详细描述了一家退伍军人事务部医院，位于新泽西州东奥兰治（East Orange）。由于该医院及其在该州的附属机构失去了近十分之一的员工，包括医生、护士以及许多维持医院运转的其他岗位人员，该医院不得不缩减手术和其他服务。"
+  },
+  {
+   "en": "Our investigation also found that other VA hospitals have faced similar issues. In Albuquerque, New Mexico, the VA hospital stopped surgeries for severe heart attacks. The VA hospital near St. Petersburg, Florida, similarly suspended lung and spine surgeries for months. And in both Minneapolis and East Orange, the VA had to suspend radiation treatment.",
+   "zh": "我们的调查还发现，其他退伍军人事务部医院也面临类似问题。在新墨西哥州阿尔伯克基（Albuquerque），退伍军人事务部医院停止了对严重心脏病发作的手术。佛罗里达州圣彼得堡（St. Petersburg）附近的退伍军人事务部医院同样暂停了肺部和脊柱手术数月之久。在明尼阿波利斯（Minneapolis）和东奥兰治，退伍军人事务部都不得不暂停放射治疗。"
+  },
+  {
+   "en": "In two cases we detailed — described by the lawmakers as “the most damning of ProPublica’s findings” — critical care at East Orange was delayed due to short staffing. In one instance, a veteran with advanced cancer could not get the radiation treatment he needed. In the other, a veteran with a burst, gangrenous appendix couldn’t get immediate surgery because the operating room had been shuttered due to maintenance issues that lingered while the repair crew was understaffed.",
+   "zh": "在我们详述的两起案例中——议员们称之为“ProPublica调查发现中最令人震惊的部分”——东奥兰治的危重护理因人手短缺而延误。其中一例是，一名患有晚期癌症的退伍军人无法获得所需的放射治疗。另一例是，一名阑尾破裂并坏疽的退伍军人无法立即接受手术，因为手术室因维修问题而关闭，而维修人员在人手不足的情况下迟迟未能完成修复。"
+  },
+  {
+   "en": "“ProPublica’s reporting supports what we have feared and warned against for over a year,” Blumenthal and Takano wrote, “this administration’s aggressive actions to dismantle VA’s workforce may have directly harmed patients and even resulted in the deaths of veterans.”",
+   "zh": "“ProPublica的报道证实了我们一年多来的担忧和警告，”布卢门撒尔（Blumenthal）和塔卡诺（Takano）写道，“本届政府削减退伍军人事务部劳动力的激进举措可能直接伤害了患者，甚至导致退伍军人死亡。”"
+  },
+  {
+   "en": "They requested one by an office that focuses specifically on issues with medical care. In a separate letter , the lawmakers also formally requested an investigation from the VA’s inspector general, which looks more broadly at the agency. Neither the inspector general nor the agency responded to questions about whether they will move ahead with the requested investigations.",
+   "zh": "他们要求由一个专门关注医疗保健问题的办公室进行调查。在另一封信中，议员们还正式要求退伍军人事务部监察长展开调查，该监察长负责更广泛地监督该机构。监察长和该机构均未回应有关他们是否会推进所要求调查的提问。"
+  },
+  {
+   "en": "The VA has disputed that its policies have hurt care. Officials say they worked with local VA leaders to review staffing and eliminate those positions that were not needed. They have also noted that front-line medical care workers were exempt from early retirement packages and other inducements that the administration offered to trim the federal workforce.",
+   "zh": "退伍军人事务部否认其政策损害了医疗服务。官员们表示，他们与当地退伍军人事务部负责人合作审查了人员配置，并取消了不需要的岗位。他们还指出，一线医疗护理工作者不受提前退休方案和其他激励措施的约束，这些措施是政府为精简联邦劳动力而提供的。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump"
+}

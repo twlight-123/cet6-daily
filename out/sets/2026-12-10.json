@@ -1,0 +1,512 @@
+{
+ "id": "2026-12-10",
+ "date": "2026-12-10",
+ "title": "Incoming Veterans Committee Chairs “Incredibly Disturbed” by ProPublica VA Investigation, Promise Hearings",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "时事新闻"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 712,
+  "sentences": 30,
+  "avg_sentence_len": 23.7,
+  "flesch_ease": 40.2,
+  "flesch_grade": 13.6,
+  "hard_word_ratio": 0.088,
+  "long_sent_ratio": 0.333,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 98
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A graduate student and a career advisor discuss a possible internship at a veterans service organization.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Professor Davis, I saw a notice about an internship at a veterans service organization. It says they need help with policy research and case tracking. I’m interested, but I’m not sure I have the right background."
+    },
+    {
+     "sp": "M",
+     "en": "That sounds like a solid opportunity. What’s your major again? Public health, right? That could actually fit well. They often need people who can read medical reports and spot patterns in patient complaints."
+    },
+    {
+     "sp": "W",
+     "en": "Yes, public health. I’ve taken courses on health policy and epidemiology. But I’ve never worked with veterans’ issues directly. I’m worried they’ll expect me to know the VA system inside out."
+    },
+    {
+     "sp": "M",
+     "en": "Most internships don’t assume prior expertise in a specific agency. They care more about analytical skills and reliability. If you can show you’ve handled data carefully and written clear summaries, that’s valuable. Have you done any research projects?"
+    },
+    {
+     "sp": "W",
+     "en": "I wrote a memo on staffing shortages in rural clinics. It wasn’t about veterans, but it dealt with access to care and workforce planning. Would that work?"
+    },
+    {
+     "sp": "M",
+     "en": "Absolutely. The skills transfer. Just be ready to explain why you’re drawn to veterans’ health specifically. They’ll want to see genuine motivation, not just a generic interest in health policy. Have you thought about that?"
+    },
+    {
+     "sp": "W",
+     "en": "My grandfather receives care through the VA, and I’ve seen how much difference a good coordinator makes. That’s what got me interested. I could mention that in the cover letter."
+    },
+    {
+     "sp": "M",
+     "en": "That’s a strong personal connection, but keep it brief and professional. Connect it to the work they do. Also, check whether the internship is paid and what the time commitment is. Sometimes these organizations expect full-time hours during the semester."
+    },
+    {
+     "sp": "W",
+     "en": "The notice says twenty hours a week for twelve weeks, with a small stipend. That seems manageable alongside two courses. Should I apply now or wait until I revise my resume?"
+    },
+    {
+     "sp": "M",
+     "en": "Apply now, but tailor your resume first. Highlight the data project and the policy memo. And ask two references—one academic, one maybe from your project supervisor. Don’t wait too long; these positions can fill quickly."
+    },
+    {
+     "sp": "W",
+     "en": "Okay. I’ll revise my resume tonight and send the application by Friday. Thanks for the advice."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "How to apply for a veterans policy internship",
+      "Why the VA system needs more medical staff",
+      "How to conduct interviews with veterans",
+      "Whether public health courses are useful"
+     ],
+     "answer": 0,
+     "explain": "对话围绕女生是否申请退伍军人服务组织的实习、如何准备材料展开，A 项概括准确。B 项是原文提及的 VA 人手短缺背景，但非对话主旨；C 项只涉及实习描述中的一项任务；D 项是局部细节。",
+     "evidence": "Professor Davis, I saw a notice about an internship at a veterans service organization."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the man say internships usually value most?",
+     "options": [
+      "Prior expertise in a specific agency",
+      "Analytical skills and reliability",
+      "Personal connections to veterans",
+      "Full-time availability during the semester"
+     ],
+     "answer": 1,
+     "explain": "男士明确说实习更看重分析能力和可靠性，B 项同义改写。A 项与原文相反；C 项是后文提到的个人动机，非实习普遍要求；D 项是男士提醒她确认的时间投入，非最看重项。",
+     "evidence": "Most internships don’t assume prior expertise in a specific agency. They care more about analytical skills and reliability."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the woman’s policy memo?",
+     "options": [
+      "It focused on veterans’ health care access.",
+      "It was written specifically for the internship.",
+      "It dealt with staffing and access in rural clinics.",
+      "It was based on interviews with VA families."
+     ],
+     "answer": 2,
+     "explain": "女士说备忘录写的是农村诊所人手短缺与就医可及性，C 项正确。A 项张冠李戴，备忘录并非关于退伍军人；B 项过度推断，是课堂作业；D 项偷换概念，访谈是实习任务而非备忘录方法。",
+     "evidence": "I wrote a memo on staffing shortages in rural clinics. It wasn’t about veterans, but it dealt with access to care and workforce planning."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the man’s attitude toward the woman’s application?",
+     "options": [
+      "Cautiously discouraging",
+      "Supportive but practical",
+      "Indifferent to her chances",
+      "Overly optimistic about funding"
+     ],
+     "answer": 1,
+     "explain": "男士鼓励她申请，同时提醒量身修改简历、确认时间和推荐人，态度是支持且务实，B 项正确。A 项与鼓励语气相反；C 项无视他给出的具体建议；D 项将小 stipend 夸大为对资助的盲目乐观。",
+     "evidence": "Apply now, but tailor your resume first. Highlight the data project and the policy memo."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Across the country, veterans’ hospitals have long served as a safety net for people who often have no other reliable source of care. Many veterans rely on these facilities not only for routine checkups but also for specialized surgery and emergency treatment. When staffing levels fall, the effects are rarely limited to longer waiting rooms. They can ripple through every stage of care, from diagnosis to recovery. Recent reporting has drawn attention to a pattern that patient advocates say they have warned about for years: when hospitals lose large numbers of doctors, nurses, and support staff, certain services are suspended first. Radiation treatment, complex heart procedures, and spine surgery are among the most vulnerable because they need specialized teams and tightly coordinated schedules. A hospital may keep its doors open while quietly scaling back the procedures that keep patients alive. Agency officials argue that their approach has been to review staffing locally and remove positions that were not needed. They also note that front-line medical workers were protected from early retirement offers. Such assurances, however, do not fully address the concerns raised by lawmakers and families. Even if a hospital performs well on some quality measures, patients and their relatives care most about whether the specific care they need is available when they need it. The debate has now moved into the political arena. Incoming committee chairs have promised hearings and formal requests for independent investigations. They argue that aggressive workforce reductions may have directly harmed patients. The agency disputes that claim, but it has not yet provided a full public accounting of how staffing decisions were made or how suspended services were restored. For veterans and their families, the stakes are deeply personal. A delayed radiation session or a postponed surgery is not an abstract statistic; it is a moment of fear and uncertainty. As hearings approach, the central question is not whether the agency can point to selected successes, but whether it can guarantee that the most vulnerable patients receive timely, consistent care. That is the standard by which any health system should be judged."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The political debate over staffing cuts and veterans’ care",
+      "The history of veterans’ hospitals in the United States",
+      "How to improve quality measures at VA hospitals",
+      "Why radiation treatment is the most common VA service"
+     ],
+     "answer": 0,
+     "explain": "全文围绕 VA 人手削减引发的医疗服务暂停、官方辩解与国会调查要求展开，A 项概括准确。B 项将时事述评泛化为历史介绍；C 项只涉及文中一处质量指标；D 项绝对化且与原文列举多种服务不符。",
+     "evidence": "The debate has now moved into the political arena. Incoming committee chairs have promised hearings and formal requests for independent investigations."
+    },
+    {
+     "id": "l2_2",
+     "stem": "According to the passage, which services are suspended first when staffing falls?",
+     "options": [
+      "Routine checkups and primary care",
+      "Radiation, complex heart, and spine procedures",
+      "Emergency room registration and billing",
+      "Diabetes education and infection control"
+     ],
+     "answer": 1,
+     "explain": "原文明确说放疗、复杂心脏手术和脊柱手术最易被暂停，B 项同义改写。A 项与原文相反，常规检查并非首先暂停；C 项属无关信息；D 项张冠李戴，糖尿病护理是后文提到的质量指标。",
+     "evidence": "Radiation treatment, complex heart procedures, and spine surgery are among the most vulnerable because they need specialized teams and tightly coordinated schedules."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What does the passage suggest about the agency’s assurances?",
+     "options": [
+      "They fully resolve the concerns of lawmakers.",
+      "They prove that no patient was ever harmed.",
+      "They fail to address whether needed care was available.",
+      "They show that staffing decisions were transparent."
+     ],
+     "answer": 2,
+     "explain": "原文说保证未完全回应关切，患者最关心所需服务是否可及，C 项正确。A 项与原文相反；B 项绝对化，且原文说机构否认伤害但未提供完整说明；D 项与原文“未提供完整公开说明”矛盾。",
+     "evidence": "Such assurances, however, do not fully address the concerns raised by lawmakers and families."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Veterans’ Care Under Scrutiny",
+   "passage": "When ProPublica published its investigation into diminished care at veterans’ hospitals, the response was swift and pointed. The incoming heads of Congress’s veterans committees wrote to the Department of Veterans Affairs, expressing deep alarm and demanding both internal reviews and independent investigations. They also pledged hearings, which they will be able to hold once the new Congress convenes. The letter added significant pressure on the agency and its secretary to explain how staffing shortages had affected patient care.\n\nThe reporting focused on one hospital in East Orange, New Jersey, which had to roll back surgeries and other services after losing nearly a tenth of its staff, including doctors, nurses, and many support workers. Similar problems appeared elsewhere: a hospital in Albuquerque stopped surgeries for severe heart attacks; a facility near St. Petersburg suspended lung and spine surgeries for months; and hospitals in Minneapolis and East Orange suspended radiation treatment. In two cases, critically ill veterans faced delays because operating rooms were closed or repair crews were understaffed.\n\nLawmakers described those cases as the most damning findings. They argued that the administration’s aggressive actions to dismantle the VA workforce may have directly harmed patients and even resulted in deaths. In response, the agency disputed that its policies had hurt care. Officials said they had worked with local leaders to review staffing and eliminate positions that were not needed. They also noted that front-line medical workers were exempt from early retirement packages and other inducements offered to trim the federal workforce.\n\nThe agency further pointed to selected successes. A spokesperson said East Orange was outperforming private hospitals on certain metrics, such as diabetes care, and ranked in the top quintile nationally for low infection rates. He also said more appointments were completed in fiscal year 2025 than in any year of the Biden administration. Regarding the two veterans who could not receive critical care, the agency said it could not legally address individual cases without a privacy waiver from a family member.\n\nThose assurances, however, do not fully satisfy the committees. The lawmakers have requested that East Orange leaders answer questions no later than December 18. The agency has not yet said whether it will move ahead with the requested investigations. For veterans and their families, the central issue is not whether a hospital can cite favorable statistics, but whether the specific care they need is available when they need it. That is the standard by which any health system should ultimately be judged.",
+   "source": {
+    "name": "ProPublica",
+    "url": "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The political and clinical fallout of VA staffing reductions",
+      "The historical development of veterans’ hospitals since the Biden era",
+      "The methods used to measure infection rates in private hospitals",
+      "The reasons why radiation treatment is the costliest VA service"
+     ],
+     "answer": 0,
+     "explain": "全文围绕退伍军人医院因人手削减导致服务缩减、官方辩解及国会要求调查展开，A项概括准确。B项将时事述评泛化为历史回顾；C项只涉及文中一处质量指标；D项绝对化且原文未提费用。",
+     "evidence": "When ProPublica published its investigation into diminished care at veterans’ hospitals, the response was swift and pointed.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What happened at the East Orange hospital after staff losses?",
+     "options": [
+      "It expanded radiation treatment to nearby clinics.",
+      "It rolled back surgeries and other services.",
+      "It replaced all departing doctors with private contractors.",
+      "It closed its emergency room permanently."
+     ],
+     "answer": 1,
+     "explain": "原文明确说East Orange医院在失去近十分之一员工后缩减了手术等服务，B项为同义改写。A项与原文相反；C项无中生有；D项绝对化，原文只说部分服务暂停，未说急诊永久关闭。",
+     "evidence": "The reporting focused on one hospital in East Orange, New Jersey, which had to roll back surgeries and other services after losing nearly a tenth of its staff, including doctors, nurses, and many support workers.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "How did the VA respond to claims that its policies harmed care?",
+     "options": [
+      "It admitted that staffing cuts had caused deaths.",
+      "It disputed the claims and cited selected quality metrics.",
+      "It released a full public accounting of staffing decisions.",
+      "It agreed to fund all suspended services immediately."
+     ],
+     "answer": 1,
+     "explain": "原文说VA否认政策伤害医疗，并引用糖尿病护理、感染率等指标，B项正确。A项与原文相反；C项与原文“尚未提供完整公开说明”矛盾；D项无中生有。",
+     "evidence": "In response, the agency disputed that its policies had hurt care. Officials said they had worked with local leaders to review staffing and eliminate positions that were not needed.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the lawmakers’ view of the agency’s assurances?",
+     "options": [
+      "They regard the assurances as sufficient proof of good care.",
+      "They believe favorable statistics settle the patients’ concerns.",
+      "They think the assurances miss the point about timely care.",
+      "They accept that individual cases cannot be discussed publicly."
+     ],
+     "answer": 2,
+     "explain": "原文说保证未完全满足委员会，核心问题是所需服务是否及时可及，C项正确。A项与原文相反；B项曲解lawmakers立场；D项将机构的法律理由误当作lawmakers的接受态度。",
+     "evidence": "Those assurances, however, do not fully satisfy the committees.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word “damning” in the passage is closest in meaning to ______.",
+     "options": [
+      "strongly condemnatory",
+      "mildly surprising",
+      "legally uncertain",
+      "statistically neutral"
+     ],
+     "answer": 0,
+     "explain": "damning意为“极具谴责性的、证明有罪的”，与strongly condemnatory最接近，A项正确。B项弱化了语气；C项偷换为法律不确定性；D项将贬义评价误作中性统计描述。",
+     "evidence": "Lawmakers described those cases as the most damning findings.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Similar problems appeared elsewhere: a hospital in Albuquerque stopped surgeries for severe heart attacks; a facility near St. Petersburg suspended lung and spine surgeries for months; and hospitals in Minneapolis and East Orange [1] radiation treatment. In two cases, critically ill veterans faced delays because operating rooms were closed or repair crews were [2].\n\nLawmakers described those cases as the most damning findings. They argued that the [3]’s aggressive actions to dismantle the VA workforce may have directly harmed patients and even resulted in deaths.\n\nIn response, the agency disputed that its policies had hurt care. Officials said they had worked with local leaders to review staffing and [4] positions that were not needed. They also noted that front-line medical workers were exempt from early [5] packages and other inducements offered to trim the federal workforce.\n\nThe agency further pointed to selected successes. A spokesperson said East Orange was outperforming private hospitals on certain metrics, such as diabetes care, and ranked in the top quintile nationally for low [6] rates. He also said more appointments were [7] in fiscal year 2025 than in any year of the Biden administration. Regarding the two veterans who could not receive [8] care, the agency said it could not legally address individual cases without a privacy waiver from a family member.\n\nThose assurances, however, do not fully satisfy the [9]. The lawmakers have requested that East Orange leaders answer questions no later than December 18. The agency has not yet said whether it will move ahead with the requested investigations.\n\nFor veterans and their families, the central issue is not whether a hospital can cite [10] statistics, but whether the specific care they need is available when they need it. That is the standard by which any health system should ultimately be judged.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "administration"
+    },
+    {
+     "label": "B",
+     "word": "anybody"
+    },
+    {
+     "label": "C",
+     "word": "committees"
+    },
+    {
+     "label": "D",
+     "word": "completed"
+    },
+    {
+     "label": "E",
+     "word": "critical"
+    },
+    {
+     "label": "F",
+     "word": "eliminate"
+    },
+    {
+     "label": "G",
+     "word": "favorable"
+    },
+    {
+     "label": "H",
+     "word": "infection"
+    },
+    {
+     "label": "I",
+     "word": "intervene"
+    },
+    {
+     "label": "J",
+     "word": "manifest"
+    },
+    {
+     "label": "K",
+     "word": "preservation"
+    },
+    {
+     "label": "L",
+     "word": "reside"
+    },
+    {
+     "label": "M",
+     "word": "retirement"
+    },
+    {
+     "label": "N",
+     "word": "suspended"
+    },
+    {
+     "label": "O",
+     "word": "understaffed"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "suspended",
+     "lower": "suspended",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "N",
+     "gloss": "吊，悬；推迟",
+     "context": "Similar problems appeared elsewhere: a hospital in Albuquerque stopped surgeries for severe heart attacks; a facility near St. Petersburg suspended lung and spine surgeries for months; and hospitals in Minneapolis and East Orange suspended radiation treatment."
+    },
+    {
+     "index": 2,
+     "word": "understaffed",
+     "lower": "understaffed",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "In two cases, critically ill veterans faced delays because operating rooms were closed or repair crews were understaffed."
+    },
+    {
+     "index": 3,
+     "word": "administration",
+     "lower": "administration",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "管理，政府",
+     "context": "They argued that the administration’s aggressive actions to dismantle the VA workforce may have directly harmed patients and even resulted in deaths."
+    },
+    {
+     "index": 4,
+     "word": "eliminate",
+     "lower": "eliminate",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "消除",
+     "context": "Officials said they had worked with local leaders to review staffing and eliminate positions that were not needed."
+    },
+    {
+     "index": 5,
+     "word": "retirement",
+     "lower": "retirement",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "M",
+     "gloss": "退休",
+     "context": "They also noted that front-line medical workers were exempt from early retirement packages and other inducements offered to trim the federal workforce."
+    },
+    {
+     "index": 6,
+     "word": "infection",
+     "lower": "infection",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "H",
+     "gloss": "",
+     "context": "A spokesperson said East Orange was outperforming private hospitals on certain metrics, such as diabetes care, and ranked in the top quintile nationally for low infection rates."
+    },
+    {
+     "index": 7,
+     "word": "completed",
+     "lower": "completed",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "完成；adj 完整的，彻底的",
+     "context": "He also said more appointments were completed in fiscal year 2025 than in any year of the Biden administration."
+    },
+    {
+     "index": 8,
+     "word": "critical",
+     "lower": "critical",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "批评的，爱挑剔的",
+     "context": "In two cases, critically ill veterans faced delays because operating rooms were closed or repair crews were [2]."
+    },
+    {
+     "index": 9,
+     "word": "committees",
+     "lower": "committees",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "委员会",
+     "context": "Those assurances, however, do not fully satisfy the committees."
+    },
+    {
+     "index": 10,
+     "word": "favorable",
+     "lower": "favorable",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "赞同的",
+     "context": "For veterans and their families, the central issue is not whether a hospital can cite favorable statistics, but whether the specific care they need is available when they need it."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "ProPublica",
+  "url": "https://www.propublica.org/article/veterans-affairs-committees-va-care-accountability-trump",
+  "long_sentences": [
+   {
+    "en": "In a statement, Slaven noted that East Orange is outperforming private hospitals on certain metrics , such as diabetes care, and that the facility is in the “top quintile of all hospitals nationally for low infection rates.” He also said more appointments were completed at East Orange in fiscal year 2025 — which ran from October 2024 through September last year — than in any year of the Biden administration.",
+    "words": 70
+   },
+   {
+    "en": "“ProPublica’s reporting supports what we have feared and warned against for over a year,” Blumenthal and Takano wrote, “this administration’s aggressive actions to dismantle VA’s workforce may have directly harmed patients and even resulted in the deaths of veterans.” They requested one by an office that focuses specifically on issues with medical care.",
+    "words": 53
+   },
+   {
+    "en": "The story profiled one VA hospital, in East Orange, New Jersey, which had to roll back surgeries and other services as it and its affiliated facilities in the state lost nearly a tenth of their staff, including doctors, nurses and many other positions that make the hospital run.",
+    "words": 48
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-10T18:13:52",
+ "difficulty": {
+  "score": 83,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 371,
+    "asl": 9.5,
+    "flesch": 66.5,
+    "fkgl": 6.3,
+    "long_sent": 0.0,
+    "beyond": 0.084,
+    "in_band": true,
+    "score": 85
+   },
+   {
+    "type": "passage_listening",
+    "words": 347,
+    "asl": 18.3,
+    "flesch": 45.9,
+    "fkgl": 11.4,
+    "long_sent": 0.105,
+    "beyond": 0.026,
+    "in_band": false,
+    "score": 63
+   },
+   {
+    "type": "reading",
+    "words": 412,
+    "asl": 19.6,
+    "flesch": 41.3,
+    "fkgl": 12.4,
+    "long_sent": 0.143,
+    "beyond": 0.046,
+    "in_band": true,
+    "score": 92
+   },
+   {
+    "type": "banked_cloze",
+    "words": 298,
+    "asl": 18.6,
+    "flesch": 42.6,
+    "fkgl": 11.9,
+    "long_sent": 0.125,
+    "beyond": 0.054,
+    "in_band": true,
+    "score": 93
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 83（接近六级），与六级区间有偏差。"
+}
