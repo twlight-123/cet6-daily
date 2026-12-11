@@ -1,0 +1,43 @@
+{
+ "id": "daily-2026-12-11",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-11",
+ "source_label": "每日一文 · Nautilus",
+ "title_en": "Why You Can Stop Putting Noses in Your Emoticons",
+ "title_zh": "为什么您可以不再在表情符号中添加鼻子",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "Longer form text may be the lexical king of communicating meaning and emotion, but it’s fallen somewhat out of use in written communication. Instead of lengthy personal letters, we increasingly communicate in short snippets—texts, direct messages, one-sentence emails, etc. Of course, the shorter the missive, the more difficult it is to convey tone, especially if you’re communicating with a stranger.",
+   "zh": "长篇大论或许是传达含义与情感的文字之王，但在书面交流中已有些不合时宜。我们不再写长篇私人信件，而是越来越多地用短小片段来交流——短信、私信、一句话邮件等等。当然，信息越短，就越难传达语气，尤其是在与陌生人交流时。"
+  },
+  {
+   "en": "That’s why early internet users turned to emoticons, the first of which were created by computer scientists at Carnegie Mellon University in 1982. They used :-) and :-( to convey a general positive and negative vibe. Independently, internet users in Japan started using “kaomojis” oriented vertically, like ^_^ and T_T, to illustrate happiness and sadness, respectively.",
+   "zh": "正因如此，早期的互联网用户转向了表情符号，最早的表情符号由卡内基梅隆大学（Carnegie Mellon University）的计算机科学家于1982年创造。他们用 :-) 和 :-( 来传达大致的正面和负面情绪。与此同时，日本的互联网用户开始使用纵向排列的“颜文字”（kaomoji），如 ^_^ 和 T_T，分别表示开心和难过。"
+  },
+  {
+   "en": "To find out, a University of Nottingham English professor teamed up with a psycholinguist. The duo recruited 270 people between the ages of 16 and 61, some of whom were native English speakers (the L1 group), and some of whom spoke English as a second language (the L2 group), to study their perception of emoticons.",
+   "zh": "为了弄清这一点，诺丁汉大学（University of Nottingham）的一位英语教授与一位心理语言学家合作。两人招募了270名年龄在16岁至61岁之间的人，其中一些是英语母语者（L1组），一些是以英语为第二语言的人（L2组），研究他们对表情符号的感知。"
+  },
+  {
+   "en": "First, they were shown different collections of emoticons and asked to choose which one was best for use in a generally positive, very positive, generally negative, very negative, or sarcastic context. Next, they were shown individual emoticons and asked to rate their use in those contexts (from “very unsuitable” to “very suitable”). Finally, they were presented with reference emoticons and asked to pick any others that shared precisely the same meaning.",
+   "zh": "首先，他们向受试者展示不同的表情符号集合，并要求他们选出最适合用于一般正面、非常正面、一般负面、非常负面或讽刺语境的那一个。接着，他们向受试者展示单个表情符号，并要求他们评价其在上述语境中的适用程度（从“非常不合适”到“非常合适”）。最后，他们向受试者展示参考表情符号，并要求他们选出任何其他含义完全相同的表情符号。"
+  },
+  {
+   "en": "The team found some interesting distinctions between the native English speakers and the secondary English speakers, according to their recent paper published in Frontiers in Communication . The joyful kaomoji (^_^) was in heavy rotation in the L2 group, but less popular among native English speakers. Instead, they opted for the noseless smile: :). While the L1 group indicated ;) was the best fit for sarcastic contexts, the L2 group disagreed, rating it the worst.",
+   "zh": "根据他们近期发表在《传播前沿》（Frontiers in Communication）上的论文，研究团队发现英语母语者和英语第二语言使用者之间存在一些有趣的差异。开心的颜文字（^_^）在L2组中非常常用，但在英语母语者中不那么受欢迎。相反，他们选择了没有鼻子的微笑：:)。L1组认为 ;) 最适合讽刺语境，而L2组不同意，将其评为最差。"
+  },
+  {
+   "en": "But they found more similarities between the groups. Both groups favored using emoticons in generally positive and generally negative contexts, using them less frequently in sarcastic or very negative contexts. Rotating the emoticons didn’t matter much to either group. Changing the eyes changed the meaning somewhat, and changing the mouth changed the meaning a lot more. Changing the noses did virtually nothing at all. In fact, both groups seemed to prefer leaving out the facial feature altogether.",
+   "zh": "但他们也发现了两组之间更多的相似之处。两组都倾向于在一般正面和一般负面的语境中使用表情符号，而在讽刺或非常负面的语境中使用较少。旋转表情符号对两组来说都不太重要。改变眼睛会在一定程度上改变含义，而改变嘴巴对含义的改变要大得多。改变鼻子几乎没有任何影响。事实上，两组似乎都更喜欢完全省略鼻子这一面部特征。"
+  },
+  {
+   "en": "“Your face does lots of things to show feelings or mood or attitude, whether you intend to communicate them or not: Your mouth can open in surprise or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or skepticism,” study author Dominic Thompson explained in a statement . “But generally your nose just sits there—it’s not very expressive!”",
+   "zh": "“你的脸会做很多动作来表达感受、情绪或态度，无论你是否打算传达它们：你的嘴可以惊讶地张开或厌恶地撇起，你的眼睛可以眯起或睁大，你的眉毛可以表示愤怒或怀疑，”研究作者多米尼克·汤普森（Dominic Thompson）在一份声明中解释道，“但一般来说，你的鼻子只是待在那里——它不太有表现力！”"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://nautil.us/why-you-can-stop-putting-noses-in-your-emoticons-1287514/"
+}

@@ -1,0 +1,519 @@
+{
+ "id": "2026-12-11",
+ "date": "2026-12-11",
+ "title": "Why You Can Stop Putting Noses in Your Emoticons",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 473,
+  "sentences": 23,
+  "avg_sentence_len": 20.6,
+  "flesch_ease": 43.9,
+  "flesch_grade": 12.2,
+  "hard_word_ratio": 0.125,
+  "long_sent_ratio": 0.174,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university language lab, where two students discuss a research project on digital communication.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hi Mark, you look absorbed. Are you still working on the survey about how students interpret emojis in academic emails?"
+    },
+    {
+     "sp": "M",
+     "en": "Yes, and it’s trickier than I expected. I assumed everyone would read a smiling face the same way, but the responses are all over the place."
+    },
+    {
+     "sp": "W",
+     "en": "That doesn’t surprise me. Last term I sent a professor a message with a winking face, thinking it was friendly, and he replied asking whether I was being sarcastic."
+    },
+    {
+     "sp": "M",
+     "en": "Exactly! My data show that native speakers often use the wink for irony, while international students tend to see it as flirtatious or simply cheerful."
+    },
+    {
+     "sp": "W",
+     "en": "So the same symbol carries completely different meanings depending on cultural background. How are you going to present that in your final report?"
+    },
+    {
+     "sp": "M",
+     "en": "I plan to argue that context matters more than the symbol itself. In formal emails, even a smiley can seem inappropriate, whereas in a group chat it’s perfectly normal."
+    },
+    {
+     "sp": "W",
+     "en": "That makes sense. Have you considered including the nose? I read that older emoticons like :-) included a nose, but most people now drop it."
+    },
+    {
+     "sp": "M",
+     "en": "I did include that variable. Interestingly, removing the nose made almost no difference to how people rated the tone. Changing the mouth, though, had a huge effect."
+    },
+    {
+     "sp": "W",
+     "en": "So the nose is basically decorative. What about the eyes? I’ve noticed that different eye shapes can completely change the expression."
+    },
+    {
+     "sp": "M",
+     "en": "Right, the eyes matter more than the nose but less than the mouth. My supervisor suggests I focus on the practical advice for students writing to instructors."
+    },
+    {
+     "sp": "W",
+     "en": "That’s a good angle. You could recommend avoiding emoticons in first-contact emails and using them only after a relationship is established."
+    },
+    {
+     "sp": "M",
+     "en": "That’s exactly what I’ll conclude. Thanks for helping me clarify my thoughts."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The cultural differences in interpreting emoticons in digital messages.",
+      "The technical process of designing new emoji characters.",
+      "The professor’s strict rules on email etiquette for students.",
+      "The history of how emoticons were first invented."
+     ],
+     "answer": 0,
+     "explain": "对话围绕 Mark 的调查展开，重点讨论不同文化背景的人对表情符号理解不同，故选 A。B 项“设计新表情”对话未涉及；C 项“教授严格规定”只是局部提及；D 项“表情符号发明史”并非讨论核心。",
+     "evidence": "My data show that native speakers often use the wink for irony, while international students tend to see it as flirtatious or simply cheerful."
+    },
+    {
+     "id": "l1_2",
+     "stem": "According to Mark, what did his survey reveal about the nose in emoticons?",
+     "options": [
+      "It significantly alters the emotional tone of the message.",
+      "It makes the emoticon look more formal and professional.",
+      "It has almost no impact on how the tone is perceived.",
+      "It is essential for conveying sarcasm in academic emails."
+     ],
+     "answer": 2,
+     "explain": "Mark 明确说去掉鼻子几乎不影响语气评分，故选 C。A 项与原文相反；B 项“更正式专业”无依据；D 项“传达讽刺必需”属过度推断，原文只说嘴巴影响最大。",
+     "evidence": "Interestingly, removing the nose made almost no difference to how people rated the tone."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the woman’s view on using emoticons in emails?",
+     "options": [
+      "She believes emoticons should be banned in all university communication.",
+      "She thinks emoticons are acceptable only after some rapport is built.",
+      "She feels that winking faces are always inappropriate in any context.",
+      "She argues that international students misuse emoticons more often."
+     ],
+     "answer": 1,
+     "explain": "女士建议首次联系邮件避免表情符号，建立关系后再用，可推知 B。A 项“全部禁止”绝对化；C 项“任何语境都不当”过度；D 项“国际学生更常误用”文中未比较频率。",
+     "evidence": "You could recommend avoiding emoticons in first-contact emails and using them only after a relationship is established."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is Mark’s attitude toward his research findings?",
+     "options": [
+      "Disappointed that the data are too messy to analyze.",
+      "Confident that context is the key factor to emphasize.",
+      "Skeptical about the value of the entire survey.",
+      "Anxious that his supervisor will reject his conclusion."
+     ],
+     "answer": 1,
+     "explain": "Mark 说计划论证语境比符号本身更重要，并最终确定结论，态度积极自信，故选 B。A 项“数据太乱无法分析”与他说“trickier”但仍在推进不符；C 项“怀疑调查价值”无据；D 项“担心导师拒绝”属臆测。",
+     "evidence": "I plan to argue that context matters more than the symbol itself."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When people first began communicating online, they quickly realized that typed words alone could not carry the warmth or tone of a face-to-face conversation. To compensate, early users invented simple combinations of punctuation marks, known as emoticons, to signal a positive or negative mood. Since then, these symbols have evolved into thousands of variants, and they have become a routine part of everyday digital interaction. A recent study conducted by researchers at a British university has shed light on how people actually interpret these symbols. The team recruited more than two hundred participants, including both native English speakers and learners of English as a second language, and asked them to match various emoticons with different emotional contexts. The results revealed both striking similarities and notable differences between the two groups. One clear finding was that both groups preferred using emoticons in generally positive or generally negative situations, and avoided them in highly negative or sarcastic contexts. This suggests that people share a broad sense of when these symbols are appropriate. However, the groups diverged in their preferences for specific designs. Native speakers tended to favor the simple sideways smile without a nose, while second-language users showed a stronger liking for the upright Japanese-style faces. Perhaps the most practical insight concerns the individual features of the emoticon. The researchers found that altering the mouth changed the perceived meaning dramatically, while changing the eyes had a moderate effect. By contrast, adding or removing a nose made virtually no difference at all. In other words, the nose, which was once a standard part of the original emoticon, contributes almost nothing to how the message is understood. These findings carry implications for anyone who communicates online. Since the mouth is the most powerful feature, users should pay attention to it when they wish to convey a specific emotion. The nose, however, can be safely omitted. More importantly, the study reminds us that context and cultural background shape interpretation, so the same symbol may not be read in the same way by everyone who receives it."
+    }
+   ],
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The evolution of emoticons from simple marks to diverse designs.",
+      "A study comparing how two groups interpret emoticon features.",
+      "The reasons why second-language users prefer Japanese-style faces.",
+      "The technical challenges of designing universally understood emoticons."
+     ],
+     "answer": 1,
+     "explain": "正确项依据：全文围绕一项比较母语者与二语者对表情符号特征解读的研究。A项“演变过程”只在首段略提，非主旨；C项“二语者偏好原因”仅为细节且原文未解释原因；D项“设计挑战”文中未涉及。",
+     "evidence": "A recent study conducted by researchers at a British university has shed light on how people actually interpret these symbols.",
+     "id": "l2_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did the study find about the two groups’ use of emoticons?",
+     "options": [
+      "Both groups used emoticons most in sarcastic contexts.",
+      "Both groups avoided emoticons in highly negative situations.",
+      "Native speakers used emoticons more frequently than learners.",
+      "Second-language users preferred the noseless smile."
+     ],
+     "answer": 1,
+     "explain": "正确项依据：原文指出两组都避免在高度负面或讽刺语境中使用表情符号。A项与原文相反；C项频率比较文中未提及；D项张冠李戴，偏好无鼻微笑的是母语者。",
+     "evidence": "One clear finding was that both groups preferred using emoticons in generally positive or generally negative situations, and avoided them in highly negative or sarcastic contexts.",
+     "id": "l2_2"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the nose in original emoticons?",
+     "options": [
+      "It was essential for conveying sarcasm.",
+      "It later proved largely unnecessary for understanding.",
+      "It was preferred by second-language users.",
+      "It changed the perceived meaning dramatically."
+     ],
+     "answer": 1,
+     "explain": "正确项依据：原文说鼻子曾是原始表情符号的标准部分，但研究发现它几乎不影响理解，可推知B。A项“对讽刺必不可少”无据；C项张冠李戴，二语者偏好的是日式表情；D项偷换概念，改变意义最大的是嘴巴而非鼻子。",
+     "evidence": "In other words, the nose, which was once a standard part of the original emoticon, contributes almost nothing to how the message is understood.",
+     "id": "l2_3"
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Nose Knows Nothing: Rethinking Emoticons in Digital Communication",
+   "passage": "Long-form text may once have been the primary vehicle for conveying meaning and emotion in writing, but it has largely fallen out of favor in everyday communication. Instead of lengthy personal letters, people increasingly exchange short snippets—text messages, direct messages, and one-sentence emails. The shorter the message, the more difficult it becomes to convey tone, especially when the recipient is a stranger.\n\nThat is why early internet users turned to emoticons. The first of these were created by computer scientists at Carnegie Mellon University in 1982, who used :-) and :-( to signal a general positive or negative vibe. Independently, internet users in Japan began using vertically oriented \"kaomojis,\" such as ^_^ and T_T, to illustrate happiness and sadness. These simple symbols offered a way to soften the coldness of typed text.\n\nTo understand how such symbols are actually perceived, a University of Nottingham English professor teamed up with a psycholinguist. The duo recruited 270 people aged 16 to 61, some native English speakers (the L1 group) and some who spoke English as a second language (the L2 group). Participants were first shown collections of emoticons and asked to choose which was best for a generally positive, very positive, generally negative, very negative, or sarcastic context. They then rated individual emoticons for suitability in those contexts and finally matched reference emoticons with others sharing precisely the same meaning.\n\nThe team found notable distinctions between the two groups. The joyful kaomoji (^_^) was heavily used by the L2 group but less popular among native speakers, who opted for the noseless smile :) instead. While the L1 group rated ;) as the best fit for sarcastic contexts, the L2 group disagreed, ranking it the worst.\n\nYet the groups also shared important similarities. Both favored using emoticons in generally positive and generally negative contexts, and both used them less frequently in sarcastic or very negative ones. Rotating the emoticon made little difference to either group. Changing the eyes altered the meaning somewhat, and changing the mouth altered it considerably more. Changing the nose did virtually nothing at all. In fact, both groups seemed to prefer leaving out that facial feature altogether.\n\n\"Your face does many things to show feelings or mood or attitude, whether you intend to communicate them or not: your mouth can open in surprise or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or skepticism,\" study author Dominic Thompson explained. \"But generally your nose just sits there—it's not very expressive!\" The finding offers a simple lesson for digital communicators: focus on the mouth, and feel free to drop the nose.",
+   "source": {
+    "name": "Nautilus",
+    "url": "https://nautil.us/why-you-can-stop-putting-noses-in-your-emoticons-1287514/"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The origins and functions of early internet emoticons.",
+      "A study comparing how two groups perceive emoticon features.",
+      "The decline of long-form writing in everyday communication.",
+      "The debate over whether emoticons should be used at work."
+     ],
+     "answer": 1,
+     "explain": "全文围绕诺丁汉大学研究，比较母语者与二语者对表情符号各特征的感知差异，故选B。A项“起源与功能”仅前两段略提，非主旨；C项“长文本衰落”是引子；D项“职场使用之争”文中未展开。",
+     "evidence": "To understand how such symbols are actually perceived, a University of Nottingham English professor teamed up with a psycholinguist.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did the L1 group consider the best emoticon for sarcastic contexts?",
+     "options": [
+      "The joyful kaomoji (^_^).",
+      "The noseless smile :).",
+      "The winking face ;).",
+      "The sad face T_T."
+     ],
+     "answer": 2,
+     "explain": "原文明确说L1组认为;)最适合讽刺语境，故选C。A项^_^是L2组偏好；B项:)是母语者一般积极语境的选择；D项T_T文中仅作悲伤示例。",
+     "evidence": "While the L1 group rated ;) as the best fit for sarcastic contexts, the L2 group disagreed, ranking it the worst.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the study, which change had the least effect on perceived meaning?",
+     "options": [
+      "Altering the shape of the mouth.",
+      "Rotating the emoticon.",
+      "Changing the eyes.",
+      "Adding or removing the nose."
+     ],
+     "answer": 3,
+     "explain": "原文说改变鼻子几乎毫无影响，故选D。A项嘴巴影响最大；B项旋转影响很小但原文说“didn't matter much”，而鼻子是“virtually nothing”；C项眼睛影响中等。",
+     "evidence": "Changing the nose did virtually nothing at all.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the nose in emoticons from Thompson’s explanation?",
+     "options": [
+      "It is the most expressive part of the human face.",
+      "It contributes little because it rarely signals emotion.",
+      "It should be kept to make emoticons look more natural.",
+      "It is essential for conveying sarcasm in digital messages."
+     ],
+     "answer": 1,
+     "explain": "Thompson说鼻子只是“坐在那里”，不太表达情感，可推知B。A项与原文相反；C项“应保留”与研究发现相悖；D项“传达讽刺必需”属过度推断。",
+     "evidence": "But generally your nose just sits there—it's not very expressive!",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"virtually\" in the passage is closest in meaning to ______.",
+     "options": [
+      "almost completely",
+      "in a virtual reality",
+      "by legal definition",
+      "with great effort"
+     ],
+     "answer": 0,
+     "explain": "virtually在句中意为“几乎、实际上”，与almost completely同义，故选A。B项望文生义，误作“虚拟现实”；C项“法律定义上”无关；D项“费力地”与语境不符。",
+     "evidence": "Changing the nose did virtually nothing at all.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "The duo recruited 270 people aged 16 to 61, some native English speakers (the L1 group) and some who spoke English as a second language (the L2 group). Participants were first shown [1] of emoticons and asked to choose which was best for a generally positive, very positive, generally negative, very negative, or sarcastic context. They then rated individual emoticons for suitability in those contexts and finally [2] reference emoticons with others sharing precisely the same meaning.\n\nThe team found [3] distinctions between the two groups. The joyful kaomoji (^_^) was heavily used by the L2 group but less popular among native speakers, who opted for the [4] smile :) instead. While the L1 group rated ;) as the best fit for sarcastic contexts, the L2 group [5], ranking it the worst.\n\nYet the groups also shared important [6]. Both favored using emoticons in generally positive and generally negative contexts, and both used them less frequently in sarcastic or very negative ones. Rotating the emoticon made little difference to either group. Changing the eyes [7] the meaning somewhat, and changing the mouth altered it considerably more. Changing the nose did virtually nothing at all. In fact, both groups seemed to prefer leaving out that facial feature altogether.\n\n\"Your face does many things to show feelings or mood or [8], whether you intend to communicate them or not: your mouth can open in [9] or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or [10],\" study author Dominic Thompson explained. \"But generally your nose just sits there—it's not very expressive!\"\n\nThe finding offers a simple lesson for digital communicators: focus on the mouth, and feel free to drop the nose.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "altered"
+    },
+    {
+     "label": "B",
+     "word": "attitude"
+    },
+    {
+     "label": "C",
+     "word": "collections"
+    },
+    {
+     "label": "D",
+     "word": "compete"
+    },
+    {
+     "label": "E",
+     "word": "design"
+    },
+    {
+     "label": "F",
+     "word": "disagreed"
+    },
+    {
+     "label": "G",
+     "word": "liable"
+    },
+    {
+     "label": "H",
+     "word": "matched"
+    },
+    {
+     "label": "I",
+     "word": "noseless"
+    },
+    {
+     "label": "J",
+     "word": "notable"
+    },
+    {
+     "label": "K",
+     "word": "premature"
+    },
+    {
+     "label": "L",
+     "word": "recognition"
+    },
+    {
+     "label": "M",
+     "word": "similarities"
+    },
+    {
+     "label": "N",
+     "word": "skepticism"
+    },
+    {
+     "label": "O",
+     "word": "surprise"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "collections",
+     "lower": "collections",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "搜集，收集；收藏品",
+     "context": "Participants were first shown collections of emoticons and asked to choose which was best for a generally positive, very positive, generally negative, very negative, or sarcastic context."
+    },
+    {
+     "index": 2,
+     "word": "matched",
+     "lower": "matched",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "比赛，竞赛；对手",
+     "context": "They then rated individual emoticons for suitability in those contexts and finally matched reference emoticons with others sharing precisely the same meaning."
+    },
+    {
+     "index": 3,
+     "word": "notable",
+     "lower": "notable",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "J",
+     "gloss": "值得注意的；著名的",
+     "context": "The team found notable distinctions between the two groups."
+    },
+    {
+     "index": 4,
+     "word": "noseless",
+     "lower": "noseless",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "I",
+     "gloss": "",
+     "context": "The joyful kaomoji (^_^) was heavily used by the L2 group but less popular among native speakers, who opted for the noseless smile :) instead."
+    },
+    {
+     "index": 5,
+     "word": "disagreed",
+     "lower": "disagreed",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "有分歧；不一致",
+     "context": "While the L1 group rated ;) as the best fit for sarcastic contexts, the L2 group disagreed, ranking it the worst."
+    },
+    {
+     "index": 6,
+     "word": "similarities",
+     "lower": "similarities",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "M",
+     "gloss": "类似，相似；类似点",
+     "context": "Yet the groups also shared important similarities."
+    },
+    {
+     "index": 7,
+     "word": "altered",
+     "lower": "altered",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "改变",
+     "context": "Changing the eyes altered the meaning somewhat, and changing the mouth altered it considerably more."
+    },
+    {
+     "index": 8,
+     "word": "attitude",
+     "lower": "attitude",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "态度，看法；姿势",
+     "context": "\"Your face does many things to show feelings or mood or attitude, whether you intend to communicate them or not: your mouth can open in [9] or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or [10],\" study author Dominic Thompson explained."
+    },
+    {
+     "index": 9,
+     "word": "surprise",
+     "lower": "surprise",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "\"Your face does many things to show feelings or mood or [8], whether you intend to communicate them or not: your mouth can open in surprise or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or [10],\" study author Dominic Thompson explained."
+    },
+    {
+     "index": 10,
+     "word": "skepticism",
+     "lower": "skepticism",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "N",
+     "gloss": "",
+     "context": "\"Your face does many things to show feelings or mood or [8], whether you intend to communicate them or not: your mouth can open in [9] or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or skepticism,\" study author Dominic Thompson explained."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Nautilus",
+  "url": "https://nautil.us/why-you-can-stop-putting-noses-in-your-emoticons-1287514/",
+  "long_sentences": [
+   {
+    "en": "“Your face does lots of things to show feelings or mood or attitude, whether you intend to communicate them or not: Your mouth can open in surprise or curl up in disgust, your eyes can narrow or widen, your eyebrows can show anger or skepticism,” study author Dominic Thompson explained in a statement .",
+    "words": 54
+   },
+   {
+    "en": "The duo recruited 270 people between the ages of 16 and 61, some of whom were native English speakers (the L1 group), and some of whom spoke English as a second language (the L2 group), to study their perception of emoticons.",
+    "words": 41
+   },
+   {
+    "en": "Instead of lengthy personal letters, we increasingly communicate in short snippets—texts, direct messages, one-sentence emails, etc. Of course, the shorter the missive, the more difficult it is to convey tone, especially if you’re communicating with a stranger.",
+    "words": 37
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-11T19:26:37",
+ "difficulty": {
+  "score": 87,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 291,
+    "asl": 11.2,
+    "flesch": 63.2,
+    "fkgl": 7.2,
+    "long_sent": 0.0,
+    "beyond": 0.069,
+    "in_band": true,
+    "score": 86
+   },
+   {
+    "type": "passage_listening",
+    "words": 341,
+    "asl": 18.9,
+    "flesch": 39.5,
+    "fkgl": 12.5,
+    "long_sent": 0.111,
+    "beyond": 0.062,
+    "in_band": false,
+    "score": 64
+   },
+   {
+    "type": "reading",
+    "words": 430,
+    "asl": 19.5,
+    "flesch": 41.4,
+    "fkgl": 12.3,
+    "long_sent": 0.091,
+    "beyond": 0.105,
+    "in_band": true,
+    "score": 98
+   },
+   {
+    "type": "banked_cloze",
+    "words": 281,
+    "asl": 20.1,
+    "flesch": 44.7,
+    "fkgl": 12.0,
+    "long_sent": 0.143,
+    "beyond": 0.1,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 87（接近六级），与六级区间有偏差。"
+}
