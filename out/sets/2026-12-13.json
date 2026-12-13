@@ -1,0 +1,508 @@
+{
+ "id": "2026-12-13",
+ "date": "2026-12-13",
+ "title": "'For the ancient Egyptians, their name was so important': How the Penn Museum's new remodel humanizes ancient Egyptians",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 685,
+  "sentences": 28,
+  "avg_sentence_len": 24.5,
+  "flesch_ease": 45.2,
+  "flesch_grade": 13.0,
+  "hard_word_ratio": 0.073,
+  "long_sent_ratio": 0.25,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university student discusses with a museum education officer the planning of a class visit to a new exhibition on daily life in the ancient world.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Professor Lewis, I'm organizing a class visit for my history students to the new exhibition on everyday life in the ancient world. Could you tell me what the exhibition actually covers?"
+    },
+    {
+     "sp": "M",
+     "en": "Certainly. The exhibition moves away from the usual focus on rulers and grand monuments. Instead, it reconstructs the routines of ordinary people—farmers, craftsmen, and households—using everyday objects and written records."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds promising. My students often complain that ancient history feels remote and abstract. Would the displays help them connect with the people behind the objects?"
+    },
+    {
+     "sp": "M",
+     "en": "That's precisely the aim. Each section pairs an artifact with a short personal story, so visitors can see how a tool or a letter belonged to a real individual with a name and a family. We also include interactive labels that ask visitors to imagine daily choices."
+    },
+    {
+     "sp": "W",
+     "en": "I see. How long should we allow for the visit? I don't want to rush them through."
+    },
+    {
+     "sp": "M",
+     "en": "Most school groups spend about ninety minutes. If you want the guided workshop, you should book at least two weeks in advance, because slots fill up quickly during term time."
+    },
+    {
+     "sp": "W",
+     "en": "Good to know. Is there any preparation material I could use beforehand?"
+    },
+    {
+     "sp": "M",
+     "en": "We provide a free digital pack with background notes and discussion questions. I'd recommend using it before the visit so that students arrive with some context rather than encountering everything cold."
+    },
+    {
+     "sp": "W",
+     "en": "That will help a lot. One last thing—do you allow photography in the galleries?"
+    },
+    {
+     "sp": "M",
+     "en": "Photography without flash is permitted, but please ask students to be considerate of other visitors. And do remind them not to touch the objects, even the replicas."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "Reviewing a museum's research on ancient rulers",
+      "Arranging a student visit to a new exhibition",
+      "Comparing ancient and modern education systems",
+      "Recruiting volunteers for a museum workshop"
+     ],
+     "answer": 1,
+     "explain": "对话围绕学生参观新展览的安排展开，包括内容、时长、预约和准备材料，故选A。B项将展览重点误作统治者研究；C项无端引入古今教育比较；D项把参观安排偷换为招募志愿者。",
+     "evidence": "Professor Lewis, I'm organizing a class visit for my history students to the new exhibition on everyday life in the ancient world."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the exhibition use to help visitors relate to the objects?",
+     "options": [
+      "Films about the lives of famous rulers",
+      "Replicas that visitors are allowed to touch",
+      "Personal stories paired with individual artifacts",
+      "Guided lectures held in the museum theater"
+     ],
+     "answer": 2,
+     "explain": "男士明确说每个展区将文物与短小的个人故事配对，故A正确。B项与末句“不要触摸”相反；C项张冠李戴，展览刻意避开统治者；D项将互动标签偷换为剧场讲座。",
+     "evidence": "Each section pairs an artifact with a short personal story, so visitors can see how a tool or a letter belonged to a real individual with a name and a family."
+    },
+    {
+     "id": "l1_3",
+     "stem": "Why does the man recommend the digital pack?",
+     "options": [
+      "To ensure students understand the exhibits in advance",
+      "To reduce the time needed for the guided workshop",
+      "To replace the need for a teacher's preparation",
+      "To encourage students to buy related books"
+     ],
+     "answer": 0,
+     "explain": "男士建议提前使用资料包，让学生“带着背景知识”参观而非毫无准备，可推知目的是提前建立理解，故A。B项因果倒置，资料包不缩短 workshop；C项过度推断，未提替代教师；D项无中生有。",
+     "evidence": "I'd recommend using it before the visit so that students arrive with some context rather than encountering everything cold."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward the exhibition?",
+     "options": [
+      "Favorably impressed and eager to use it",
+      "Doubtful about its value for her students",
+      "Indifferent to its educational potential",
+      "Concerned that it is too difficult for beginners"
+     ],
+     "answer": 0,
+     "explain": "女士说“That sounds promising”“That will help a lot”，并主动询问准备材料，表明认可且愿意利用，故A。B项与“promising”相反；C项无视其积极追问；D项将“避免匆忙”曲解为担心太难。",
+     "evidence": "That sounds promising. My students often complain that ancient history feels remote and abstract."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Museums around the world are rethinking how they present ancient civilizations, and this reassessment is reshaping what visitors see. It is also changing how they are invited to understand the distant past. For decades, many exhibitions focused on spectacular objects linked to kings and elites. The daily lives of ordinary people stayed largely invisible in the grand story of history. A new generation of curators is trying to change that balance. They are shifting attention from rulers and treasures to the everyday experiences of common people. At one university museum, a complete redesign of its ancient galleries puts individual people at the center of the story. It no longer treats them as a minor background to political events. More than a thousand objects, spanning four thousand years, are arranged to show how farmers, craftsmen and families lived and worked. They also show how these people worshipped in their own communities. The galleries do not display artifacts simply as beautiful things, and instead, they provide context. They explain what an object was used for and what it meant to its owner. They also show how it fitted into everyday routines. The curators argue that this approach makes the past more accessible to a wide range of visitors. Visitors may find it hard to identify with a distant ruler. But they can readily imagine the concerns of a parent, a worker or a neighbor. Written records are used alongside physical objects, and these records give voice to people whose names might otherwise have been forgotten. In some cultures, preserving a person's name was believed to guarantee their continued existence. So recording ordinary names is itself a meaningful act of remembrance. The redesign also reflects a broader shift in museum practice. Institutions are increasingly expected to explain not only what they display but why it matters. By humanizing ancient people, curators hope to challenge the assumption that early civilizations are exotic and remote. The message is simple, and the people of the distant past were not so different from us. Their stories deserve to be told."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A shift toward presenting ordinary lives in museums",
+      "The decline of public interest in ancient rulers",
+      "The technical challenges of preserving artifacts",
+      "A debate over the ownership of ancient objects"
+     ],
+     "answer": 0,
+     "explain": "全文围绕博物馆从展示精英器物转向呈现普通人生活展开，故A。B项将“关注转移”夸大为“兴趣下降”；C项把语境说明偷换为保护技术；D项无中生有，未涉及文物归属争议。",
+     "evidence": "A new generation of curators is trying to change that balance."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What do the redesigned galleries aim to provide for artifacts?",
+     "options": [
+      "Context about their use and meaning",
+      "Estimates of their market value",
+      "Comparisons with modern technology",
+      "Records of their discovery locations"
+     ],
+     "answer": 0,
+     "explain": "第二段明确说展馆提供语境：器物用途、对主人的意义及在日常生活中的位置，故A。B项“市场价值”属无关信息；C项将“日常 routines”偷换为现代技术比较；D项“发现地点”未提及。",
+     "evidence": "The galleries do not display artifacts simply as beautiful things, and instead, they provide context."
+    },
+    {
+     "id": "l2_3",
+     "stem": "Why is recording ordinary names described as meaningful?",
+     "options": [
+      "It was believed to keep a person's existence alive",
+      "It helped archaeologists identify burial sites",
+      "It allowed rulers to control their subjects",
+      "It provided evidence for trade relationships"
+     ],
+     "answer": 0,
+     "explain": "第三段指出在某些文化中保存姓名被认为能保证其继续存在，故记录普通人的名字本身是一种纪念，选A。B项张冠李戴，姓名并非用于定位墓葬；C项过度推断，未提统治者控制；D项无关信息。",
+     "evidence": "In some cultures, preserving a person's name was believed to guarantee their continued existence."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Bringing Ancient Egyptians Back to Life in the Museum",
+   "passage": "For centuries, exhibitions of ancient Egypt have been dominated by pharaohs, pyramids and golden treasures. Visitors leave impressed by royal grandeur, yet they often learn little about how ordinary Egyptians lived, worked or worshipped. Curators at the Penn Museum in Philadelphia have decided to correct this imbalance by completely redesigning their ancient Egyptian galleries, which first opened a century ago.\n\nThe new galleries will display more than 1,000 artifacts spanning 4,000 years, from the predynastic period to the Greco-Roman era. A central piece is the 4,300-year-old Tomb Chapel of Kaipure, a funerary structure with a five-ton false door built for an Old Kingdom official buried at Saqqara. Other sections, such as \"Life Along the Nile\" and \"Journey to the Afterlife\", shift attention to farmers, craftsmen and households, using the objects they left behind to reconstruct their daily routines.\n\nAccording to Christopher Woods, director of the museum, too many exhibitions have concentrated on the monumental and the elite. He argues that it is important to tell the story of everyday Egyptians and to show how modern visitors can relate to their lives. The curators therefore want to provide context for each object: what it was used for, what it meant to its owner, and how it fitted into a larger system of belief.\n\nA second goal is to humanize the material. These were not simply beautiful things; they were made by people for specific reasons. By presenting ancient Egyptians as individuals rather than as members of a faraway and exotic civilization, the museum hopes to encourage visitors to think of them as people like themselves. Rich textual records, including letters and administrative documents, are integrated with the physical displays to support this aim.\n\nNames play a crucial role in the new arrangement. For the ancient Egyptians, preserving one's name was believed to guarantee one's existence forever; if a name ceased to exist, the person might also vanish from memory. Emphasizing individuals and their names is thus a way to bring them back to life, or to keep them living in the afterlife. The curators also acknowledge that the writing system and religious symbols can seem strange to modern eyes, so explanatory labels are provided to reduce the sense of mystery.\n\nIn short, the redesign does not abandon spectacular objects; it places them alongside ordinary lives. By combining material culture with written records, the Penn Museum aims to make ancient Egypt feel less remote and more human.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A museum's redesign to highlight ordinary Egyptians",
+      "The discovery of a royal tomb at Saqqara",
+      "The history of Egyptian writing systems",
+      "A dispute over the ownership of artifacts"
+     ],
+     "answer": 0,
+     "explain": "正确项概括全文：宾大博物馆改陈，重点从法老转向普通人。B项将Tomb Chapel误作新发现；C项把文字记录偷换为文字史；D项无中生有，未涉及文物归属争议。",
+     "evidence": "Curators at the Penn Museum in Philadelphia have decided to correct this imbalance by completely redesigning their ancient Egyptian galleries, which first opened a century ago.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What does the Tomb Chapel of Kaipure feature according to the passage?",
+     "options": [
+      "A five-ton false door for an Old Kingdom official",
+      "A written record of ordinary farmers' lives",
+      "A collection of golden treasures of a pharaoh",
+      "A model of a household along the Nile"
+     ],
+     "answer": 0,
+     "explain": "正确项对应第二段：该墓室教堂有一座五吨重的假门，为旧王国官员所建。B项将文字记录与墓葬结构混淆；C项张冠李戴，金色珍宝属法老展品；D项把“Life Along the Nile”展区内容移花接木。",
+     "evidence": "A central piece is the 4,300-year-old Tomb Chapel of Kaipure, a funerary structure with a five-ton false door built for an Old Kingdom official buried at Saqqara.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What do the curators want to provide for each object?",
+     "options": [
+      "Its function, meaning and place in belief",
+      "Its exact location when discovered",
+      "Its price and the name of its seller",
+      "Its comparison with modern tools"
+     ],
+     "answer": 0,
+     "explain": "正确项对应第三段：策展人想为每件器物提供语境——用途、对主人的意义及其在信仰体系中的位置。B项“发现地点”未提及；C项“价格与卖家”属无关信息；D项将“日常用途”偷换为现代工具比较。",
+     "evidence": "The curators therefore want to provide context for each object: what it was used for, what it meant to its owner, and how it fitted into a larger system of belief.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "Why does the museum emphasize individual names?",
+     "options": [
+      "To keep the dead alive in memory and belief",
+      "To help visitors trace their own family trees",
+      "To prove that ordinary people could read",
+      "To distinguish royal tombs from common graves"
+     ],
+     "answer": 0,
+     "explain": "正确项依据第五段：古埃及人相信保存姓名可保证永存，强调姓名是让其“复活”或继续存在的方式。B项将纪念偷换为家谱追溯；C项过度推断，未提识字；D项张冠李戴，与区分墓葬无关。",
+     "evidence": "For the ancient Egyptians, preserving one's name was believed to guarantee one's existence forever; if a name ceased to exist, the person might also vanish from memory.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"humanize\" in Paragraph 4 is closest in meaning to ______.",
+     "options": [
+      "make more relatable as people",
+      "make more scientifically accurate",
+      "make more visually attractive",
+      "make more historically distant"
+     ],
+     "answer": 0,
+     "explain": "正确项依据第四段：让参观者把古埃及人视为“像自己一样的人”，可知humanize指使更具人情味、更可亲近。B项将“人性化”偷换为科学精确；C项把“美丽器物”误作目标；D项与文意相反。",
+     "evidence": "By presenting ancient Egyptians as individuals rather than as members of a faraway and exotic civilization, the museum hopes to encourage visitors to think of them as people like themselves.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Other sections, such as \"Life Along the Nile\" and \"Journey to the Afterlife\", shift attention to farmers, craftsmen and households, using the objects they left behind to reconstruct their daily routines. According to Christopher Woods, director of the museum, too many exhibitions have concentrated on the [1] and the elite. He argues that it is important to tell the story of [2] Egyptians and to show how modern visitors can relate to their lives.\n\nThe curators therefore want to provide context for each object: what it was used for, what it meant to its owner, and how it fitted into a larger system of belief. A second goal is to [3] the material. These were not simply beautiful things; they were made by people for specific reasons. By presenting ancient Egyptians as individuals rather than as members of a faraway and exotic [4], the museum hopes to encourage visitors to think of them as people like themselves. Rich textual records, including letters and administrative [5], are integrated with the physical displays to support this aim.\n\nNames play a crucial role in the new [6]. For the ancient Egyptians, preserving one's name was believed to guarantee one's [7] forever; if a name ceased to exist, the person might also vanish from memory. Emphasizing individuals and their names is thus a way to bring them back to life, or to keep them living in the afterlife.\n\nThe curators also [8] that the writing system and religious symbols can seem strange to modern eyes, so explanatory labels are [9] to reduce the sense of mystery.\n\nIn short, the redesign does not [10] spectacular objects; it places them alongside ordinary lives. By combining material culture with written records, the Penn Museum aims to make ancient Egypt feel less remote and more human.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "abandon"
+    },
+    {
+     "label": "B",
+     "word": "acknowledge"
+    },
+    {
+     "label": "C",
+     "word": "arrangement"
+    },
+    {
+     "label": "D",
+     "word": "bachelor"
+    },
+    {
+     "label": "E",
+     "word": "bestow"
+    },
+    {
+     "label": "F",
+     "word": "civilization"
+    },
+    {
+     "label": "G",
+     "word": "defensive"
+    },
+    {
+     "label": "H",
+     "word": "documents"
+    },
+    {
+     "label": "I",
+     "word": "everyday"
+    },
+    {
+     "label": "J",
+     "word": "existence"
+    },
+    {
+     "label": "K",
+     "word": "humanize"
+    },
+    {
+     "label": "L",
+     "word": "hydrocarbon"
+    },
+    {
+     "label": "M",
+     "word": "monumental"
+    },
+    {
+     "label": "N",
+     "word": "provided"
+    },
+    {
+     "label": "O",
+     "word": "savage"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "monumental",
+     "lower": "monumental",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "According to Christopher Woods, director of the museum, too many exhibitions have concentrated on the monumental and the elite."
+    },
+    {
+     "index": 2,
+     "word": "everyday",
+     "lower": "everyday",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "I",
+     "gloss": "每天的，日常的",
+     "context": "He argues that it is important to tell the story of everyday Egyptians and to show how modern visitors can relate to their lives."
+    },
+    {
+     "index": 3,
+     "word": "humanize",
+     "lower": "humanize",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "K",
+     "gloss": "",
+     "context": "A second goal is to humanize the material."
+    },
+    {
+     "index": 4,
+     "word": "civilization",
+     "lower": "civilization",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "文明",
+     "context": "By presenting ancient Egyptians as individuals rather than as members of a faraway and exotic civilization, the museum hopes to encourage visitors to think of them as people like themselves."
+    },
+    {
+     "index": 5,
+     "word": "documents",
+     "lower": "documents",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "文件",
+     "context": "Rich textual records, including letters and administrative documents, are integrated with the physical displays to support this aim."
+    },
+    {
+     "index": 6,
+     "word": "arrangement",
+     "lower": "arrangement",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "整理，排列；安排",
+     "context": "Names play a crucial role in the new arrangement."
+    },
+    {
+     "index": 7,
+     "word": "existence",
+     "lower": "existence",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "存在，实在；生存",
+     "context": "For the ancient Egyptians, preserving one's name was believed to guarantee one's existence forever; if a name ceased to exist, the person might also vanish from memory."
+    },
+    {
+     "index": 8,
+     "word": "acknowledge",
+     "lower": "acknowledge",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "承认(…的权威)",
+     "context": "The curators also acknowledge that the writing system and religious symbols can seem strange to modern eyes, so explanatory labels are [9] to reduce the sense of mystery."
+    },
+    {
+     "index": 9,
+     "word": "provided",
+     "lower": "provided",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "N",
+     "gloss": "以…为条件",
+     "context": "The curators also [8] that the writing system and religious symbols can seem strange to modern eyes, so explanatory labels are provided to reduce the sense of mystery."
+    },
+    {
+     "index": 10,
+     "word": "abandon",
+     "lower": "abandon",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "丢弃；放弃，抛弃",
+     "context": "In short, the redesign does not abandon spectacular objects; it places them alongside ordinary lives."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/archaeology/ancient-egyptians/for-the-ancient-egyptians-their-name-was-so-important-how-the-penn-museums-new-remodel-humanizes-ancient-egyptians",
+  "long_sentences": [
+   {
+    "en": "The new Egypt Galleries will display more than 1,000 artifacts spanning 4,000 years of history, including the 4,300-year-old Tomb Chapel of Kaipure, a funerary structure with a 5-ton (4.5 metric tons) false door that was built for an Egyptian official who lived during the Old Kingdom (circa 2649 to 2150 B.C.) and who was buried at Saqqara .",
+    "words": 58
+   },
+   {
+    "en": "\"So many exhibits around ancient Egypt focused on the monumental, on the pharaohs and the elites, and we thought it was important to tell the story of everyday Egyptians and how people can relate to their lives,\" Christopher Woods , director of the Penn Museum, told Live Science during a July 29 behind-the-scenes tour of the new exhibits.",
+    "words": 58
+   },
+   {
+    "en": "to A.D. 395), and include sections such as \"Life Along the Nile,\" and \"Journey to the Afterlife.\" Key to the new exhibits are Josef Wegner and Jennifer Houser Wegner, a husband-and-wife team at the Penn Museum who travel to Egypt yearly to do excavations at Abydos, an ancient site filled with temples and a royal necropolis.",
+    "words": 56
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-13T17:29:47",
+ "difficulty": {
+  "score": 85,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 268,
+    "asl": 12.2,
+    "flesch": 59.0,
+    "fkgl": 8.0,
+    "long_sent": 0.045,
+    "beyond": 0.049,
+    "in_band": false,
+    "score": 63
+   },
+   {
+    "type": "passage_listening",
+    "words": 343,
+    "asl": 14.3,
+    "flesch": 52.0,
+    "fkgl": 9.6,
+    "long_sent": 0.0,
+    "beyond": 0.052,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "reading",
+    "words": 403,
+    "asl": 21.2,
+    "flesch": 42.6,
+    "fkgl": 12.6,
+    "long_sent": 0.158,
+    "beyond": 0.06,
+    "in_band": true,
+    "score": 96
+   },
+   {
+    "type": "banked_cloze",
+    "words": 298,
+    "asl": 21.3,
+    "flesch": 45.0,
+    "fkgl": 12.3,
+    "long_sent": 0.214,
+    "beyond": 0.04,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 85（接近六级），与六级区间有偏差。"
+}
