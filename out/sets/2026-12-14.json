@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-14",
+ "date": "2026-12-14",
+ "title": "Winter solstice 2026: When does winter begin in the Northern Hemisphere?",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 433,
+  "sentences": 24,
+  "avg_sentence_len": 18.0,
+  "flesch_ease": 52.5,
+  "flesch_grade": 10.4,
+  "hard_word_ratio": 0.129,
+  "long_sent_ratio": 0.083,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 87
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university student and her professor discuss a field trip to a prehistoric monument and its astronomical alignment.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Professor, I'm really looking forward to the field trip to the ancient stone circle next month. But I have a question about the reading you assigned on solstice alignments."
+    },
+    {
+     "sp": "M",
+     "en": "Go ahead, Sarah. What's on your mind?"
+    },
+    {
+     "sp": "W",
+     "en": "The article says prehistoric people built monuments that line up with the winter solstice sunrise or sunset. I understand the concept, but I'm not sure how they figured out the exact dates without modern instruments."
+    },
+    {
+     "sp": "M",
+     "en": "That's a great question. They didn't have telescopes or clocks, but they were careful observers. By watching where the sun rose and set each day, they noticed that the positions shift gradually until they seem to pause and then reverse."
+    },
+    {
+     "sp": "W",
+     "en": "So they were tracking the sun's path across the horizon over the course of a year?"
+    },
+    {
+     "sp": "M",
+     "en": "Exactly. And once they identified the extreme points—the southernmost sunrise and sunset—they could predict the turning of the seasons. That knowledge was crucial for agriculture and religious ceremonies."
+    },
+    {
+     "sp": "W",
+     "en": "I see. But how did they make sure the alignment was accurate when they built these huge structures? It must have required tremendous precision."
+    },
+    {
+     "sp": "M",
+     "en": "It did. They probably used wooden posts or stones as markers, and aligned the main axis of the monument with the solstice sun. Some passages, like the one at Newgrange in Ireland, were designed so that sunlight enters only on the solstice morning."
+    },
+    {
+     "sp": "W",
+     "en": "That's fascinating. I'm curious about the purpose. Was it purely practical, or was there a spiritual element?"
+    },
+    {
+     "sp": "M",
+     "en": "Most scholars believe it was both. The solstice marked a turning point—the return of longer days—so it had practical significance for farming, but it also likely held symbolic meaning, representing renewal or the triumph of light over darkness."
+    },
+    {
+     "sp": "W",
+     "en": "So the monuments were like calendars and temples combined?"
+    },
+    {
+     "sp": "M",
+     "en": "That's a fair way to put it. And that's why they're so valuable for understanding how ancient societies thought about time and the cosmos."
+    },
+    {
+     "sp": "W",
+     "en": "Thank you, Professor. I'll pay closer attention to the alignment features when we visit the site."
+    },
+    {
+     "sp": "M",
+     "en": "Good. And remember to bring your notes—I'll ask you to explain one of the alignments to the group."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "How to build a stone circle with simple tools.",
+      "Why the winter solstice is the shortest day of the year.",
+      "How ancient people tracked the sun to design monuments.",
+      "The agricultural practices of prehistoric societies."
+     ],
+     "answer": 2,
+     "explain": "对话围绕史前人类如何通过观察太阳位置来建造与至日对齐的纪念碑展开。B项是原文背景信息，非主旨；C项过度推断，对话未涉及建造方法；D项是农业实践的细节，非核心话题。",
+     "evidence": "By watching where the sun rose and set each day, they noticed that the positions shift gradually until they seem to pause and then reverse."
+    },
+    {
+     "id": "l1_2",
+     "stem": "According to the professor, how did prehistoric people identify the solstice?",
+     "options": [
+      "By measuring the length of shadows at noon.",
+      "By observing the sun's extreme positions on the horizon.",
+      "By counting the days between full moons.",
+      "By using wooden posts to mark the sun's highest point."
+     ],
+     "answer": 1,
+     "explain": "教授指出，古人通过观察太阳在水平线上最南端的位置来确定至日。A项偷换概念，对话未提正午影长；C项无关信息，未提及月相；D项张冠李戴，木桩是用于对齐而非标记最高点。",
+     "evidence": "once they identified the extreme points—the southernmost sunrise and sunset—they could predict the turning of the seasons."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the purpose of solstice monuments?",
+     "options": [
+      "They were used only for religious ceremonies.",
+      "They served both practical and symbolic functions.",
+      "They were primarily built to honor the sun god.",
+      "They were replaced by calendars in later periods."
+     ],
+     "answer": 1,
+     "explain": "教授明确说学者认为至日纪念碑兼具实用和象征意义。A项绝对化，对话说“不只是宗教”；C项过度推断，未特指太阳神；D项无中生有，未提及被日历取代。",
+     "evidence": "Most scholars believe it was both. The solstice marked a turning point—the return of longer days—so it had practical significance for farming, but it also likely held symbolic meaning, representing renewal or the triumph of light over darkness."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the professor's attitude toward the students' visit to the site?",
+     "options": [
+      "He expects them to prepare and participate actively.",
+      "He worries they will find the site uninteresting.",
+      "He believes the trip is unnecessary for their studies.",
+      "He doubts they can understand the alignments."
+     ],
+     "answer": 0,
+     "explain": "教授提醒学生带笔记并准备向小组解释对齐现象，表明他期待学生积极准备和参与。B项与教授的热情态度相反；C项与对话目的矛盾；D项过度推断，教授并未质疑学生能力。",
+     "evidence": "Good. And remember to bring your notes—I'll ask you to explain one of the alignments to the group."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Every December, as the Northern Hemisphere tilts away from the sun, people around the world observe the winter solstice—the shortest day and longest night of the year. But beyond its astronomical significance, the solstice has long been a cultural and historical touchstone. Ancient civilizations from Ireland to China built monuments and held rituals to mark this turning point, often viewing it as a symbol of renewal and the eventual return of light. In modern times, the solstice continues to inspire celebrations, from fire festivals in Scandinavia to meditation gatherings in the Americas. Scientists, too, find the solstice noteworthy: it provides a precise moment to study Earth's axial tilt and its effects on climate and daylight. Yet, despite its enduring appeal, the solstice is often misunderstood. Some people mistakenly believe it marks the beginning of the coldest season, when in fact the chilliest weeks typically follow weeks later due to the lag in seasonal temperature change. Others assume the solstice occurs on the same date every year, overlooking the slight variations caused by the leap year cycle. Such misconceptions highlight the gap between astronomical events and public awareness. As we approach the solstice, perhaps it is worth pausing to appreciate not only the celestial mechanics but also the human impulse to find meaning in the rhythms of the natural world."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The scientific explanation of Earth's axial tilt.",
+      "The cultural and scientific significance of the winter solstice.",
+      "How ancient monuments were aligned with the solstice.",
+      "Common misconceptions about the winter solstice."
+     ],
+     "answer": 1,
+     "explain": "短文从天文、文化、科学多角度阐述冬至的意义，并提及误解，但主旨是冬至的多重意义。A项只涉及科学细节；C项是古代文明的例子，非主旨；D项是部分内容，非全文核心。",
+     "evidence": "But beyond its astronomical significance, the solstice has long been a cultural and historical touchstone."
+    },
+    {
+     "id": "l2_2",
+     "stem": "According to the passage, why are the coldest weeks not at the solstice?",
+     "options": [
+      "Because Earth's tilt changes rapidly after the solstice.",
+      "Because seasonal temperature change lags behind solar radiation.",
+      "Because the solstice occurs at different dates each year.",
+      "Because the Northern Hemisphere receives more sunlight after the solstice."
+     ],
+     "answer": 1,
+     "explain": "短文指出最冷的几周通常在冬至后数周才出现，原因是季节温度变化滞后。A项因果倒置，倾斜变化并非原因；C项是另一个误解，与问题无关；D项与事实相反，冬至后日照逐渐增加，但温度滞后。",
+     "evidence": "the chilliest weeks typically follow weeks later due to the lag in seasonal temperature change."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What does the author suggest about public understanding of the solstice?",
+     "options": [
+      "It is largely accurate due to improved science education.",
+      "It is often clouded by persistent misconceptions.",
+      "It has little impact on cultural celebrations.",
+      "It is more advanced than in ancient times."
+     ],
+     "answer": 1,
+     "explain": "作者列举了公众对冬至的常见误解，并指出这凸显了天文事件与公众认知之间的差距，可推断公众理解常受误解影响。A项与原文相反；C项无中生有；D项过度推断，未比较古今认知水平。",
+     "evidence": "Such misconceptions highlight the gap between astronomical events and public awareness."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Winter Solstice: A Celestial Turning Point",
+   "passage": "Winter officially begins in the Northern Hemisphere on December 21, bringing the shortest day and longest night of the year. On this day, both sunrise and sunset occur at their southernmost points on the horizon—a moment that prehistoric civilizations also observed thousands of years ago. The winter solstice, also called the southward solstice, marks the moment in Earth's orbit when the Northern Hemisphere is tilted farthest from the sun, causing our star to take its lowest and shortest path across the sky.\n\nEarth orbits the sun once every 365.25 days while spinning on an axis tilted by about 23.4 degrees. On the December solstice, the Northern Hemisphere is tilted away from the sun, resulting in the fewest hours of daylight and the longest night of the year. Meanwhile, the Southern Hemisphere experiences its summer solstice, bringing its longest day and shortest night. The solstice marks the moment when the sun is directly overhead at the Tropic of Capricorn, a line of latitude 23.4 degrees south of the equator that passes through South America, southern Africa and Australia.\n\nOn the winter solstice in the Northern Hemisphere, the sun rises at its southernmost point on the southeastern horizon and sets at its southernmost point on the southwestern horizon. On the days around December 21, these positions barely change from day to day. That is why \"solstice\" comes from Latin words meaning \"sun stands still.\" This apparent pause in the sun's movement was noticed by prehistoric civilizations, who built monuments aligned with the solstice sunrise or sunset.\n\nAt Newgrange, a passage tomb in Ireland built around 3200 B.C., sunlight from the winter solstice sunrise enters through a specially designed opening and illuminates its inner chamber. Meanwhile, Stonehenge in England is aligned with the winter solstice sunset, which can be viewed along the monument's main axis. Many smaller monuments in the British Isles have similar alignments. These structures suggest that ancient peoples carefully tracked the sun's annual path and attached great importance to the solstice.\n\nFrom December 22 onward, daylight will gradually increase in the Northern Hemisphere as the sun begins taking a higher path across the sky. Although the coldest weeks of winter are still ahead, the solstice marks the turning point toward longer days—and the eventual return of spring. This turning point has long been celebrated as a symbol of renewal, reminding us that even in the darkest days, light will return.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What does the passage mainly discuss?",
+     "options": [
+      "The astronomical basis and cultural meaning of the winter solstice.",
+      "The contrast between the winter and summer solstices.",
+      "The methods ancient builders used to track the sun.",
+      "The influence of the solstice on modern farming."
+     ],
+     "answer": 0,
+     "explain": "文章先解释冬至的天文成因，再介绍古代文明对至日的观察与纪念，最后点明其象征意义，故A项正确。B项只是第二段的部分内容；C项仅对应第三、四段的细节；D项文中未提及，属无关信息。",
+     "evidence": "Winter officially begins in the Northern Hemisphere on December 21, bringing the shortest day and longest night of the year.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What occurs in the Northern Hemisphere at the December solstice?",
+     "options": [
+      "Its axis tilt reaches the greatest possible angle.",
+      "The sun stands directly above the equator at noon.",
+      "It is turned farthest away from the sun.",
+      "It receives more daylight than the Southern Hemisphere."
+     ],
+     "answer": 2,
+     "explain": "第二段指出冬至时北半球倾斜离太阳最远，故C项正确。A项偷换概念，倾斜角度本身不变；B项张冠李戴，太阳直射南回归线；D项因果倒置，北半球白昼最短，南半球最长。",
+     "evidence": "On the December solstice, the Northern Hemisphere is tilted away from the sun, resulting in the fewest hours of daylight and the longest night of the year.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "Why did the term \"solstice\" come to mean \"sun stands still\"?",
+     "options": [
+      "The sun's rising and setting points hardly shift for days.",
+      "The sun completely stops traveling across the sky.",
+      "Daylight hours stay the same throughout a whole week.",
+      "Ancient people thought the sun had paused in its orbit."
+     ],
+     "answer": 0,
+     "explain": "第三段说明冬至前后几天日出日落位置几乎不变，故得名“太阳静止”，A项正确。B项绝对化，太阳并未停止运动；C项偷换概念，白昼长度并非整周不变；D项过度推断，古人并未认为太阳停转。",
+     "evidence": "On the days around December 21, these positions barely change from day to day.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about prehistoric peoples from their monuments?",
+     "options": [
+      "They had mastered advanced mathematics.",
+      "They valued the sun's yearly cycle.",
+      "They built monuments only for religious rites.",
+      "They were the first to discover Earth's axial tilt."
+     ],
+     "answer": 1,
+     "explain": "第四段指出这些建筑表明古人仔细追踪太阳年度路径并高度重视冬至，故B项正确。A项过度推断，文中未提数学知识；C项绝对化，用途可能多样；D项无中生有，未说他们最早发现地轴倾斜。",
+     "evidence": "These structures suggest that ancient peoples carefully tracked the sun's annual path and attached great importance to the solstice.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "In the last paragraph, the word \"renewal\" most nearly means ______.",
+     "options": [
+      "a process of starting again",
+      "a period of total darkness",
+      "a form of public celebration",
+      "a return to colder weather"
+     ],
+     "answer": 0,
+     "explain": "“renewal”在此象征光明回归、万物复苏，即重新开始，A项正确。B项与语境相反；C项偷换概念，庆祝是方式而非词义；D项与“toward longer days”矛盾。",
+     "evidence": "This turning point has long been celebrated as a symbol of renewal, reminding us that even in the darkest days, light will return.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "On the December solstice, the Northern Hemisphere is tilted away from the sun, resulting in the fewest hours of daylight and the [1] night of the year. Meanwhile, the Southern Hemisphere [2] its summer solstice, bringing its longest day and shortest night. The solstice marks the moment when the sun is directly [3] at the Tropic of Capricorn, a line of latitude 23.4 degrees south of the [4] that passes through South America, southern Africa and Australia.\n\nOn the winter solstice in the Northern Hemisphere, the sun rises at its southernmost point on the southeastern horizon and sets at its southernmost point on the southwestern horizon. On the days around December 21, these positions barely change from day to day. That is why \"solstice\" comes from Latin words meaning \"sun stands still.\"\n\nThis apparent pause in the sun's movement was noticed by prehistoric [5], who built monuments aligned with the solstice sunrise or sunset. At Newgrange, a passage tomb in Ireland built around 3200 B.C., [6] from the winter solstice sunrise enters through a specially designed opening and [7] its inner chamber. Meanwhile, Stonehenge in England is aligned with the winter solstice sunset, which can be viewed along the monument's main axis. Many smaller monuments in the British Isles have similar [8]. These structures suggest that ancient peoples carefully tracked the sun's annual path and [9] great importance to the solstice.\n\nFrom December 22 onward, daylight will gradually increase in the Northern Hemisphere as the sun begins taking a higher path across the sky. Although the coldest weeks of winter are still ahead, the solstice marks the turning point toward longer days—and the eventual return of spring.\n\nThis turning point has long been celebrated as a symbol of [10], reminding us that even in the darkest days, light will return.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "alignments"
+    },
+    {
+     "label": "B",
+     "word": "artificial"
+    },
+    {
+     "label": "C",
+     "word": "attached"
+    },
+    {
+     "label": "D",
+     "word": "civilizations"
+    },
+    {
+     "label": "E",
+     "word": "combine"
+    },
+    {
+     "label": "F",
+     "word": "drawback"
+    },
+    {
+     "label": "G",
+     "word": "dysfunction"
+    },
+    {
+     "label": "H",
+     "word": "equator"
+    },
+    {
+     "label": "I",
+     "word": "experiences"
+    },
+    {
+     "label": "J",
+     "word": "hypothesis"
+    },
+    {
+     "label": "K",
+     "word": "illuminates"
+    },
+    {
+     "label": "L",
+     "word": "longest"
+    },
+    {
+     "label": "M",
+     "word": "overhead"
+    },
+    {
+     "label": "N",
+     "word": "renewal"
+    },
+    {
+     "label": "O",
+     "word": "sunlight"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "longest",
+     "lower": "longest",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "渴望",
+     "context": "On the December solstice, the Northern Hemisphere is tilted away from the sun, resulting in the fewest hours of daylight and the longest night of the year."
+    },
+    {
+     "index": 2,
+     "word": "experiences",
+     "lower": "experiences",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "I",
+     "gloss": "经验，感受；经历",
+     "context": "Meanwhile, the Southern Hemisphere experiences its summer solstice, bringing its longest day and shortest night."
+    },
+    {
+     "index": 3,
+     "word": "overhead",
+     "lower": "overhead",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "M",
+     "gloss": "在头顶上的；架空的",
+     "context": "The solstice marks the moment when the sun is directly overhead at the Tropic of Capricorn, a line of latitude 23.4 degrees south of the [4] that passes through South America, southern Africa and Australia."
+    },
+    {
+     "index": 4,
+     "word": "equator",
+     "lower": "equator",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "赤道，天球赤道",
+     "context": "The solstice marks the moment when the sun is directly [3] at the Tropic of Capricorn, a line of latitude 23.4 degrees south of the equator that passes through South America, southern Africa and Australia."
+    },
+    {
+     "index": 5,
+     "word": "civilizations",
+     "lower": "civilizations",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "文明",
+     "context": "That is why \"solstice\" comes from Latin words meaning \"sun stands still.\" This apparent pause in the sun's movement was noticed by prehistoric civilizations, who built monuments aligned with the solstice sunrise or sunset."
+    },
+    {
+     "index": 6,
+     "word": "sunlight",
+     "lower": "sunlight",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "日光， 阳光",
+     "context": "At Newgrange, a passage tomb in Ireland built around 3200 B.C., sunlight from the winter solstice sunrise enters through a specially designed opening and [7] its inner chamber."
+    },
+    {
+     "index": 7,
+     "word": "illuminates",
+     "lower": "illuminates",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "K",
+     "gloss": "阐释，阐明",
+     "context": "At Newgrange, a passage tomb in Ireland built around 3200 B.C., [6] from the winter solstice sunrise enters through a specially designed opening and illuminates its inner chamber."
+    },
+    {
+     "index": 8,
+     "word": "alignments",
+     "lower": "alignments",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "A",
+     "gloss": "排成直线；结盟，联合",
+     "context": "Many smaller monuments in the British Isles have similar alignments."
+    },
+    {
+     "index": 9,
+     "word": "attached",
+     "lower": "attached",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "缚，系，贴；附加",
+     "context": "These structures suggest that ancient peoples carefully tracked the sun's annual path and attached great importance to the solstice."
+    },
+    {
+     "index": 10,
+     "word": "renewal",
+     "lower": "renewal",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "N",
+     "gloss": "",
+     "context": "This turning point has long been celebrated as a symbol of renewal, reminding us that even in the darkest days, light will return."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/space/winter-solstice-2026-when-does-winter-begin-in-the-northern-hemisphere",
+  "long_sentences": [
+   {
+    "en": "The solstice marks the moment when the sun is directly overhead at the Tropic of Capricorn, a line of latitude 23.4 degrees south of the equator that passes through South America, southern Africa and Australia.",
+    "words": 35
+   },
+   {
+    "en": "21. It marks the moment in Earth's orbit when the Northern Hemisphere is tilted farthest from the sun, causing our star to take its lowest and shortest path across the sky.",
+    "words": 31
+   },
+   {
+    "en": "On this day, both sunrise and sunset occur at their southernmost points on the horizon — a moment in the year that prehistoric civilizations also observed thousands of years ago.",
+    "words": 30
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-14T17:53:48",
+ "difficulty": {
+  "score": 82,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 349,
+    "asl": 13.4,
+    "flesch": 65.0,
+    "fkgl": 7.5,
+    "long_sent": 0.038,
+    "beyond": 0.063,
+    "in_band": true,
+    "score": 100
+   },
+   {
+    "type": "passage_listening",
+    "words": 220,
+    "asl": 22.0,
+    "flesch": 39.9,
+    "fkgl": 13.2,
+    "long_sent": 0.3,
+    "beyond": 0.109,
+    "in_band": false,
+    "score": 34
+   },
+   {
+    "type": "reading",
+    "words": 396,
+    "asl": 23.3,
+    "flesch": 48.2,
+    "fkgl": 12.3,
+    "long_sent": 0.176,
+    "beyond": 0.121,
+    "in_band": true,
+    "score": 93
+   },
+   {
+    "type": "banked_cloze",
+    "words": 298,
+    "asl": 22.9,
+    "flesch": 47.3,
+    "fkgl": 12.4,
+    "long_sent": 0.154,
+    "beyond": 0.121,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 82（接近六级），与六级区间有偏差。"
+}
