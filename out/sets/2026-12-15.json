@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-15",
+ "date": "2026-12-15",
+ "title": "Trump's Florida G20 summit begins Monday with some notable absences",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "时事新闻"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 690,
+  "sentences": 34,
+  "avg_sentence_len": 20.3,
+  "flesch_ease": 51.4,
+  "flesch_grade": 11.1,
+  "hard_word_ratio": 0.099,
+  "long_sent_ratio": 0.176,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "两名大学生在校园咖啡厅讨论即将举行的模拟G20峰会及志愿者工作安排。",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Did you see the email about the Model G20 Summit next month? The organizers are still looking for student volunteers to help with logistics and media coverage."
+    },
+    {
+     "sp": "M",
+     "en": "I did, but I'm still debating whether to sign up. The training sessions are on Friday afternoons, and I have a lab meeting at the same time."
+    },
+    {
+     "sp": "W",
+     "en": "That's a conflict. But the coordinator said they'd record the sessions and post them online, so you could catch up over the weekend."
+    },
+    {
+     "sp": "M",
+     "en": "That helps. What about the actual event? I heard some delegates from the political science department are role-playing as leaders of major economies, and they're expected to negotiate a joint statement on climate finance."
+    },
+    {
+     "sp": "W",
+     "en": "Exactly. And the best part is that a former diplomat from the foreign ministry will give a keynote address on how real summits work behind the scenes—the informal talks, the bilateral meetings, the last-minute compromises."
+    },
+    {
+     "sp": "M",
+     "en": "That sounds more interesting than I expected. But I'm worried about the time commitment. The email said volunteers need to attend at least three preparatory meetings and work two full days during the summit."
+    },
+    {
+     "sp": "W",
+     "en": "True, it's a big commitment. But it's also a rare chance to see how international negotiations actually unfold. Plus, the certificate might look good on your resume, especially if you're applying for graduate programs in international relations."
+    },
+    {
+     "sp": "M",
+     "en": "You have a point. I'm just not sure I can handle the pressure of working with the media team. I've never written a press release before."
+    },
+    {
+     "sp": "W",
+     "en": "Don't worry—they'll pair you with a senior student who has experience. The first training session covers basic media writing and interview techniques. You'll learn as you go."
+    },
+    {
+     "sp": "M",
+     "en": "Alright, I'll give it a shot. Let me check my schedule and reply to the email tonight. Are you signing up too?"
+    },
+    {
+     "sp": "W",
+     "en": "I already did. I'm on the logistics team, which means I'll be coordinating room assignments and transportation. It's not glamorous, but someone has to do it."
+    },
+    {
+     "sp": "M",
+     "en": "That's true. Well, if we both get in, maybe we can carpool to the venue. It's off campus, right?"
+    },
+    {
+     "sp": "W",
+     "en": "Yes, at the convention center downtown. Parking is limited, so carpooling is actually encouraged. I'll send you the details once I get the confirmation."
+    },
+    {
+     "sp": "M",
+     "en": "Perfect. Thanks for the nudge—I was on the fence, but now I'm leaning toward participating."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "How to organize a diplomatic training workshop",
+      "Whether to volunteer for a Model G20 summit",
+      "Why the Model G20 was cancelled last year",
+      "Which graduate program offers the best internship"
+     ],
+     "answer": 1,
+     "explain": "对话围绕是否报名模拟G20志愿者展开，女士鼓励男士参加。A项正确；B项将志愿者工作偷换为组织培训；C项无中生有，未提取消；D项过度推断，仅提及简历作用。",
+     "evidence": "Did you see the email about the Model G20 Summit next month? The organizers are still looking for student volunteers to help with logistics and media coverage."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the woman say about the training sessions?",
+     "options": [
+      "They require prior experience in media writing",
+      "They will be held only on Friday afternoons",
+      "They will be recorded and available online",
+      "They will be led by a former foreign minister"
+     ],
+     "answer": 2,
+     "explain": "女士明确说培训会被录制并上传网络。A项正确；B项与原文“周五下午”部分吻合但忽略录制补救；C项与“配对高年级学生”矛盾；D项将主旨演讲嘉宾张冠李戴为培训负责人。",
+     "evidence": "But the coordinator said they'd record the sessions and post them online, so you could catch up over the weekend."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the man's initial hesitation?",
+     "options": [
+      "He doubted his ability to write press releases",
+      "He had already committed to another campus event",
+      "He believed the summit was poorly organized",
+      "He lacked interest in international relations"
+     ],
+     "answer": 0,
+     "explain": "男士担心从未写过新闻稿，说明其犹豫源于能力不自信。A项正确；B项无依据；C项与“组织者安排培训”矛盾；D项与他对主旨演讲的兴趣相反。",
+     "evidence": "I'm just not sure I can handle the pressure of working with the media team. I've never written a press release before."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward the volunteer work?",
+     "options": [
+      "Supportive and encouraging",
+      "Skeptical and dismissive",
+      "Indifferent and detached",
+      "Anxious and overwhelmed"
+     ],
+     "answer": 0,
+     "explain": "女士主动报名并鼓励男士尝试，态度积极。A项正确；B项与“don't worry”矛盾；C项与“already did”相反；D项将男士的紧张误归于女士。",
+     "evidence": "Don't worry—they'll pair you with a senior student who has experience. The first training session covers basic media writing and interview techniques. You'll learn as you go."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When world leaders gather for a major summit, the public often sees only the handshakes and the final communiqué that is issued at the end of the event. Yet diplomats who have worked behind the scenes for many years describe a far more complex process that unfolds long before the cameras arrive. Preparatory meetings begin months in advance, during which lower-level officials negotiate draft texts line by line to bridge the gaps between their governments. By the time heads of state arrive, most of the contentious issues have already been narrowed down to a handful of unresolved points that need political decisions at the highest level. The real drama, according to one veteran negotiator, lies in the bilateral meetings held on the sidelines of the formal sessions. These private conversations allow leaders to test each other's positions without the pressure of public scrutiny, and they often prove more productive than the scheduled meetings themselves. A single late-night phone call, he notes, can sometimes achieve what weeks of formal talks cannot. However, not all summits produce concrete results, and observers point out that when major powers are divided, the final statement tends to be deliberately vague, using language that each side can interpret favorably. In such cases, the value of the summit lies less in the agreements signed than in the opportunity for direct communication. For smaller nations, the gathering offers a rare platform to raise concerns that might otherwise be ignored. As one analyst put it, the true measure of a summit is not the length of its closing document but whether the participants leave with a clearer understanding of each other's red lines."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The behind-the-scenes reality of international summits",
+      "The declining importance of formal communiqués",
+      "The dominance of bilateral meetings over multilateral talks",
+      "The challenges smaller nations face at global gatherings"
+     ],
+     "answer": 0,
+     "explain": "短文聚焦峰会幕后谈判过程及实际价值。A项正确；B项过度推断，未否定公报重要性；C项绝对化，原文仅说双边会谈有时更有效；D项以偏概全，仅末段提及小国。",
+     "evidence": "Yet diplomats who have worked behind the scenes for many years describe a far more complex process that unfolds long before the cameras arrive."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What happens during preparatory meetings according to the passage?",
+     "options": [
+      "Draft texts are negotiated line by line",
+      "Leaders sign binding agreements in advance",
+      "Media coverage is planned in detail",
+      "Small nations are excluded from discussions"
+     ],
+     "answer": 0,
+     "explain": "原文明确说预 meetings 中低级别官员逐行谈判草案文本。A项正确；B项将“预谈判”偷换为“签署”；C项无中生有；D项与“小国平台”矛盾。",
+     "evidence": "Preparatory meetings begin months in advance, during which lower-level officials negotiate draft texts line by line to bridge the gaps between their governments."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about summits when major powers are divided?",
+     "options": [
+      "They may still yield value through direct communication",
+      "They usually end without any final statement",
+      "They are dominated by smaller nations' demands",
+      "They tend to produce more binding agreements"
+     ],
+     "answer": 0,
+     "explain": "原文说分歧时公报措辞模糊，但价值在于直接沟通。A项正确；B项绝对化，原文说“tends to be vague”而非无公报；C项无依据；D项与“模糊”相反。",
+     "evidence": "In such cases, the value of the summit lies less in the agreements signed than in the opportunity for direct communication."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The G20 Summit: Diplomacy in the Shadow of Absences",
+   "passage": "When the G20 convenes in Florida this week, the gathering will be defined as much by who is missing as by who attends. Founded in 1999 to coordinate responses to global economic crises, the group—nineteen sovereign nations plus the European Union and the African Union—has evolved into an annual forum for informal talks on trade, technology, and security. Yet this year's summit arrives with a conspicuous roster of absentees, raising questions about the forum's capacity to consensus at a moment of deep geopolitical fragmentation.\n\nSaudi Arabia's Crown Prince will not attend in person, sending instead his foreign minister, who met with President Trump on Sunday. Riyadh has been pressing Washington for military support against Houthi strikes—a demand the administration continues to resist. The absence of the crown prince, while officially attributed to scheduling, underscores the delicate balance between security cooperation and diplomatic optics.\n\nMore controversially, South Africa has been excluded from the summit, a decision the Trump administration justified by citing a false claim about land confiscation and genocide against white Afrikaners. South Africa, a founding member of the G20, has urged other countries to challenge its exclusion. The move has prompted criticism that the forum is being politicized in ways that undermine its credibility as a neutral venue for dialogue.\n\nRussia's return to the G20 for the first time since 2019—albeit via video link—has further complicated the agenda. President Putin's participation, despite the ongoing war in Ukraine, has angered several members. British Prime Minister Andy Burnham said he considered boycotting but in the end decided to \"stay in the room\" and call for an immediate ceasefire. Ukrainian President Zelenskyy, meanwhile, warned allies against legitimizing Russia's return, noting that Moscow had launched over 1,700 drones and nearly 1,500 aerial bombs in the past week alone.\n\nPerhaps the most anticipated meet is between Trump and Chinese President Xi Jinping, at a time of heightened tension over trade and technology. The two sides have extended a trade truce, though Beijing has not confirmed the extension. According to Rush Doshi of the Council on Foreign Relations, the key question is whether the truce can be prolonged to prevent tariff hikes and ensure China does not throttle the supply of rare-earth minerals essential to U.S. manufacturing.\n\nIn the end, the Florida summit may produce few binding agreements. But as diplomats note, the value of such gatherings lies less in signed documents than in the rare opportunity for direct communication among leaders of competing powers. Whether that opportunity outweighs the costs of exclusion and controversy remains an open question.",
+   "source": {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The evolution of the G20 into a key forum for global talks",
+      "The G20 summit's agenda and the notable absences of leaders",
+      "The diplomatic fallout from South Africa's controversial exclusion",
+      "The economic impact of U.S.-China trade tensions on the summit"
+     ],
+     "answer": 1,
+     "explain": "全文围绕G20峰会的主要议题及多位领导人缺席展开，首段即点明“who is missing”与“who attends”同样重要。A项仅首段提及历史；C项为局部细节；D项为末段局部内容，均非主旨。",
+     "evidence": "When the G20 convenes in Florida this week, the gathering will be defined as much by who is missing as by who attends.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "Why has South Africa been excluded from the summit?",
+     "options": [
+      "It failed to meet the G20's membership criteria",
+      "South Africa refused to attend the previous summit",
+      "The U.S. cited a false claim about land and genocide",
+      "It declined to support the U.S. on Houthi strikes"
+     ],
+     "answer": 2,
+     "explain": "原文明确说美国以虚假的土地没收和种族灭绝指控为由排除南非。A项无依据；B项因果倒置，是南非被排除而非拒绝出席；D项张冠李戴，胡塞武装问题涉及沙特。",
+     "evidence": "More controversially, South Africa has been excluded from the summit, a decision the Trump administration justified by citing a false claim about land confiscation and genocide against white Afrikaners.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What did British Prime Minister Burnham decide to do about Putin's participation?",
+     "options": [
+      "Demand that Putin be barred from the video link",
+      "Boycott the summit entirely in protest",
+      "Refuse to speak in Putin's presence",
+      "Attend the meeting and call for a ceasefire"
+     ],
+     "answer": 3,
+     "explain": "原文说伯纳姆决定“留在会场”并呼吁立即停火。A项过度推断，他未要求禁止普京参会；B项与“stay in the room”矛盾；C项无依据。",
+     "evidence": "British Prime Minister Andy Burnham said he considered boycotting but in the end decided to \"stay in the room\" and call for an immediate ceasefire.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the Trump-Xi meeting?",
+     "options": [
+      "Its outcome may affect tariffs and rare-earth supplies",
+      "It has already resolved the U.S.-China trade dispute",
+      "It will focus exclusively on the war in Ukraine",
+      "It was cancelled due to the Nvidia scandal"
+     ],
+     "answer": 0,
+     "explain": "原文说关键问题是能否延长休战以避免关税和稀土供应受限。A项正确；B项与“未确认延长”矛盾；C项偷换议题；D项无中生有，丑闻未导致取消。",
+     "evidence": "According to Rush Doshi of the Council on Foreign Relations, the key question is whether the truce can be prolonged to prevent tariff hikes and ensure China does not throttle the supply of rare-earth minerals essential to U.S. manufacturing.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"throttle\" in the passage is closest in meaning to ______.",
+     "options": [
+      "restrict",
+      "accelerate",
+      "diversify",
+      "purchase"
+     ],
+     "answer": 0,
+     "explain": "throttle意为“限制、压制”，与restrict同义。A项正确；B项“加速”相反；C项“多样化”无关；D项“购买”偷换概念。",
+     "evidence": "ensure China does not throttle the supply of rare-earth minerals essential to U.S. manufacturing.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Saudi Arabia's Crown Prince will not attend in person, sending instead his foreign minister, who met with President Trump on Sunday. Riyadh has been pressing Washington for military support against Houthi strikes—a demand the administration continues to resist. The absence of the crown prince, while officially attributed to scheduling, underscores the delicate balance between security [1] and diplomatic optics.\n\nMore controversially, South Africa has been excluded from the summit, a decision the Trump administration [2] by citing a false claim about land confiscation and genocide against white Afrikaners. South Africa, a founding member of the G20, has urged other countries to challenge its [3]. The move has prompted criticism that the forum is being [4] in ways that undermine its credibility as a neutral venue for dialogue.\n\nRussia's return to the G20 for the first time since 2019—albeit via video link—has further [5] the agenda. President Putin's participation, despite the ongoing war in Ukraine, has [6] several members. British Prime Minister Andy Burnham said he considered boycotting but ultimately decided to \"stay in the room\" and call for an immediate ceasefire. Ukrainian President Zelenskyy, meanwhile, warned allies against legitimizing Russia's return, noting that Moscow had [7] over 1,700 drones and nearly 1,500 aerial bombs in the past week alone.\n\nPerhaps the most anticipated encounter is between Trump and Chinese President Xi Jinping, at a time of [8] tension over trade and technology. The two sides have extended a trade truce, though Beijing has not confirmed the [9]. According to Rush Doshi of the Council on Foreign Relations, the key question is whether the truce can be prolonged to prevent tariff hikes and ensure China does not throttle the supply of rare-earth minerals essential to U.S. manufacturing.\n\nIn the end, the Florida summit may produce few binding [10].",
+   "bank": [
+    {
+     "label": "A",
+     "word": "agreements"
+    },
+    {
+     "label": "B",
+     "word": "angered"
+    },
+    {
+     "label": "C",
+     "word": "complicated"
+    },
+    {
+     "label": "D",
+     "word": "cooperation"
+    },
+    {
+     "label": "E",
+     "word": "energetic"
+    },
+    {
+     "label": "F",
+     "word": "exclusion"
+    },
+    {
+     "label": "G",
+     "word": "extension"
+    },
+    {
+     "label": "H",
+     "word": "heightened"
+    },
+    {
+     "label": "I",
+     "word": "justified"
+    },
+    {
+     "label": "J",
+     "word": "launched"
+    },
+    {
+     "label": "K",
+     "word": "pattern"
+    },
+    {
+     "label": "L",
+     "word": "politicized"
+    },
+    {
+     "label": "M",
+     "word": "regulation"
+    },
+    {
+     "label": "N",
+     "word": "segregate"
+    },
+    {
+     "label": "O",
+     "word": "unanimous"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "cooperation",
+     "lower": "cooperation",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "D",
+     "gloss": "",
+     "context": "The absence of the crown prince, while officially attributed to scheduling, underscores the delicate balance between security cooperation and diplomatic optics."
+    },
+    {
+     "index": 2,
+     "word": "justified",
+     "lower": "justified",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "I",
+     "gloss": "证明……正当",
+     "context": "More controversially, South Africa has been excluded from the summit, a decision the Trump administration justified by citing a false claim about land confiscation and genocide against white Afrikaners."
+    },
+    {
+     "index": 3,
+     "word": "exclusion",
+     "lower": "exclusion",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "F",
+     "gloss": "",
+     "context": "South Africa, a founding member of the G20, has urged other countries to challenge its exclusion."
+    },
+    {
+     "index": 4,
+     "word": "politicized",
+     "lower": "politicized",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "L",
+     "gloss": "",
+     "context": "The move has prompted criticism that the forum is being politicized in ways that undermine its credibility as a neutral venue for dialogue."
+    },
+    {
+     "index": 5,
+     "word": "complicated",
+     "lower": "complicated",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "复杂的，难懂的",
+     "context": "Russia's return to the G20 for the first time since 2019—albeit via video link—has further complicated the agenda."
+    },
+    {
+     "index": 6,
+     "word": "angered",
+     "lower": "angered",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "怒，愤怒；v 使发怒",
+     "context": "President Putin's participation, despite the ongoing war in Ukraine, has angered several members."
+    },
+    {
+     "index": 7,
+     "word": "launched",
+     "lower": "launched",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "发射",
+     "context": "Ukrainian President Zelenskyy, meanwhile, warned allies against legitimizing Russia's return, noting that Moscow had launched over 1,700 drones and nearly 1,500 aerial bombs in the past week alone."
+    },
+    {
+     "index": 8,
+     "word": "heightened",
+     "lower": "heightened",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "加高，提高；增加",
+     "context": "Perhaps the most anticipated encounter is between Trump and Chinese President Xi Jinping, at a time of heightened tension over trade and technology."
+    },
+    {
+     "index": 9,
+     "word": "extension",
+     "lower": "extension",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "分机",
+     "context": "The two sides have extended a trade truce, though Beijing has not confirmed the extension."
+    },
+    {
+     "index": 10,
+     "word": "agreements",
+     "lower": "agreements",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "协定，协议；同意",
+     "context": "In the end, the Florida summit may produce few binding agreements."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "NPR World",
+  "url": "https://www.npr.org/2026/12/14/nx-s1-6073806/trump-g20-global-summit",
+  "long_sentences": [
+   {
+    "en": "Rush Doshi, the director of the China Strategy at the Council on Foreign Relations, t old NPR the big question for this week's meeting between Trump and Xi is whether they can be extended so that tariffs don't go up on Chinese goods and so that China doesn't throttle the supply of rare-earth minerals – which the U.S. relies on for manufacturing.",
+    "words": 62
+   },
+   {
+    "en": "British Prime Minister Andy Burnham says he \"thought carefully\" about whether to boycott if Putin were to speak during the meetings, but told reporters Monday he has decided to \"stay in the room,\" confront Putin and call for an \"immediate ceasefire\" in Ukraine.",
+    "words": 43
+   },
+   {
+    "en": "\"I'm sure they'll be respectful.\" Over the weekend, Zelenskyy warned his G20 allies against bringing Russia back onto the world stage, adding that in the last week alone, Russia had used more than 1,700 drones and nearly 1,500 aerial bombs against Ukraine.",
+    "words": 42
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-15T23:57:31",
+ "difficulty": {
+  "score": 82,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 379,
+    "asl": 11.5,
+    "flesch": 65.9,
+    "fkgl": 6.9,
+    "long_sent": 0.03,
+    "beyond": 0.092,
+    "in_band": true,
+    "score": 93
+   },
+   {
+    "type": "passage_listening",
+    "words": 274,
+    "asl": 24.9,
+    "flesch": 43.8,
+    "fkgl": 13.3,
+    "long_sent": 0.273,
+    "beyond": 0.04,
+    "in_band": false,
+    "score": 56
+   },
+   {
+    "type": "reading",
+    "words": 426,
+    "asl": 22.4,
+    "flesch": 36.3,
+    "fkgl": 13.8,
+    "long_sent": 0.105,
+    "beyond": 0.092,
+    "in_band": true,
+    "score": 93
+   },
+   {
+    "type": "banked_cloze",
+    "words": 298,
+    "asl": 21.3,
+    "flesch": 36.5,
+    "fkgl": 13.5,
+    "long_sent": 0.071,
+    "beyond": 0.101,
+    "in_band": true,
+    "score": 87
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 82（接近六级），与六级区间有偏差。"
+}
