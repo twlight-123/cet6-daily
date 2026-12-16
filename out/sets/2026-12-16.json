@@ -1,0 +1,519 @@
+{
+ "id": "2026-12-16",
+ "date": "2026-12-16",
+ "title": "Therabody Promo Codes: 15% Off December 2026",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 694,
+  "sentences": 32,
+  "avg_sentence_len": 21.7,
+  "flesch_ease": 53.4,
+  "flesch_grade": 11.2,
+  "hard_word_ratio": 0.111,
+  "long_sent_ratio": 0.281,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university wellness center coordinator and a student discuss the logistics of a refurbished massage-device lending program.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Thanks for coming in, Jason. I saw your application to borrow a massage gun from the wellness center, and I wanted to walk you through how our new lending program actually works."
+    },
+    {
+     "sp": "M",
+     "en": "Great, because the website description was a bit vague. It said something about certified refurbished devices and a waiting list, but I wasn't sure whether I needed to pay a deposit or anything."
+    },
+    {
+     "sp": "W",
+     "en": "No deposit, but there is a short orientation session. Before you take anything home, you have to sit through a twenty-minute workshop on safe usage and basic cleaning. We run it every Tuesday at four."
+    },
+    {
+     "sp": "M",
+     "en": "That sounds manageable. What about the waiting list? I have a track meet in three weeks, and my calves have been really tight after practice."
+    },
+    {
+     "sp": "W",
+     "en": "The waiting list is only for the newest models. We have plenty of older-generation devices available immediately, and honestly, they perform almost identically for basic muscle recovery. The main difference is battery life."
+    },
+    {
+     "sp": "M",
+     "en": "So if I just need something for post-run soreness, I could probably take an older one today?"
+    },
+    {
+     "sp": "W",
+     "en": "Exactly. And each device comes with a one-year warranty, though that only covers manufacturing defects, not accidental damage. If you drop it and the casing cracks, that's on you."
+    },
+    {
+     "sp": "M",
+     "en": "Understood. I'll be careful. Is there a limit on how long I can keep it?"
+    },
+    {
+     "sp": "W",
+     "en": "Two weeks per loan, renewable once if nobody else is waiting. And you have to return it cleaned. We provide sanitizing wipes, so that's not a hassle."
+    },
+    {
+     "sp": "M",
+     "en": "Perfect. One more thing—do you offer any guidance on which attachment to use for calves versus shoulders? I don't want to make things worse."
+    },
+    {
+     "sp": "W",
+     "en": "The workshop covers that, and we also have a one-page guide you can take with you. The general rule is softer attachments for sensitive areas and firmer ones for large muscle groups like the thighs."
+    },
+    {
+     "sp": "M",
+     "en": "That's really helpful. I'll sign up for Tuesday's session then. Thanks for clarifying everything—I almost gave up on the program because the online info was so confusing."
+    },
+    {
+     "sp": "W",
+     "en": "You're not the first to say that. We're actually redesigning the webpage next month to make the process clearer."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "The procedure and conditions for borrowing a wellness device",
+      "The differences between several massage-gun brands",
+      "The student's preparation for an upcoming track competition",
+      "The redesign of the wellness center's website"
+     ],
+     "answer": 0,
+     "explain": "对话围绕借用按摩枪的流程与条件展开，包括培训、押金、保修和归还要求。B项品牌对比只是细节；C项比赛只是背景；D项网站改版是结尾提及的附带信息。",
+     "evidence": "I wanted to walk you through how our new lending program actually works."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What is required before a student can take a device home?",
+     "options": [
+      "Paying a refundable deposit at the front desk",
+      "Attending a brief training session on safe use",
+      "Submitting a doctor's note to the coordinator",
+      "Purchasing a one-year warranty extension"
+     ],
+     "answer": 1,
+     "explain": "女士明确要求先参加二十分钟的安全使用与清洁培训。A项押金被明确否定；C项医生证明未提及；D项保修是设备自带的，无需购买。",
+     "evidence": "Before you take anything home, you have to sit through a twenty-minute workshop on safe usage and basic cleaning."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the older-generation devices?",
+     "options": [
+      "They are reserved exclusively for varsity athletes",
+      "They are unavailable until the new models arrive",
+      "They are less effective for basic muscle recovery",
+      "They are adequate for the student's immediate needs"
+     ],
+     "answer": 3,
+     "explain": "女士说旧款对基本肌肉恢复几乎同样有效，且可立即借用，故能满足学生需求。A项专属运动员无依据；B项与可立即借用矛盾；C项与“几乎同样有效”相反。",
+     "evidence": "We have plenty of older-generation devices available immediately, and honestly, they perform almost identically for basic muscle recovery."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the student's attitude toward the program at the end?",
+     "options": [
+      "Relieved and appreciative after getting clarification",
+      "Frustrated by the center's rigid rules",
+      "Skeptical about the devices' safety record",
+      "Indifferent because he has already bought one"
+     ],
+     "answer": 0,
+     "explain": "学生最后说差点放弃，感谢对方澄清，表明释然与感激。B项与“感谢”矛盾；C项安全疑虑未体现；D项他已购买与申请借用矛盾。",
+     "evidence": "Thanks for clarifying everything—I almost gave up on the program because the online info was so confusing."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When consumers browse online stores for wellness gadgets, they often see a confusing range of prices. These prices seem designed to puzzle even careful shoppers. The same massage gun may be at full price on one page and at a steep discount on another. This can happen within the same afternoon. Buyers are left unsure about what the product is really worth, and retailers call these rotating promotions. They have become a standard feature of the direct-to-consumer health market. Competition for attention is fierce there, and profit margins are often thin, and the logic behind such promotions is partly psychological. Sellers know that timing and framing affect buying decisions more than rational comparison does. A limited-time discount creates a sense of urgency. It pushes shoppers to act before the offer ends, instead of waiting to compare prices elsewhere. Sign-up incentives serve two purposes, and one example is a ten-percent code for joining an email list. Another is a fifteen-percent coupon for giving a phone number, and these offers reward the customer right away. They also build a marketing database that the company can use for years. Yet the strategy carries risks that retailers do not always expect. Research on pricing transparency suggests that customers feel cheated when they later find a deeper discount. Their loyalty drops sharply once that sense of betrayal takes hold. Some firms respond by offering price-matching guarantees, and others clearly label refurbished items as different from new ones. This helps preserve trust while still moving inventory through other channels. For buyers, the practical lesson is simple and worth remembering. Before buying an expensive wellness device, check whether the retailer has an outlet section for certified refurbished models. Sign up for alerts only if you truly want the product, and read the warranty terms carefully. A discount is only valuable if the product meets your needs and the sale conditions are clear."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The psychological and practical dimensions of online discount strategies",
+      "The technical differences between new and refurbished wellness devices",
+      "The legal requirements for advertising health products online",
+      "The decline of direct-to-consumer sales in the wellness market"
+     ],
+     "answer": 0,
+     "explain": "短文先描述促销现象，再分析其心理机制与风险，最后给消费者建议，核心是折扣策略的心理与实践层面。B项技术差异未展开；C项法律要求未提；D项市场衰退与文意相反。",
+     "evidence": "Competition for attention is fierce there, and profit margins are often thin, and the logic behind such promotions is partly psychological."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What dual purpose do sign-up incentives serve?",
+     "options": [
+      "They reduce shipping costs and speed up delivery",
+      "They reward customers and build a marketing database",
+      "They clear old inventory and train sales staff",
+      "They attract new brands and lower production costs"
+     ],
+     "answer": 1,
+     "explain": "原文明确说注册优惠既奖励顾客又建立营销数据库。A项运费与配送未提；C项清库存与培训员工是拼凑；D项吸引品牌与降低生产成本无依据。",
+     "evidence": "Sign-up incentives serve two purposes, and one example is a ten-percent code for joining an email list."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about price-matching guarantees?",
+     "options": [
+      "They eliminate the need for refurbished-product outlets",
+      "They are required by law in most online markets",
+      "They help retailers retain customer trust despite discounts",
+      "They guarantee that a product will never be discounted later"
+     ],
+     "answer": 2,
+     "explain": "原文说价格匹配保证有助于在清库存的同时维护信任，可推知其为保信任的手段。A项消除翻新渠道过度；B项法律要求无依据；D项“永不降价”绝对化。",
+     "evidence": "Some firms respond by offering price-matching guarantees, and others clearly label refurbished items as different from new ones."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Price of Wellness: Discounts, Refurbished Devices, and Consumer Trust",
+   "passage": "In the rapidly expanding market for personal wellness devices, few features are as conspicuous as the constant fluctuation of prices. A massage gun that sells at full price on Monday may appear at a steep discount on Friday, and the same model can be found in a dedicated outlet section at an even lower figure. This pattern is not accidental; it reflects a deliberate strategy that retailers use to attract attention, manage inventory, and cultivate long-term relationships with buyers.\n\nThe most immediate mechanism is psychological. Limited-time offers create a sense of urgency, pushing consumers to act before a coupon expires. Sign-up incentives—a modest discount for joining an email list, a slightly larger one for providing a phone number—serve a dual function: they reward the shopper and they build a marketing database that the company can mine for years. From the seller's perspective, such tactics are efficient because they convert casual browsers into identifiable leads at minimal cost.\n\nA second mechanism concerns inventory. Certified refurbished devices, which have been tested, cleaned, and restored to working order, allow companies to recover value from returned or older-generation products. Because refurbished items carry a lower price and a shorter warranty, they appeal to budget-conscious buyers who might otherwise leave the site empty-handed. The outlet section thus functions as a pressure valve, absorbing surplus stock without undermining the perceived value of new models.\n\nYet the strategy is not without hazards. Research on pricing transparency indicates that customers who later discover a deeper discount often feel deceived, and their loyalty diminishes sharply. The damage is especially severe when the discovery occurs soon after purchase, because the sense of unfairness is fresh and concrete. Some firms respond by offering price-matching guarantees or by clearly labeling refurbished items as distinct from new ones, which helps preserve trust while still moving inventory.\n\nFor consumers, the practical lesson is straightforward. Before investing in an expensive wellness device, check whether the retailer operates an outlet section for certified refurbished models, sign up for alerts only if you genuinely want the product, and read the warranty terms carefully. A discount is only valuable if the product itself meets your needs and the conditions of the sale are transparent. In a market that rewards patience and punishes impulse, the informed buyer is the one who benefits most.",
+   "source": {
+    "name": "Wired",
+    "url": "https://www.wired.com/story/therabody-promo-code/"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The commercial and psychological rationale for discounting wellness devices",
+      "The technical standards for certifying refurbished massage guns",
+      "The legal obligations of online retailers toward loyal customers",
+      "The decline of consumer interest in personal wellness devices"
+     ],
+     "answer": 0,
+     "explain": "全文围绕折扣策略的心理机制、库存功能与信任风险展开，主旨是折扣背后的商业与心理逻辑。B项认证标准只是细节；C项法律义务未提；D项兴趣下降与文意相反。",
+     "evidence": "This pattern is not accidental; it reflects a deliberate strategy that retailers use to attract attention, manage inventory, and cultivate long-term relationships with buyers.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What dual function do sign-up incentives serve according to the passage?",
+     "options": [
+      "They reduce shipping fees and accelerate delivery times",
+      "They reward shoppers and build a marketing database",
+      "They clear surplus stock and train sales representatives",
+      "They attract new brands and lower manufacturing costs"
+     ],
+     "answer": 1,
+     "explain": "第二段明确说注册优惠既奖励顾客又建立可长期挖掘的营销数据库。A项运费与配送未提；C项清库存与培训员工是拼凑；D项吸引品牌与降低生产成本无依据。",
+     "evidence": "Sign-up incentives—a modest discount for joining an email list, a slightly larger one for providing a phone number—serve a dual function: they reward the shopper and they build a marketing database that the company can mine for years.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "Why do refurbished devices appeal to budget-conscious buyers?",
+     "options": [
+      "They carry a longer warranty than new models",
+      "They are always the newest generation on the market",
+      "They offer a lower price and a shorter warranty",
+      "They are exempt from any cleaning or testing process"
+     ],
+     "answer": 2,
+     "explain": "第三段指出翻新设备价格更低、保修更短，故吸引预算敏感买家。A项保修更长与原文相反；B项最新一代与“older-generation”矛盾；D项免于检测清洁与原文相反。",
+     "evidence": "Because refurbished items carry a lower price and a shorter warranty, they appeal to budget-conscious buyers who might otherwise leave the site empty-handed.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about price-matching guarantees?",
+     "options": [
+      "They eliminate the need for refurbished-product outlets",
+      "They are required by law in most online markets",
+      "They guarantee that a product will never be discounted later",
+      "They help retailers retain trust while clearing inventory"
+     ],
+     "answer": 3,
+     "explain": "第四段说价格匹配保证有助于在清库存的同时维护信任，可推知其为保信任的手段。A项消除翻新渠道过度；B项法律要求无依据；C项“永不降价”绝对化。",
+     "evidence": "Some firms respond by offering price-matching guarantees or by clearly labeling refurbished items as distinct from new ones, which helps preserve trust while still moving inventory.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"diminishes\" in paragraph 4 is closest in meaning to ______.",
+     "options": [
+      "increases noticeably",
+      "decreases significantly",
+      "remains unchanged",
+      "becomes unpredictable"
+     ],
+     "answer": 1,
+     "explain": "diminishes意为“减少、减弱”，与decreases significantly同义。A项“明显增加”与语境相反；C项“保持不变”与“sharply”矛盾；D项“变得不可预测”属偷换概念。",
+     "evidence": "Research on pricing transparency indicates that customers who later discover a deeper discount often feel deceived, and their loyalty diminishes sharply.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Limited-time offers create a sense of urgency, pushing consumers to act before a coupon [1]. Sign-up incentives—a modest discount for joining an email list, a slightly larger one for providing a phone number—serve a dual function: they reward the [2] and they build a marketing database that the company can mine for years. From the seller's perspective, such tactics are efficient because they convert casual browsers into identifiable leads at minimal cost.\n\nA second mechanism concerns [3]. Certified refurbished devices, which have been tested, cleaned, and restored to working order, allow companies to [4] value from returned or older-generation products. Because refurbished items carry a lower price and a shorter warranty, they appeal to budget-conscious buyers who might otherwise leave the site empty-handed. The outlet section thus functions as a pressure valve, absorbing surplus stock without undermining the [5] value of new models.\n\nYet the strategy is not without hazards. Research on pricing [6] indicates that customers who later discover a deeper discount often feel deceived, and their loyalty diminishes sharply. The damage is especially severe when the discovery occurs soon after purchase, because the sense of [7] is fresh and concrete. Some firms respond by offering price-matching guarantees or by clearly labeling refurbished items as distinct from new ones, which helps preserve trust while still moving inventory.\n\nFor consumers, the practical lesson is [8]. Before investing in an expensive wellness device, check whether the retailer operates an outlet section for [9] refurbished models, sign up for alerts only if you genuinely want the product, and read the warranty terms carefully. A discount is only valuable if the product itself meets your needs and the conditions of the sale are [10]. In a market that rewards patience and punishes impulse, the informed buyer is the one who benefits most.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "apologize"
+    },
+    {
+     "label": "B",
+     "word": "certified"
+    },
+    {
+     "label": "C",
+     "word": "expires"
+    },
+    {
+     "label": "D",
+     "word": "insert"
+    },
+    {
+     "label": "E",
+     "word": "inventory"
+    },
+    {
+     "label": "F",
+     "word": "perceived"
+    },
+    {
+     "label": "G",
+     "word": "recover"
+    },
+    {
+     "label": "H",
+     "word": "shopper"
+    },
+    {
+     "label": "I",
+     "word": "straightforward"
+    },
+    {
+     "label": "J",
+     "word": "ticket"
+    },
+    {
+     "label": "K",
+     "word": "transparency"
+    },
+    {
+     "label": "L",
+     "word": "transparent"
+    },
+    {
+     "label": "M",
+     "word": "unfairness"
+    },
+    {
+     "label": "N",
+     "word": "unfold"
+    },
+    {
+     "label": "O",
+     "word": "wisdom"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "expires",
+     "lower": "expires",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "C",
+     "gloss": "满期，到期；断气",
+     "context": "Limited-time offers create a sense of urgency, pushing consumers to act before a coupon expires."
+    },
+    {
+     "index": 2,
+     "word": "shopper",
+     "lower": "shopper",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "H",
+     "gloss": "",
+     "context": "Sign-up incentives—a modest discount for joining an email list, a slightly larger one for providing a phone number—serve a dual function: they reward the shopper and they build a marketing database that the company can mine for years."
+    },
+    {
+     "index": 3,
+     "word": "inventory",
+     "lower": "inventory",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "E",
+     "gloss": "详细目录， 存货清单",
+     "context": "A second mechanism concerns inventory."
+    },
+    {
+     "index": 4,
+     "word": "recover",
+     "lower": "recover",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "恢复，重新获得",
+     "context": "Certified refurbished devices, which have been tested, cleaned, and restored to working order, allow companies to recover value from returned or older-generation products."
+    },
+    {
+     "index": 5,
+     "word": "perceived",
+     "lower": "perceived",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "察觉",
+     "context": "The outlet section thus functions as a pressure valve, absorbing surplus stock without undermining the perceived value of new models."
+    },
+    {
+     "index": 6,
+     "word": "transparency",
+     "lower": "transparency",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "K",
+     "gloss": "",
+     "context": "Research on pricing transparency indicates that customers who later discover a deeper discount often feel deceived, and their loyalty diminishes sharply."
+    },
+    {
+     "index": 7,
+     "word": "unfairness",
+     "lower": "unfairness",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "The damage is especially severe when the discovery occurs soon after purchase, because the sense of unfairness is fresh and concrete."
+    },
+    {
+     "index": 8,
+     "word": "straightforward",
+     "lower": "straightforward",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "I",
+     "gloss": "直接的",
+     "context": "For consumers, the practical lesson is straightforward."
+    },
+    {
+     "index": 9,
+     "word": "certified",
+     "lower": "certified",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "B",
+     "gloss": "保证，证明",
+     "context": "Before investing in an expensive wellness device, check whether the retailer operates an outlet section for certified refurbished models, sign up for alerts only if you genuinely want the product, and read the warranty terms carefully."
+    },
+    {
+     "index": 10,
+     "word": "transparent",
+     "lower": "transparent",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "透明的；易识破的",
+     "context": "A discount is only valuable if the product itself meets your needs and the conditions of the sale are transparent."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Wired",
+  "url": "https://www.wired.com/story/therabody-promo-code/",
+  "long_sentences": [
+   {
+    "en": "Therabody has a slew of truly great products, including massage guns to help with everything from sore muscles to aches and pains, a full-on total-body recliner, eye masks to relieve headaches, and an LED skincare mask to keep you looking your best.",
+    "words": 42
+   },
+   {
+    "en": "Therabody also has a current promotion for free shipping sitewide, meaning you won’t have to pay any shipping fees on some of their most-anticipated new arrivals , like TheraFace Mask Glo, Theragun Prime, Theragun Mini Plus, and more.",
+    "words": 38
+   },
+   {
+    "en": "Theragun has special Holiday Sale offers for a limited time to help you save big on presents you may have missed this season or to use on those gift cards burning a hole in your pocket.",
+    "words": 36
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-16T17:43:17",
+ "difficulty": {
+  "score": 84,
+  "level": "接近六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 353,
+    "asl": 11.8,
+    "flesch": 65.7,
+    "fkgl": 7.0,
+    "long_sent": 0.0,
+    "beyond": 0.082,
+    "in_band": true,
+    "score": 93
+   },
+   {
+    "type": "passage_listening",
+    "words": 315,
+    "asl": 14.3,
+    "flesch": 53.2,
+    "fkgl": 9.4,
+    "long_sent": 0.0,
+    "beyond": 0.079,
+    "in_band": true,
+    "score": 77
+   },
+   {
+    "type": "reading",
+    "words": 386,
+    "asl": 20.3,
+    "flesch": 37.6,
+    "fkgl": 13.1,
+    "long_sent": 0.158,
+    "beyond": 0.067,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "banked_cloze",
+    "words": 301,
+    "asl": 20.1,
+    "flesch": 37.5,
+    "fkgl": 13.0,
+    "long_sent": 0.133,
+    "beyond": 0.073,
+    "in_band": true,
+    "score": 87
+   }
+  ]
+ }
+}
