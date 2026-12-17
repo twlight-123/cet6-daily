@@ -1,0 +1,516 @@
+{
+ "id": "2026-12-17",
+ "date": "2026-12-17",
+ "title": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 568,
+  "sentences": 27,
+  "avg_sentence_len": 21.0,
+  "flesch_ease": 44.9,
+  "flesch_grade": 12.2,
+  "hard_word_ratio": 0.107,
+  "long_sent_ratio": 0.148,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "Two graduate students discuss the impact of a marine heat wave on their coastal ecology research.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hey Mark, have you seen the latest satellite data on the marine heat wave off our coast? It's been breaking records for months."
+    },
+    {
+     "sp": "M",
+     "en": "I know. I was just reviewing the sea surface temperature maps for my thesis. The anomalies are huge—some spots are five degrees above normal."
+    },
+    {
+     "sp": "W",
+     "en": "Exactly. And what worries me is that this isn't just a surface phenomenon. The warm water seems to extend deep, which could really disrupt the kelp forests we're studying."
+    },
+    {
+     "sp": "M",
+     "en": "Right. I read that a strong Kelvin wave pushed a thick layer of warm water eastward. That kind of depth is unusual. Normally, these events are more superficial."
+    },
+    {
+     "sp": "W",
+     "en": "So do you think this will affect our field sampling schedule? We planned to collect data next week, but if the water is that warm, the species composition might already be shifting."
+    },
+    {
+     "sp": "M",
+     "en": "I'd say we should go ahead but adjust our protocol. We could add extra sensors at different depths to capture the vertical temperature gradient. That would give us more robust data."
+    },
+    {
+     "sp": "W",
+     "en": "Good idea. Also, have you considered the potential for coastal flooding? Thermal expansion raises sea levels temporarily, and with the storm season coming, our study sites near the shore could be at risk."
+    },
+    {
+     "sp": "M",
+     "en": "I hadn't thought of that. Maybe we should coordinate with the local coastal management team. They might have erosion data we can use."
+    },
+    {
+     "sp": "W",
+     "en": "Definitely. And we should mention the broader context in our paper—how human-induced warming is making these events more intense. It's not just a natural cycle anymore."
+    },
+    {
+     "sp": "M",
+     "en": "Agreed. The El Niño pattern is natural, but the background warming amplifies everything. That's a key point for our discussion section."
+    },
+    {
+     "sp": "W",
+     "en": "Let's draft a revised plan by Friday and share it with our advisor. She'll want to see how we're adapting to the conditions."
+    },
+    {
+     "sp": "M",
+     "en": "Sounds good. I'll start on the sensor deployment map this afternoon."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "How to publish their research findings quickly",
+      "Adjustments to their field study due to a marine heat wave",
+      "The causes of El Niño and its global effects",
+      "A disagreement about their thesis methodology"
+     ],
+     "answer": 1,
+     "explain": "对话围绕因海洋热浪而调整野外采样计划展开，包括增加深度传感器、联系海岸管理部门等，故B正确。A项发布成果未提及；C项厄尔尼诺成因是细节而非主旨；D项两人并无分歧。",
+     "evidence": "I'd say we should go ahead but adjust our protocol."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the man suggest they do to improve data collection?",
+     "options": [
+      "Postpone sampling until the heat wave subsides",
+      "Collect samples only from the surface layer",
+      "Deploy additional sensors at various depths",
+      "Ask the coastal management team for temperature records"
+     ],
+     "answer": 2,
+     "explain": "男士明确建议增加不同深度的传感器以捕捉垂直温度梯度，C正确。A项与“go ahead”矛盾；B项与增加深度相反；D项是女士随后提出的联系海岸管理部门，非男士建议。",
+     "evidence": "We could add extra sensors at different depths to capture the vertical temperature gradient."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the marine heat wave from the conversation?",
+     "options": [
+      "It is solely caused by the natural El Niño cycle",
+      "It has no significant impact on coastal ecosystems",
+      "It is intensified by long-term human-driven warming",
+      "It will end within a few weeks"
+     ],
+     "answer": 2,
+     "explain": "女士指出人类活动导致的变暖使这类事件更强烈，男士表示背景变暖会放大一切，可推知C正确。A项与“not just a natural cycle”矛盾；B项与影响海藻林矛盾；D项时间未提及。",
+     "evidence": "And we should mention the broader context in our paper—how human-induced warming is making these events more intense."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward the upcoming field sampling?",
+     "options": [
+      "Cautious but proactive",
+      "Indifferent and unconcerned",
+      "Pessimistic and ready to cancel",
+      "Confident that conditions will improve"
+     ],
+     "answer": 0,
+     "explain": "女士担忧热浪影响但积极提出调整方案，态度谨慎而主动，A正确。B项与她的关切矛盾；C项她并未取消；D项她未表达乐观预期。",
+     "evidence": "So do you think this will affect our field sampling schedule?"
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "A radio report on the effects of marine heat waves on coastal communities and ecosystems.",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Marine heat waves are periods of unusually warm ocean temperatures, and they can last for days, weeks, or even months. In recent years, they have become an increasingly important subject of scientific study, and such events occur naturally as part of normal ocean changes. However, a growing body of recent research shows that their frequency and intensity have increased significantly. This is due to human-induced climate change, and climate change has fundamentally altered the thermal structure of the world's oceans. One of the most striking consequences is the profound impact on marine ecosystems. These ecosystems are already under pressure from multiple human activities, and warm water holds less dissolved oxygen. This can place considerable stress on fish and other marine organisms. It forces them to spend more energy on basic survival, and it also disrupts the food chain in complex ways. Many species move toward cooler waters, and this leaves predators without their usual prey. It creates imbalances that may take years to recover, and coastal communities are not immune to these effects either. The consequences of ocean warming extend well beyond the marine environment itself. When seawater warms, it expands, and this is a well-documented process known as thermal expansion. It can temporarily raise sea levels, and this increases the risk of flooding during high tides or severe storms. In California, for example, recent heat waves have contributed to faster coastal erosion. They have also caused significant damage to critical infrastructure along the shoreline, and marine heat waves can also trigger extreme weather events. They provide extra energy to storms, making them more intense and unpredictable than they would otherwise be. Scientists are working to improve forecasting models, and this will help communities prepare for these events in advance. Addressing the root cause needs reducing greenhouse gas emissions on a global scale. But adaptation is also crucial, and local governments are investing in seawalls and restoring wetlands. They are also developing early warning systems to protect vulnerable populations. As one researcher noted, we cannot stop every heat wave, but we can reduce their impact."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The natural causes of marine heat waves",
+      "The widespread impacts of marine heat waves and responses to them",
+      "How to measure ocean temperatures accurately",
+      "The history of climate change research"
+     ],
+     "answer": 1,
+     "explain": "短文介绍了海洋热浪对生态系统、沿海社区和天气的影响以及应对措施，B正确。A项只提自然成因但未展开；C项测量方法非重点；D项历史研究未涉及。",
+     "evidence": "In recent years, they have become an increasingly important subject of scientific study, and such events occur naturally as part of normal ocean changes."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What happens to seawater when it warms according to the passage?",
+     "options": [
+      "It becomes denser and sinks",
+      "It expands and can raise sea levels",
+      "It loses salt content rapidly",
+      "It cools the atmosphere above"
+     ],
+     "answer": 1,
+     "explain": "短文明确指出海水变暖会膨胀（热膨胀），可能暂时抬高海平面，B正确。A项与膨胀相反；C项盐度未提及；D项与提供能量给风暴矛盾。",
+     "evidence": "When seawater warms, it expands, and this is a well-documented process known as thermal expansion."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about the researcher's view on addressing marine heat waves?",
+     "options": [
+      "Mitigation alone is sufficient to solve the problem",
+      "Adaptation measures are unnecessary",
+      "Both emission reduction and adaptation are needed",
+      "Marine heat waves are impossible to manage"
+     ],
+     "answer": 2,
+     "explain": "短文指出解决根源需减少温室气体排放，同时适应措施也至关重要，可推知C正确。A项与“adaptation is also crucial”矛盾；B项与地方政府投资矛盾；D项与“reduce their impact”矛盾。",
+     "evidence": "Addressing the root cause needs reducing greenhouse gas emissions on a global scale."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "El Niño Amplifies California's Record Marine Heat Wave",
+   "passage": "A recent heat map released by NASA's Earth Observatory has revealed extensive patches of ocean water off the California coast that are more than 9 degrees Fahrenheit warmer than average. This marine heat wave, which researchers have been tracking for a year, has already shattered records since spring, with daily sea surface temperatures frequently reaching unprecedented levels. The arrival of El Niño has injected additional heat into what was already a baking coastline.\n\n\"This event was unusual on its own—we don't often see heat waves of this magnitude off Southern California at that time of year,\" said Andrew Leising, a research oceanographer at NOAA's Southwest Fisheries Science Center. \"This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.\" El Niño, the warm phase of a natural multi-year climate cycle, is characterized by warmer-than-average sea surface temperatures in the eastern tropical Pacific. This year, it has gained unprecedented strength.\n\nDuring El Niño events, trade winds that normally blow from east to west weaken over the equatorial Pacific, forcing warm surface waters eastward. These waters \"slosh\" in pulses, with a thickened warm surface layer forming what is called a Kelvin wave. \"The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,\" Leising noted. \"To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.\"\n\nThe warming waters bring a number of risks to the region. Seawater expands when heated, through a process called thermal expansion. Off California, the marine heat wave is therefore temporarily raising sea levels, increasing the risk of coastal flooding and erosion. Warm water can also trigger extreme weather, which is what happened when a major storm hit Southern California on Dec. 1. Moreover, marine heat waves have a negative impact on sea life.\n\nThe Earth Observatory's map was based on satellite data as well as observations made using ships and buoys. This data is part of a Jet Propulsion Laboratory effort called the Multiscale Ultrahigh Resolution Sea Surface Temperature (MUR SST) project. The map reveals one way that El Niño, intensified by human-driven climate change, is exacerbating an existing heat wave against the backdrop of long-term global warming. Humans are largely responsible for these rising global temperatures through burning fossil fuels and other activities that emit greenhouse gases, notably carbon dioxide (CO2), into the atmosphere, which trap heat and cause the planet to slowly warm.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main idea of the passage?",
+     "options": [
+      "NASA's new heat map technology and its applications",
+      "The natural cycle of El Niño and its global effects",
+      "How El Niño intensifies an existing marine heat wave off California",
+      "The causes of human-driven climate change"
+     ],
+     "answer": 2,
+     "explain": "文章以NASA热图为引，重点阐述厄尔尼诺如何加剧加州沿海已有的海洋热浪及其风险，C正确。A项热图技术非主旨；B项厄尔尼诺全球影响是背景；D项人类活动致暖是结尾部分。",
+     "evidence": "The map reveals one way that El Niño, intensified by human-driven climate change, is exacerbating an existing heat wave against the backdrop of long-term global warming.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What does Andrew Leising find most remarkable about the heat wave?",
+     "options": [
+      "The depth of the warming",
+      "The speed at which it arrived",
+      "The size of the affected area",
+      "The duration of the event"
+     ],
+     "answer": 0,
+     "explain": "Leising明确表示“the depth of the heating is the most remarkable aspect”，A正确。B项速度未提及；C项面积非其强调；D项持续时间未提及。",
+     "evidence": "\"To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.\"",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What happens to trade winds during El Niño events?",
+     "options": [
+      "They strengthen and push warm water westward",
+      "They weaken and allow warm water to move eastward",
+      "They reverse direction and blow from west to east",
+      "They remain unchanged and have no effect on temperatures"
+     ],
+     "answer": 1,
+     "explain": "原文指出贸易风在厄尔尼诺期间减弱，迫使暖水向东，B正确。A项与减弱相反；C项未提完全反向；D项与影响矛盾。",
+     "evidence": "During El Niño events, trade winds that normally blow from east to west weaken over the equatorial Pacific, forcing warm surface waters eastward.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the role of human-driven climate change in this event?",
+     "options": [
+      "It is the sole cause of the marine heat wave",
+      "It has no connection to the heat wave",
+      "It makes the existing heat wave worse",
+      "It will prevent future El Niño events"
+     ],
+     "answer": 2,
+     "explain": "原文指出人类驱动的气候变化加剧了现有热浪，可推知C正确。A项“sole cause”绝对化；B项与原文矛盾；D项未提及且不合逻辑。",
+     "evidence": "The map reveals one way that El Niño, intensified by human-driven climate change, is exacerbating an existing heat wave against the backdrop of long-term global warming.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"exacerbating\" in the passage is closest in meaning to ______.",
+     "options": [
+      "alleviating",
+      "worsening",
+      "concealing",
+      "measuring"
+     ],
+     "answer": 1,
+     "explain": "exacerbating意为“加剧、恶化”，与worsening同义，B正确。A项alleviating意为缓解，相反；C项concealing意为隐藏；D项measuring意为测量，均不符。",
+     "evidence": "The map reveals one way that El Niño, intensified by human-driven climate change, is exacerbating an existing heat wave against the backdrop of long-term global warming.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "\"This event was unusual on its own—we don't often see heat waves of this magnitude off Southern California at that time of year,\" said Andrew Leising, a research [1] at NOAA's Southwest Fisheries Science Center. \"This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.\"\n\nEl Niño, the warm phase of a natural multi-year climate cycle, is [2] by warmer-than-average sea surface temperatures in the eastern tropical Pacific. This year, it has gained unprecedented [3]. During El Niño events, trade winds that normally blow from east to west weaken over the [4] Pacific, forcing warm surface waters eastward. These waters \"slosh\" in pulses, with a [5] warm surface layer forming what is called a Kelvin wave. \"The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,\" Leising noted. \"To me, the depth of the heating is the most [6] aspect of this El Niño-driven heat wave.\"\n\nThe warming waters bring a number of risks to the region. Seawater [7] when heated, through a process called thermal expansion. Off California, the marine heat wave is therefore temporarily raising sea levels, increasing the risk of coastal flooding and [8]. Warm water can also trigger extreme weather, which is what happened when a major storm hit Southern California on Dec. 1. Moreover, marine heat waves have a negative impact on sea life.\n\nThe Earth Observatory's map was based on [9] data as well as observations made using ships and buoys. This data is part of a Jet Propulsion Laboratory effort called the Multiscale Ultrahigh Resolution Sea Surface Temperature (MUR SST) project. The map reveals one way that El Niño, [10] by human-driven climate change, is exacerbating an existing heat wave against the backdrop of long-term global warming.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "characterized"
+    },
+    {
+     "label": "B",
+     "word": "combination"
+    },
+    {
+     "label": "C",
+     "word": "contaminate"
+    },
+    {
+     "label": "D",
+     "word": "contend"
+    },
+    {
+     "label": "E",
+     "word": "equatorial"
+    },
+    {
+     "label": "F",
+     "word": "erosion"
+    },
+    {
+     "label": "G",
+     "word": "expands"
+    },
+    {
+     "label": "H",
+     "word": "illegal"
+    },
+    {
+     "label": "I",
+     "word": "intensified"
+    },
+    {
+     "label": "J",
+     "word": "oceanographer"
+    },
+    {
+     "label": "K",
+     "word": "remarkable"
+    },
+    {
+     "label": "L",
+     "word": "satellite"
+    },
+    {
+     "label": "M",
+     "word": "severity"
+    },
+    {
+     "label": "N",
+     "word": "strength"
+    },
+    {
+     "label": "O",
+     "word": "thickened"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "oceanographer",
+     "lower": "oceanographer",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "J",
+     "gloss": "",
+     "context": "\"This event was unusual on its own—we don't often see heat waves of this magnitude off Southern California at that time of year,\" said Andrew Leising, a research oceanographer at NOAA's Southwest Fisheries Science Center."
+    },
+    {
+     "index": 2,
+     "word": "characterized",
+     "lower": "characterized",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "以……特点",
+     "context": "\"This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.\" El Niño, the warm phase of a natural multi-year climate cycle, is characterized by warmer-than-average sea surface temperatures in the eastern tropical Pacific."
+    },
+    {
+     "index": 3,
+     "word": "strength",
+     "lower": "strength",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "N",
+     "gloss": "兵力；强度",
+     "context": "This year, it has gained unprecedented strength."
+    },
+    {
+     "index": 4,
+     "word": "equatorial",
+     "lower": "equatorial",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "E",
+     "gloss": "",
+     "context": "During El Niño events, trade winds that normally blow from east to west weaken over the equatorial Pacific, forcing warm surface waters eastward."
+    },
+    {
+     "index": 5,
+     "word": "thickened",
+     "lower": "thickened",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "O",
+     "gloss": "使变厚（或粗、密）",
+     "context": "These waters \"slosh\" in pulses, with a thickened warm surface layer forming what is called a Kelvin wave."
+    },
+    {
+     "index": 6,
+     "word": "remarkable",
+     "lower": "remarkable",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "K",
+     "gloss": "异常的，非凡的",
+     "context": "\"To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.\" The warming waters bring a number of risks to the region."
+    },
+    {
+     "index": 7,
+     "word": "expands",
+     "lower": "expands",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "扩大",
+     "context": "Seawater expands when heated, through a process called thermal expansion."
+    },
+    {
+     "index": 8,
+     "word": "erosion",
+     "lower": "erosion",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "F",
+     "gloss": "腐蚀，侵蚀；糜烂",
+     "context": "Off California, the marine heat wave is therefore temporarily raising sea levels, increasing the risk of coastal flooding and erosion."
+    },
+    {
+     "index": 9,
+     "word": "satellite",
+     "lower": "satellite",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "卫星；人造卫星",
+     "context": "The Earth Observatory's map was based on satellite data as well as observations made using ships and buoys."
+    },
+    {
+     "index": 10,
+     "word": "intensified",
+     "lower": "intensified",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "I",
+     "gloss": "增强， 加剧",
+     "context": "The map reveals one way that El Niño, intensified by human-driven climate change, is exacerbating an existing heat wave against the backdrop of long-term global warming."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave",
+  "long_sentences": [
+   {
+    "en": "\"This event was unusual on its own — we don't often see heat waves of this magnitude off Southern California at that time of year,\" Andrew Leising , a research oceanographer at the National Oceanic and Atmospheric Administration's (NOAA) Southwest Fisheries Science Center, said in a statement accompanying the heat map.",
+    "words": 51
+   },
+   {
+    "en": "\"This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.\" El Niño is the warm phase of a natural, multi-year climate cycle, marked by warmer-than-average sea surface temperatures in the eastern tropical Pacific Ocean.",
+    "words": 43
+   },
+   {
+    "en": "Humans are largely responsible for these rising global temperatures through burning fossil fuels and other activities that emit greenhouse gases , notably carbon dioxide (CO 2 ), into the atmosphere, which trap heat and cause the planet to slowly warm.",
+    "words": 40
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-17T10:06:36",
+ "difficulty": {
+  "score": 87,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 307,
+    "asl": 11.8,
+    "flesch": 68.4,
+    "fkgl": 6.7,
+    "long_sent": 0.0,
+    "beyond": 0.081,
+    "in_band": true,
+    "score": 93
+   },
+   {
+    "type": "passage_listening",
+    "words": 345,
+    "asl": 16.4,
+    "flesch": 44.5,
+    "fkgl": 11.1,
+    "long_sent": 0.0,
+    "beyond": 0.055,
+    "in_band": false,
+    "score": 56
+   },
+   {
+    "type": "reading",
+    "words": 421,
+    "asl": 23.4,
+    "flesch": 43.2,
+    "fkgl": 13.0,
+    "long_sent": 0.222,
+    "beyond": 0.105,
+    "in_band": true,
+    "score": 100
+   },
+   {
+    "type": "banked_cloze",
+    "words": 311,
+    "asl": 22.2,
+    "flesch": 46.6,
+    "fkgl": 12.3,
+    "long_sent": 0.214,
+    "beyond": 0.109,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 87（接近六级），与六级区间有偏差。"
+}

@@ -1,0 +1,51 @@
+{
+ "id": "daily-2026-12-17",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-17",
+ "source_label": "每日一文 · Live Science",
+ "title_en": "NASA map shows unprecedented El Niño fueling California's record marine heat wave",
+ "title_zh": "美国宇航局的地图显示，前所未有的厄尔尼诺现象正在助长加利福尼亚州创纪录的海上热浪",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "On Monday (Dec. 14), NASA 's Earth Observatory published a heat map of the coastline, which revealed large patches of water that were more than 9 degrees Fahrenheit (5 degrees Celsius) warmer than average.",
+   "zh": "12月14日（周一），美国国家航空航天局（NASA）地球观测站发布了一张海岸线热力图，显示大片水域的温度比平均水平高出9华氏度（5摄氏度）以上。"
+  },
+  {
+   "en": "Researchers have been monitoring this heat wave for a year, since before the official onset of El Niño on June 11 . The heat wave has already been breaking records since the spring, with daily sea surface temperatures often hitting their highest levels on record . And now El Niño has injected extra heat into what has often already been a baking coastline.",
+   "zh": "自6月11日厄尔尼诺正式形成之前起，研究人员就已对这场热浪监测了一年。自春季以来，这场热浪便不断打破纪录，每日海表温度屡屡创下历史新高。而如今，厄尔尼诺又为这片本已炙烤的海岸线注入了额外的热量。"
+  },
+  {
+   "en": "\"This event was unusual on its own — we don't often see heat waves of this magnitude off Southern California at that time of year,\" Andrew Leising , a research oceanographer at the National Oceanic and Atmospheric Administration's (NOAA) Southwest Fisheries Science Center, said in a statement accompanying the heat map. \"This pre-existing heat wave made the heating effects of El Niño that much greater when it did arrive locally.\"",
+   "zh": "“这一事件本身就不同寻常——我们很少在一年中的这个时候看到南加州近海出现如此规模的热浪，”美国国家海洋和大气管理局（NOAA）西南渔业科学中心的研究海洋学家安德鲁·莱辛（Andrew Leising）在随热力图发布的声明中表示。“这场先前已存在的热浪，使得厄尔尼诺在当地到来时的增温效应更加显著。”"
+  },
+  {
+   "en": "El Niño is the warm phase of a natural, multi-year climate cycle, marked by warmer-than-average sea surface temperatures in the eastern tropical Pacific Ocean. The pattern typically boosts global temperatures and fuels disruptive weather, and this year, El Niño has gained unprecedented strength .",
+   "zh": "厄尔尼诺是一种自然多年期气候循环的暖位相，其特征是热带东太平洋海表温度高于平均水平。这一模式通常会推高全球气温并引发破坏性天气，而今年，厄尔尼诺的强度达到了前所未有的水平。"
+  },
+  {
+   "en": "Trade winds that blow east to west weaken over the equatorial Pacific during El Niño events, which forces warm surface waters east. These waters \"slosh\" in pulses, with a thickened warm surface layer forming what is called a Kelvin wave, according to the statement.",
+   "zh": "在厄尔尼诺事件期间，赤道太平洋上自东向西吹的信风减弱，迫使表层暖水向东流动。据声明介绍，这些海水以脉冲形式“涌动”，增厚的表层暖水层形成所谓的开尔文波（Kelvin wave）。"
+  },
+  {
+   "en": "\"The Kelvin wave pulses this year have been very strong, causing record-breaking warming not only at the surface but throughout the water column,\" Leising said. \"To me, the depth of the heating is the most remarkable aspect of this El Niño-driven heat wave.\"",
+   "zh": "“今年的开尔文波脉冲非常强劲，不仅造成表层破纪录的增温，整个水柱也普遍升温，”莱辛说。“在我看来，增温的深度是这次厄尔尼诺驱动的热浪最引人注目的方面。”"
+  },
+  {
+   "en": "The warming waters bring a number of risks to the region. Seawater expands when heated, through a process called thermal expansion . Off California, the marine heat wave is therefore temporarily raising sea levels, increasing the risk of coastal flooding and erosion. Warm water can also trigger extreme weather, which is what happened when a major storm hit Southern California on Dec. 1, according to the statement. And marine heat waves have a negative impact on sea life.",
+   "zh": "海水升温给该地区带来诸多风险。海水受热膨胀，这一过程称为热膨胀。因此，在加州近海，海洋热浪暂时抬高了海平面，增加了沿海洪水和侵蚀的风险。据声明介绍，暖水还可能引发极端天气，12月1日一场强风暴袭击南加州时便是如此。此外，海洋热浪对海洋生物也有负面影响。"
+  },
+  {
+   "en": "The Earth Observatory's map was based on satellite data as well as observations made using ships and buoys. This data is part of a Jet Propulsion Laboratory effort called the Multiscale Ultrahigh Resolution Sea Surface Temperature (MUR SST) project.",
+   "zh": "地球观测站的这张地图基于卫星数据以及利用船只和浮标进行的观测。这些数据是喷气推进实验室（Jet Propulsion Laboratory）一项名为“多尺度超高分辨率海表温度”（MUR SST）项目的一部分。"
+  },
+  {
+   "en": "The map reveals one way that El Niño, intensified by human-driven climate change , is exacerbating an existing heat wave against the backdrop of long-term global warming. Humans are largely responsible for these rising global temperatures through burning fossil fuels and other activities that emit greenhouse gases , notably carbon dioxide (CO 2 ), into the atmosphere, which trap heat and cause the planet to slowly warm.",
+   "zh": "这张地图揭示了在长期全球变暖的背景下，受人类活动驱动的气候变化所加剧的厄尔尼诺，如何使一场已有的热浪进一步恶化。人类通过燃烧化石燃料以及其他向大气排放温室气体（尤其是二氧化碳，CO2）的活动，在很大程度上造成了全球气温的上升；这些温室气体截留热量，使地球缓慢变暖。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://www.livescience.com/planet-earth/climate-change/nasa-map-shows-unprecedented-el-nino-fueling-californias-record-marine-heat-wave"
+}
