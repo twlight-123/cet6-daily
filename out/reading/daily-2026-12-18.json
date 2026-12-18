@@ -1,0 +1,55 @@
+{
+ "id": "daily-2026-12-18",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-18",
+ "source_label": "每日一文 · Nature",
+ "title_en": "Science in 2027: the discoveries to watch for in the coming year",
+ "title_zh": "2027年的科学：值得关注的年度发现",
+ "minutes": 4,
+ "paragraphs": [
+  {
+   "en": "Artificial intelligence made headlines this year with claims that models had solved some of mathematics’ most challenging problems, including the 167-year-old Riemann hypothesis and a Millennium Prize problem concerning the Navier–Stokes equations . These breakthroughs have prompted debate and left many mathematicians concerned about the future of their profession . In 2027, AI could start to make similar inroads into theoretical physics .",
+   "zh": "今年，人工智能登上头条新闻，声称模型已经解决了数学界一些最具挑战性的问题，包括有167年历史的黎曼猜想和与纳维尔-斯托克斯方程有关的千年大奖难题。这些突破引发了争论，也让许多数学家对本专业的未来感到担忧。2027年，人工智能可能会开始对理论物理学产生类似的影响。"
+  },
+  {
+   "en": "Next year, researchers might also start to see practical applications of materials and drugs designed by AI. A clinical trial is already underway to test an AI-designed treatment for idiopathic pulmonary fibrosis, a progressive lung disease that causes scarring.",
+   "zh": "明年，研究人员也可能会开始看到由人工智能设计的材料和药物的实际应用。一项临床试验已经在进行中，旨在测试一种由人工智能设计的特发性肺纤维化（一种导致肺部瘢痕形成的进行性肺部疾病）的治疗方法。"
+  },
+  {
+   "en": "AI companies will continue their efforts to use AI to build successor models, a process known as recursive self-improvement. Although this could boost models’ capabilities, it also raises questions about whether humans will continue to be able to understand and control increasingly powerful systems. There are also growing concerns about AI’s potential to break Internet encryption and facilitate cyberattacks .",
+   "zh": "人工智能公司将继续努力利用人工智能来构建下一代模型，这一过程被称为递归自我改进。虽然这可能会提升模型的能力，但也引发了人们的疑问：人类是否还能继续理解和控制日益强大的系统。人们也越来越担心人工智能有可能破解互联网加密并助长网络攻击。"
+  },
+  {
+   "en": "Last month, the AI giant Anthropic, which created Claude, made history with its record-breaking stock-market debu t. The now publicly traded firm, which is based in San Francisco, California, had an initial public offering (IPO) of around US$1.5 trillion.",
+   "zh": "上个月，创造了Claude的人工智能巨头Anthropic以创纪录的股市首秀载入史册。这家总部位于加州旧金山的上市公司在首次公开募股（IPO）时的市值约为1.5万亿美元。"
+  },
+  {
+   "en": "In 2027, rival AI giant OpenAI could follow suit . The company — which is also based in San Francisco and is the maker of ChatGPT — has been considering a stock-market listing, but the timing remains uncertain. Reports suggest that OpenAI’s target valuation has dropped from US$1.4 trillion to US$1.25 trillion, amid concerns from potential investors over the firm’s finances.",
+   "zh": "2027年，竞争对手人工智能巨头OpenAI可能会效仿。这家同样总部位于旧金山的公司是ChatGPT的开发者，一直在考虑上市，但上市时间仍不确定。有报道称，由于潜在投资者对该公司的财务状况存在担忧，OpenAI 的目标估值已从 1.4 万亿美元降至 1.25 万亿美元。"
+  },
+  {
+   "en": "The US Food and Drug Administration (FDA) could make decisions on several potentially transformative treatments in 2027. These include the world’s first personalized mRNA cancer vaccine , intismeran autogene, developed by Moderna, based in Massachusetts, and Merck in New Jersey. The vaccine aims to stop melanoma returning in people who have already had surgery to remove tumours.",
+   "zh": "美国食品药品监督管理局（FDA）可能在2027年对若干具有颠覆性潜力的治疗方法做出决定。其中包括由总部位于马萨诸塞州的Moderna和新泽西州的默沙东联合开发的全球首款个性化mRNA癌症疫苗intismeran autogene。该疫苗旨在防止已经接受过肿瘤切除手术的患者出现黑色素瘤复发。"
+  },
+  {
+   "en": "The FDA will also consider approving psychedelic drugs for the first time. The biotechnology firm Compass Pathways, based in London, is expecting a decision on its synthetic version of psilocybin — the active ingredient in magic mushrooms — which has been trialled in people with treatment-resistant depression.",
+   "zh": "FDA还将首次考虑批准迷幻药物。总部位于伦敦的生物技术公司Compass Pathways正等待一项决定，该决定涉及其合成版裸盖菇素（迷幻蘑菇中的活性成分），该物质已在难治性抑郁症患者中进行了试验。"
+  },
+  {
+   "en": "Meanwhile, the pharmaceutical giant Eli Lilly, based in Indianapolis, Indiana, plans to seek approval for retatrutide, an obesity drug that acts on three hormone receptors . The treatment produced substantial weight loss in clinical trials, potentially raising the bar for a new generation of obesity medicines.",
+   "zh": "与此同时，总部位于印第安纳州印第安纳波利斯的制药巨头礼来公司计划寻求批准retatrutide，这是一种作用于三种激素受体的肥胖症药物。在临床试验中，该疗法实现了显著的体重减轻，有可能为新一代肥胖药物设定更高的标准。"
+  },
+  {
+   "en": "In May, the FDA is expected to decide whether to approve a one-time gene therapy for Huntington’s disease developed by uniQure, a biotech firm in Amsterdam. If approved, it will be the first ever treatment to slow the progression of the rare, inherited brain disorder .",
+   "zh": "预计5月份，美国食品药品监督管理局（FDA）将决定是否批准由阿姆斯特丹生物技术公司uniQure开发的针对亨廷顿病的单次基因疗法。如果获得批准，这将是首个能够延缓这种罕见遗传性脑部疾病进展的治疗方法。"
+  },
+  {
+   "en": "The agency will also consider approving the first CRISPR–Cas9 therapy to edit genes inside the body . The treatment, developed by Intellia Therapeutics in Cambridge, Massachusetts, uses lipid nanoparticles to deliver gene-editing machinery into the body to treat a type of hereditary angioedema, a rare genetic disorder that causes painful and sometimes deadly swelling in the throat and other parts of the body. A decision is expected in March.",
+   "zh": "该机构还将考虑批准首个用于在体内编辑基因的CRISPR–Cas9疗法。该疗法由马萨诸塞州剑桥的Intellia Therapeutics开发，使用脂质纳米颗粒将基因编辑机制输送到体内，以治疗一种遗传性血管性水肿。这是一种罕见的遗传性疾病，会导致喉咙和身体其他部位出现疼痛且有时致命的肿胀。预计将在3月做出决定。"
+  }
+ ],
+ "vocab": [],
+ "translator": "mt",
+ "url": "https://www.nature.com/articles/d41586-026-03975-3"
+}

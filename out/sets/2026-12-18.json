@@ -1,0 +1,263 @@
+{
+ "id": "2026-12-18",
+ "date": "2026-12-18",
+ "title": "Science in 2027: the discoveries to watch for in the coming year",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 691,
+  "sentences": 32,
+  "avg_sentence_len": 21.6,
+  "flesch_ease": 35.6,
+  "flesch_grade": 13.7,
+  "hard_word_ratio": 0.122,
+  "long_sent_ratio": 0.156,
+  "level": "六级",
+  "in_band": true,
+  "distance": 4.4,
+  "issues": [],
+  "score": 87
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "These breakthroughs have prompted debate and left many mathematicians concerned about the future of their profession . In 2027, AI could start to make similar inroads into [1] physics . Next year, researchers might also start to see practical applications of materials and drugs designed by AI. A clinical trial is already underway to test an AI-designed treatment for [2] pulmonary fibrosis, a progressive lung disease that causes scarring. AI companies will continue their efforts to use AI to build [3] models, a process known as recursive self-improvement. Although this could boost models’ [4], it also raises questions about whether humans will continue to be able to understand and control increasingly powerful systems. There are also growing concerns about AI’s potential to break Internet [5] and facilitate cyberattacks . Last month, the AI giant Anthropic, which [6] Claude, made history with its record-breaking stock-market debu t. The now publicly traded firm, which is based in San Francisco, California, had an initial public offering (IPO) of around US$1.5 trillion. In 2027, rival AI giant OpenAI could follow suit . The company — which is also based in San Francisco and is the maker of ChatGPT — has been considering a stock-market listing, but the timing remains uncertain. Reports suggest that OpenAI’s target [7] has dropped from US$1.4 trillion to US$1.25 trillion, amid concerns from potential investors over the firm’s finances. The US Food and Drug Administration (FDA) could make decisions on several potentially [8] treatments in 2027. These include the world’s first [9] mRNA cancer vaccine , intismeran autogene, developed by Moderna, based in Massachusetts, and Merck in New Jersey. The vaccine aims to stop melanoma returning in people who have already had surgery to remove tumours. The FDA will also consider approving [10] drugs for the first time.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "autonomous"
+    },
+    {
+     "label": "B",
+     "word": "capabilities"
+    },
+    {
+     "label": "C",
+     "word": "consultation"
+    },
+    {
+     "label": "D",
+     "word": "created"
+    },
+    {
+     "label": "E",
+     "word": "encryption"
+    },
+    {
+     "label": "F",
+     "word": "feature"
+    },
+    {
+     "label": "G",
+     "word": "idiopathic"
+    },
+    {
+     "label": "H",
+     "word": "irreversible"
+    },
+    {
+     "label": "I",
+     "word": "personalized"
+    },
+    {
+     "label": "J",
+     "word": "psychedelic"
+    },
+    {
+     "label": "K",
+     "word": "recreation"
+    },
+    {
+     "label": "L",
+     "word": "successor"
+    },
+    {
+     "label": "M",
+     "word": "theoretical"
+    },
+    {
+     "label": "N",
+     "word": "transformative"
+    },
+    {
+     "label": "O",
+     "word": "valuation"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "theoretical",
+     "lower": "theoretical",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "M"
+    },
+    {
+     "index": 2,
+     "word": "idiopathic",
+     "lower": "idiopathic",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "G"
+    },
+    {
+     "index": 3,
+     "word": "successor",
+     "lower": "successor",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "L"
+    },
+    {
+     "index": 4,
+     "word": "capabilities",
+     "lower": "capabilities",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "B"
+    },
+    {
+     "index": 5,
+     "word": "encryption",
+     "lower": "encryption",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "E"
+    },
+    {
+     "index": 6,
+     "word": "created",
+     "lower": "created",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "D"
+    },
+    {
+     "index": 7,
+     "word": "valuation",
+     "lower": "valuation",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "O"
+    },
+    {
+     "index": 8,
+     "word": "transformative",
+     "lower": "transformative",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "N"
+    },
+    {
+     "index": 9,
+     "word": "personalized",
+     "lower": "personalized",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "I"
+    },
+    {
+     "index": 10,
+     "word": "psychedelic",
+     "lower": "psychedelic",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "J"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Nature",
+  "url": "https://www.nature.com/articles/d41586-026-03975-3",
+  "long_sentences": [
+   {
+    "en": "The treatment, developed by Intellia Therapeutics in Cambridge, Massachusetts, uses lipid nanoparticles to deliver gene-editing machinery into the body to treat a type of hereditary angioedema, a rare genetic disorder that causes painful and sometimes deadly swelling in the throat and other parts of the body.",
+    "words": 46
+   },
+   {
+    "en": "The biotechnology firm Compass Pathways, based in London, is expecting a decision on its synthetic version of psilocybin — the active ingredient in magic mushrooms — which has been trialled in people with treatment-resistant depression.",
+    "words": 35
+   },
+   {
+    "en": "Elytra will also carry the European Space Agency’s first communications relay satellite — Lunar Pathfinder — which will enable future missions to the Moon’s far side and polar regions to maintain contact with Earth.",
+    "words": 34
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "Last month, the AI giant Anthropic, which created Claude, made history with its record-breaking stock-market debu t. The now publicly traded firm, which is based in San Francisco, California, had an initial public offering (IPO) of around US$1.5 trillion. In 2027, rival AI giant OpenAI could follow suit . The company — which is also based in San Francisco and is the maker of ChatGPT — has been considering a stock-market listing, but the timing remains uncertain. Reports suggest that OpenAI’s target valuation has dropped from US$1.4 trillion to US$1.25 trillion, amid concerns from potential investors over the firm’s finances. The US Food and Drug Administration (FDA) could make decisions on several potentially transformative treatments in 2027. These include the world’s first personalized mRNA cancer vaccine , intismeran autogene, developed by Moderna, based in Massachusetts, and Merck in New Jersey. The vaccine aims to stop melanoma returning in people who have already had surgery to remove tumours. The FDA will also consider approving psychedelic drugs for the first time. The biotechnology firm Compass Pathways, based in London, is expecting a decision on its synthetic version of psilocybin — the active ingredient in magic mushrooms — which has been trialled in people with treatment-resistant depression. Meanwhile, the pharmaceutical giant Eli Lilly, based in Indianapolis, Indiana, plans to seek approval for retatrutide, an obesity drug that acts on three hormone receptors . The treatment produced substantial weight loss in clinical trials, potentially raising the bar for a new generation of obesity medicines. In May, the FDA is expected to decide whether to approve a one-time gene therapy for Huntington’s disease developed by uniQure, a biotech firm in Amsterdam. If approved, it will be the first ever treatment to slow the progression of the rare, inherited brain disorder . The agency will also consider approving the first CRISPR–Cas9 therapy to edit genes inside the body . The treatment, developed by Intellia Therapeutics in Cambridge, Massachusetts, uses lipid nanoparticles to deliver gene-editing machinery into the body to treat a type of hereditary angioedema, a rare genetic disorder that causes painful and sometimes deadly swelling in the throat and other parts of the body. A decision is expected in March. And Beam Therapeutics, also based in Cambridge, is preparing to seek approval for a base-editing therapy for sickle-cell disease. Unlike CRISPR–Cas9 editing, base editing can change individual DNA letters without cutting both strands of the DNA molecule. A fleet of spaceships are scheduled to head to the Moon next year.",
+  "words": 415,
+  "measure": {
+   "words": 410,
+   "sentences": 20,
+   "asl": 20.5,
+   "flesch": 37.7,
+   "fkgl": 13.1,
+   "long_sent": 0.1,
+   "beyond": 0.139,
+   "cet6_density": 0.017,
+   "word_len": 5.3,
+   "beyond_words": [
+    "ai",
+    "angioedema",
+    "autogene",
+    "base-editing",
+    "biotech",
+    "chatgpt",
+    "clinical",
+    "crispr",
+    "debu",
+    "dna",
+    "fda",
+    "gene-editing"
+   ],
+   "cet6_words": [
+    "edit",
+    "editing",
+    "genetic",
+    "obesity",
+    "strands"
+   ],
+   "score": 93,
+   "in_band": true,
+   "issues": [],
+   "notes": [
+    "FRE 37.70 略低于下限（在容差内，可接受）"
+   ],
+   "kind": "reading"
+  },
+  "url": "https://www.nature.com/articles/d41586-026-03975-3",
+  "source": "Nature",
+  "title": "Science in 2027: the discoveries to watch for in the coming year"
+ },
+ "generated_at": "2026-12-18T09:15:42",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 74,
+  "level": "接近六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 292,
+    "asl": 18.2,
+    "flesch": 39.4,
+    "fkgl": 12.3,
+    "long_sent": 0.0,
+    "beyond": 0.171,
+    "in_band": true,
+    "score": 74
+   }
+  ]
+ }
+}
