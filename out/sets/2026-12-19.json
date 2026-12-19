@@ -1,0 +1,266 @@
+{
+ "id": "2026-12-19",
+ "date": "2026-12-19",
+ "title": "“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 880,
+  "sentences": 43,
+  "avg_sentence_len": 20.5,
+  "flesch_ease": 55.8,
+  "flesch_grade": 10.6,
+  "hard_word_ratio": 0.102,
+  "long_sent_ratio": 0.186,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 98
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "In another case, a woman in Alabama said the prison psychiatrist mocked her when she sought help. Over the past several months, dozens of those women have shared their stories with us. Some sent us handwritten letters or thick [1] of legal papers. Others fired off emails through the Federal Bureau of Prisons’ glitchy messaging system. Still others shared their stories over scratchy landlines, calling again and again as they raced to get out their words in the 15 minutes [2] for phone calls. Hundreds of miles apart, [3] women who had never met told strikingly similar stories: They told us about officers who [4] them, and officers who raped them and locked them in closets. We heard from women who said they were abused repeatedly for months or years — in some cases, by different officers at more than one [5] — and from survivors who encouraged other abused women to come forward. Many of the women we spoke to asked for [6], saying that they feared retaliation — or, in some cases, more retaliation — for speaking publicly about what happened to them. Others, fed up with the system, wanted their names revealed. These are some of their stories. The Bureau of Prisons said in a statement that it has a “zero-tolerance policy” for sexual [7] and abuse as well as retaliation for reporting. While it does not comment on individual cases, it added: “A zero-tolerance policy does not mean that misconduct will never be [8]; it means allegations are not ignored, retaliation is [9], and established mechanisms are in place to investigate concerns and hold individuals [10] when misconduct is substantiated.” We also contacted all the officers accused of abuse, and when they provided a comment, we included it.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "accountable"
+    },
+    {
+     "label": "B",
+     "word": "alleged"
+    },
+    {
+     "label": "C",
+     "word": "allotted"
+    },
+    {
+     "label": "D",
+     "word": "anonymity"
+    },
+    {
+     "label": "E",
+     "word": "bribed"
+    },
+    {
+     "label": "F",
+     "word": "deflect"
+    },
+    {
+     "label": "G",
+     "word": "envelopes"
+    },
+    {
+     "label": "H",
+     "word": "facility"
+    },
+    {
+     "label": "I",
+     "word": "harassment"
+    },
+    {
+     "label": "J",
+     "word": "huddle"
+    },
+    {
+     "label": "K",
+     "word": "imprisoned"
+    },
+    {
+     "label": "L",
+     "word": "lining"
+    },
+    {
+     "label": "M",
+     "word": "pessimist"
+    },
+    {
+     "label": "N",
+     "word": "prohibited"
+    },
+    {
+     "label": "O",
+     "word": "simulate"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "envelopes",
+     "lower": "envelopes",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "G"
+    },
+    {
+     "index": 2,
+     "word": "allotted",
+     "lower": "allotted",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "C"
+    },
+    {
+     "index": 3,
+     "word": "imprisoned",
+     "lower": "imprisoned",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "K"
+    },
+    {
+     "index": 4,
+     "word": "bribed",
+     "lower": "bribed",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "E"
+    },
+    {
+     "index": 5,
+     "word": "facility",
+     "lower": "facility",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "H"
+    },
+    {
+     "index": 6,
+     "word": "anonymity",
+     "lower": "anonymity",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "D"
+    },
+    {
+     "index": 7,
+     "word": "harassment",
+     "lower": "harassment",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "I"
+    },
+    {
+     "index": 8,
+     "word": "alleged",
+     "lower": "alleged",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "B"
+    },
+    {
+     "index": 9,
+     "word": "prohibited",
+     "lower": "prohibited",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "N"
+    },
+    {
+     "index": 10,
+     "word": "accountable",
+     "lower": "accountable",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "A"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "ProPublica",
+  "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
+  "long_sentences": [
+   {
+    "en": "While it does not comment on individual cases, it added: “A zero-tolerance policy does not mean that misconduct will never be alleged; it means allegations are not ignored, retaliation is prohibited, and established mechanisms are in place to investigate concerns and hold individuals accountable when misconduct is substantiated.” We also contacted all the officers accused of abuse, and when they provided a comment, we included it.",
+    "words": 66
+   },
+   {
+    "en": "They can lock the unit down or throw your mail away, and that’s when you realize, ‘Oh shit, I don’t know if this is fun anymore.’” In her case, the officer’s advances escalated to groping and kissing, and a few months later he resigned after investigators learned of the misconduct, according to court records.",
+    "words": 54
+   },
+   {
+    "en": "But five years after the first officers were arrested in the Dublin scandal, our investigation for ProPublica and The Marshall Project found that the culture of rape and impunity exposed at one prison persists across the system .",
+    "words": 38
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "Several years ago, the revelation that Federal Correctional Institution Dublin, a San Francisco Bay Area women’s prison, had become a “rape club” sparked a reckoning and promises of reforms. There was a sprawling class action lawsuit and a slew of inspections and government reports. But five years after the first officers were arrested in the Dublin scandal, our investigation for ProPublica and The Marshall Project found that the culture of rape and impunity exposed at one prison persists across the system . We found more than 185 cases in which federal prison employees have been accused of sexually abusing people in women’s prisons. The cases implicate more than 96 officers. Even now, women who come forward say they are rarely believed. One woman imprisoned in Texas told us that officials laughed when she told them she’d been raped. In another case, a woman in Alabama said the prison psychiatrist mocked her when she sought help. Over the past several months, dozens of those women have shared their stories with us. Some sent us handwritten letters or thick envelopes of legal papers. Others fired off emails through the Federal Bureau of Prisons’ glitchy messaging system. Still others shared their stories over scratchy landlines, calling again and again as they raced to get out their words in the 15 minutes allotted for phone calls. Hundreds of miles apart, imprisoned women who had never met told strikingly similar stories: They told us about officers who bribed them, and officers who raped them and locked them in closets. We heard from women who said they were abused repeatedly for months or years — in some cases, by different officers at more than one facility — and from survivors who encouraged other abused women to come forward. Many of the women we spoke to asked for anonymity, saying that they feared retaliation — or, in some cases, more retaliation — for speaking publicly about what happened to them. Others, fed up with the system, wanted their names revealed. These are some of their stories. The Bureau of Prisons said in a statement that it has a “zero-tolerance policy” for sexual harassment and abuse as well as retaliation for reporting. While it does not comment on individual cases, it added: “A zero-tolerance policy does not mean that misconduct will never be alleged; it means allegations are not ignored, retaliation is prohibited, and established mechanisms are in place to investigate concerns and hold individuals accountable when misconduct is substantiated.” We also contacted all the officers accused of abuse, and when they provided a comment, we included it.",
+  "words": 430,
+  "measure": {
+   "words": 425,
+   "sentences": 19,
+   "asl": 22.4,
+   "flesch": 48.0,
+   "fkgl": 12.1,
+   "long_sent": 0.263,
+   "beyond": 0.078,
+   "cet6_density": 0.028,
+   "word_len": 5.0,
+   "beyond_words": [
+    "allegations",
+    "allotted",
+    "anonymity",
+    "d",
+    "glitchy",
+    "handwritten",
+    "harassment",
+    "implicate",
+    "impunity",
+    "landlines",
+    "misconduct",
+    "propublica"
+   ],
+   "cet6_words": [
+    "accountable",
+    "alleged",
+    "bribed",
+    "closets",
+    "lawsuit",
+    "mocked",
+    "psychiatrist",
+    "rape",
+    "raped",
+    "revelation"
+   ],
+   "score": 100,
+   "in_band": true,
+   "issues": [],
+   "notes": [],
+   "kind": "reading"
+  },
+  "url": "https://www.propublica.org/article/womens-federal-prison-sexual-abuse-profiles",
+  "source": "ProPublica",
+  "title": "“Why Won’t Anyone Do Anything?”: For These Women in Federal Prison, Rape Came With Their Sentence"
+ },
+ "generated_at": "2026-12-19T09:02:48",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 287,
+    "asl": 23.9,
+    "flesch": 46.7,
+    "fkgl": 12.7,
+    "long_sent": 0.25,
+    "beyond": 0.077,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}
