@@ -1,0 +1,267 @@
+{
+ "id": "2026-12-20",
+ "date": "2026-12-20",
+ "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 740,
+  "sentences": 34,
+  "avg_sentence_len": 21.8,
+  "flesch_ease": 42.8,
+  "flesch_grade": 12.7,
+  "hard_word_ratio": 0.127,
+  "long_sent_ratio": 0.206,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "The mathematician and Fields medalist Terence Tao has publicly stated that while AI-assisted solutions to open problems in pure mathematics may be technically correct, they bypass the questions that naturally arise on the way to [1], human-derived solutions, potentially kneecapping productive future lines of inquiry. AlQuraishi has a message for his [2] colleagues: Don’t fight it. In the years since AlphaFold2 effectively vaporized his field, he’s [3] to tackle grander challenges. Today, the AlQuraishi lab has a new North Star: simulating, from the bottom up, an entire metazoan cell . Without AI, he said, he’d never have dared to imagine that such a [4] might be possible. Quanta spoke to AlQuraishi about science’s rapidly accelerating frontier, the thresholds of human [5], and how long the rest of biology’s mysteries can hold out against automation. The interview has been condensed and edited for [6]. My suspicion is that it’s going to [7]. There’s clearly going to be — and there clearly is — increasing focus on having agents go to town and build solutions that may or may not be human-interpretable. I even see that in my own group. We create checks to ensure things are correct, but we don’t necessarily expect to be able to understand every line of code that’s been written. Then, I also [8] there’s going to be an aspect of science that [9] more like, “OK, we have this model, it’s created this giant simulation, it’s derived some results or some predictions.” And then maybe what we would want — almost more for our own edification, not necessarily for a practical reason — is for the model to distill that down to something which is [10] , understandable. I think this could be two paths in parallel.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "becomes"
+    },
+    {
+     "label": "B",
+     "word": "bifurcate"
+    },
+    {
+     "label": "C",
+     "word": "blacksmith"
+    },
+    {
+     "label": "D",
+     "word": "clarity"
+    },
+    {
+     "label": "E",
+     "word": "conventional"
+    },
+    {
+     "label": "F",
+     "word": "decided"
+    },
+    {
+     "label": "G",
+     "word": "generalization"
+    },
+    {
+     "label": "H",
+     "word": "interpretability"
+    },
+    {
+     "label": "I",
+     "word": "interpretable"
+    },
+    {
+     "label": "J",
+     "word": "mathematician"
+    },
+    {
+     "label": "K",
+     "word": "qualitative"
+    },
+    {
+     "label": "L",
+     "word": "reactor"
+    },
+    {
+     "label": "M",
+     "word": "simulation"
+    },
+    {
+     "label": "N",
+     "word": "stream"
+    },
+    {
+     "label": "O",
+     "word": "suspect"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "conventional",
+     "lower": "conventional",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "E"
+    },
+    {
+     "index": 2,
+     "word": "mathematician",
+     "lower": "mathematician",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "J"
+    },
+    {
+     "index": 3,
+     "word": "decided",
+     "lower": "decided",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F"
+    },
+    {
+     "index": 4,
+     "word": "simulation",
+     "lower": "simulation",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "M"
+    },
+    {
+     "index": 5,
+     "word": "interpretability",
+     "lower": "interpretability",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "H"
+    },
+    {
+     "index": 6,
+     "word": "clarity",
+     "lower": "clarity",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "D"
+    },
+    {
+     "index": 7,
+     "word": "bifurcate",
+     "lower": "bifurcate",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "B"
+    },
+    {
+     "index": 8,
+     "word": "suspect",
+     "lower": "suspect",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O"
+    },
+    {
+     "index": 9,
+     "word": "becomes",
+     "lower": "becomes",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A"
+    },
+    {
+     "index": 10,
+     "word": "interpretable",
+     "lower": "interpretable",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "I"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Quanta",
+  "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+  "long_sentences": [
+   {
+    "en": "Then, I also suspect there’s going to be an aspect of science that becomes more like, “OK, we have this model, it’s created this giant simulation, it’s derived some results or some predictions.” And then maybe what we would want — almost more for our own edification, not necessarily for a practical reason — is for the model to distill that down to something which is interpretable , understandable.",
+    "words": 69
+   },
+   {
+    "en": "That’s when a team of engineers from the AI startup DeepMind, then newly acquired by Google and freshly resourced with compute and cash, surprised the international protein-folding community with AlphaFold, a machine learning system whose predictions were more than twice as accurate as those made by state-of-the-art methods.",
+    "words": 48
+   },
+   {
+    "en": "Seeking new challenges for their models and to outdo their rivals, the AI companies have shifted their formidable resources to pure mathematics, producing highly publicized proofs of some of the biggest and most long-standing open problems, such as the Navier-Stokes equations and the Riemann hypothesis .",
+    "words": 46
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "In 2020, it was the structural biologists who experienced the shock. In 2022 it was the field of natural language processing . In 2026, it was the mathematicians . Seeking new challenges for their models and to outdo their rivals, the AI companies have shifted their formidable resources to pure mathematics, producing highly publicized proofs of some of the biggest and most long-standing open problems, such as the Navier-Stokes equations and the Riemann hypothesis . As with biologists back in 2020, the mathematical community is reacting with a mixture of stupefaction and concern. The mathematician and Fields medalist Terence Tao has publicly stated that while AI-assisted solutions to open problems in pure mathematics may be technically correct, they bypass the questions that naturally arise on the way to conventional, human-derived solutions, potentially kneecapping productive future lines of inquiry. AlQuraishi has a message for his mathematician colleagues: Don’t fight it. In the years since AlphaFold2 effectively vaporized his field, he’s decided to tackle grander challenges. Today, the AlQuraishi lab has a new North Star: simulating, from the bottom up, an entire metazoan cell . Without AI, he said, he’d never have dared to imagine that such a simulation might be possible. Quanta spoke to AlQuraishi about science’s rapidly accelerating frontier, the thresholds of human interpretability, and how long the rest of biology’s mysteries can hold out against automation. The interview has been condensed and edited for clarity. My suspicion is that it’s going to bifurcate. There’s clearly going to be — and there clearly is — increasing focus on having agents go to town and build solutions that may or may not be human-interpretable. I even see that in my own group. We create checks to ensure things are correct, but we don’t necessarily expect to be able to understand every line of code that’s been written. Then, I also suspect there’s going to be an aspect of science that becomes more like, “OK, we have this model, it’s created this giant simulation, it’s derived some results or some predictions.” And then maybe what we would want — almost more for our own edification, not necessarily for a practical reason — is for the model to distill that down to something which is interpretable , understandable. I think this could be two paths in parallel. One, which is just to push as hard as we can, get the results we want, and not care about interpretability. And the other is more like, “We don’t care about accuracy. We care about a story, a narrative that a human can understand, that is distilled from these models.”",
+  "words": 434,
+  "measure": {
+   "words": 434,
+   "sentences": 21,
+   "asl": 20.7,
+   "flesch": 47.1,
+   "fkgl": 11.8,
+   "long_sent": 0.143,
+   "beyond": 0.101,
+   "cet6_density": 0.028,
+   "word_len": 4.89,
+   "beyond_words": [
+    "ai",
+    "ai-assisted",
+    "alphafold",
+    "alquraishi",
+    "bifurcate",
+    "biologists",
+    "d",
+    "edification",
+    "human-derived",
+    "human-interpretable",
+    "interpretability",
+    "interpretable"
+   ],
+   "cet6_words": [
+    "bypass",
+    "clarity",
+    "distill",
+    "distilled",
+    "edited",
+    "formidable",
+    "hypothesis",
+    "narrative",
+    "predictions",
+    "simulating",
+    "thresholds",
+    "way"
+   ],
+   "score": 100,
+   "in_band": true,
+   "issues": [],
+   "notes": [],
+   "kind": "reading"
+  },
+  "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+  "source": "Quanta",
+  "title": "A Protein-Folding Expert Would Like a Word With Mathematicians"
+ },
+ "generated_at": "2026-12-20T08:32:00",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 297,
+    "asl": 22.8,
+    "flesch": 43.8,
+    "fkgl": 12.8,
+    "long_sent": 0.154,
+    "beyond": 0.114,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}

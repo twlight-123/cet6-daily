@@ -1,0 +1,47 @@
+{
+ "id": "daily-2026-12-20",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-20",
+ "source_label": "每日一文 · Quanta",
+ "title_en": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+ "title_zh": "一位蛋白质折叠专家希望与数学家交流",
+ "minutes": 4,
+ "paragraphs": [
+  {
+   "en": "For most of his career, Mohammed AlQuraishi was one of the world’s leading experts on the protein-folding problem. He and his team of structural biologists at Columbia University used computational techniques to predict the shape any given protein might take, from its molecular code alone. Their progress was incremental, but faster than the often years-long undertaking of determining a protein’s shape using old-fashioned crystallography.",
+   "zh": "在职业生涯的大部分时间里，Mohammed AlQuraishi一直是世界上研究蛋白质折叠问题的顶尖专家之一。他和哥伦比亚大学的结构生物学家团队利用计算技术，仅根据蛋白质的分子编码，就能预测出任何一种蛋白质可能呈现的形状。他们的进展是循序渐进的，但比使用老式晶体学确定蛋白质形状的漫长过程（通常需要数年时间）要快得多。"
+  },
+  {
+   "en": "But in 2018, their efforts ended. That’s when a team of engineers from the AI startup DeepMind, then newly acquired by Google and freshly resourced with compute and cash, surprised the international protein-folding community with AlphaFold, a machine learning system whose predictions were more than twice as accurate as those made by state-of-the-art methods.",
+   "zh": "但在2018年，他们的努力戛然而止。当时，人工智能初创公司DeepMind的一支工程师团队（该公司当时刚刚被Google收购，并获得了充足的计算资源和资金）推出了AlphaFold，这是一个机器学习系统，其预测准确性比最先进的方法高出一倍以上，令国际蛋白质折叠研究界大为惊叹。"
+  },
+  {
+   "en": "AlphaFold came out of nowhere, and its results were robust enough to send established researchers into a tailspin. In a viral blog post written shortly after the 2018 conference where AlphaFold was unveiled, AlQuraishi observed that “we the people who have bet their careers on trying to obsolete crystallographers are now worried about getting obsoleted ourselves.”",
+   "zh": "AlphaFold横空出世，其成果之出色足以让资深研究人员陷入混乱。在2018年AlphaFold亮相的会议结束后不久，AlQuraishi在一篇广为流传的博客文章中指出：“我们这些人将自己的职业生涯押在试图让晶体学家过时上，现在却担心自己会被淘汰。”"
+  },
+  {
+   "en": "He had good reason to worry. Two years later, DeepMind returned with AlphaFold2. This time, the AI system’s predictions were over 90% accurate, leading the field’s leaders to declare the protein-folding problem all but solved. It was an unprecedented leap forward. In the span of only a few years, the DeepMind team had dispatched a multigenerational problem, opened up new avenues in biology and medicine, fundamentally changed our understanding of life, and made computational protein-folding researchers like AlQuraishi, ostensibly, obsolete.",
+   "zh": ""
+  },
+  {
+   "en": "AlQuraishi had seen that one coming. But as it turns out, the protein-folding problem would not be the last time a well-resourced team of AI outsiders would produce an unexpectedly definitive solution to a known problem, sparking a press frenzy and leaving a scholarly community to pick up the pieces. In 2020, it was the structural biologists who experienced the shock. In 2022 it was the field of natural language processing . In 2026, it was the mathematicians .",
+   "zh": "AlQuraishi已经预见到这种情况的发生。但事实证明，蛋白质折叠问题并不是一支资源充足的AI外来团队最后一次为已知问题提出出乎意料的终极解决方案，引发媒体热潮，让学术界来收拾残局。2020年，是结构生物学家感受到了冲击。2022年，轮到了自然语言处理领域。2026年，轮到了数学家。"
+  },
+  {
+   "en": "Seeking new challenges for their models and to outdo their rivals, the AI companies have shifted their formidable resources to pure mathematics, producing highly publicized proofs of some of the biggest and most long-standing open problems, such as the Navier-Stokes equations and the Riemann hypothesis . As with biologists back in 2020, the mathematical community is reacting with a mixture of stupefaction and concern. The mathematician and Fields medalist Terence Tao has publicly stated that while AI-assisted solutions to open problems in pure mathematics may be technically correct, they bypass the questions that naturally arise on the way to conventional, human-derived solutions, potentially kneecapping productive future lines of inquiry.",
+   "zh": ""
+  },
+  {
+   "en": "AlQuraishi has a message for his mathematician colleagues: Don’t fight it. In the years since AlphaFold2 effectively vaporized his field, he’s decided to tackle grander challenges. Today, the AlQuraishi lab has a new North Star: simulating, from the bottom up, an entire metazoan cell . Without AI, he said, he’d never have dared to imagine that such a simulation might be possible.",
+   "zh": "AlQuraishi想对他的数学家同事们说一句话：不要与之抗争。自AlphaFold2彻底颠覆了他的研究领域以来，他决定迎接更宏大的挑战。如今，AlQuraishi实验室有了新的目标：从下至上模拟一个完整的后生动物细胞。他说，如果没有人工智能，他永远不敢想象这样的模拟是可能的。"
+  },
+  {
+   "en": "Quanta spoke to AlQuraishi about science’s rapidly accelerating frontier, the thresholds of human interpretability, and how long the rest of biology’s mysteries can hold out against automation. The interview has been condensed and edited for clarity.",
+   "zh": "Quanta与AlQuraishi就科学飞速发展的尖端领域、人类可解释性的极限以及生物学中其余的奥秘还能在多大程度上抵御自动化等话题进行了交流。本文对采访内容进行了精简和编辑，以使表述更加清晰。"
+  }
+ ],
+ "vocab": [],
+ "translator": "mt",
+ "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+}
