@@ -1,0 +1,270 @@
+{
+ "id": "2026-12-21",
+ "date": "2026-12-21",
+ "title": "From waste to walls: Growing buildings out of seaweed",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 390,
+  "sentences": 18,
+  "avg_sentence_len": 21.7,
+  "flesch_ease": 38.6,
+  "flesch_grade": 13.3,
+  "hard_word_ratio": 0.115,
+  "long_sent_ratio": 0.167,
+  "level": "六级",
+  "in_band": true,
+  "distance": 1.4,
+  "issues": [],
+  "score": 88
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "As oceans warm, seaweed is piling up on coastlines worldwide. At the same time, the construction industry [1] to extract resources, emit carbon, and create waste, calling for new ways of building that use far less material to enclose far more space. As more people look for ways to cut [2], the MIT Media Lab’s Electrospun Architecture project offers an alternative to [3] construction. Researchers in the lab's Critical Matter group , directed by Assistant Professor Behnaz Farahi, are using seaweed as the raw material and robotic electrospinning as the technique to grow materially ultra-efficient membranes at [4] scale. With this approach, a robotic arm spins nanofibers from alginate, a [5] in brown algae, into ultralight building membranes. The robot [6] those fibers with high voltage, and electric fields pull them across a reusable aluminum frame. There is no digital blueprint to follow; instead, the form [7] as the material is made. This process happens within the Electrospun Pavilion, a 3.25-meter dome that uses about 2 grams of material per square meter. It uses roughly 175 times less than ETFE foil, a standard lightweight building film. Once the pavilion is no longer needed, the membrane can be [8] with water and reused for the frame the next time. At a time when building and construction generate 37 percent of global emissions (according to the U.N. Environment Programme’s Global Status Report for Buildings and Construction 2025–2026 ) and account for nearly half of global material [9] (according to the U.N. International Resource Panel’s Global Resources Outlook 2024 ), this project is developing a low-material, low-energy, low-cost circular building model to address both. The power supply draws under 1 watt, and the process gives coastal [10] a way to use waste seaweed as a resource.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "architectural"
+    },
+    {
+     "label": "B",
+     "word": "awareness"
+    },
+    {
+     "label": "C",
+     "word": "charges"
+    },
+    {
+     "label": "D",
+     "word": "communities"
+    },
+    {
+     "label": "E",
+     "word": "continues"
+    },
+    {
+     "label": "F",
+     "word": "conventional"
+    },
+    {
+     "label": "G",
+     "word": "dissolved"
+    },
+    {
+     "label": "H",
+     "word": "emerges"
+    },
+    {
+     "label": "I",
+     "word": "emissions"
+    },
+    {
+     "label": "J",
+     "word": "extraction"
+    },
+    {
+     "label": "K",
+     "word": "inflict"
+    },
+    {
+     "label": "L",
+     "word": "responsive"
+    },
+    {
+     "label": "M",
+     "word": "spherical"
+    },
+    {
+     "label": "N",
+     "word": "substance"
+    },
+    {
+     "label": "O",
+     "word": "tariff"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "continues",
+     "lower": "continues",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "E"
+    },
+    {
+     "index": 2,
+     "word": "emissions",
+     "lower": "emissions",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "I"
+    },
+    {
+     "index": 3,
+     "word": "conventional",
+     "lower": "conventional",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "F"
+    },
+    {
+     "index": 4,
+     "word": "architectural",
+     "lower": "architectural",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "A"
+    },
+    {
+     "index": 5,
+     "word": "substance",
+     "lower": "substance",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "N"
+    },
+    {
+     "index": 6,
+     "word": "charges",
+     "lower": "charges",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "C"
+    },
+    {
+     "index": 7,
+     "word": "emerges",
+     "lower": "emerges",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "H"
+    },
+    {
+     "index": 8,
+     "word": "dissolved",
+     "lower": "dissolved",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G"
+    },
+    {
+     "index": 9,
+     "word": "extraction",
+     "lower": "extraction",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "J"
+    },
+    {
+     "index": 10,
+     "word": "communities",
+     "lower": "communities",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "D"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "MIT News",
+  "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+  "long_sentences": [
+   {
+    "en": "The team’s findings are detailed in the paper \"Electrospun Architecture: Upscaling Algae-Derived Nanofibers into Tensile Membranes,\" which was recently presented at the 2026 Association for Computer Aided Design in Architecture (ACADIA) Conference in late October and published as part of its official proceedings .",
+    "words": 44
+   },
+   {
+    "en": "Researchers in the lab's Critical Matter group , directed by Assistant Professor Behnaz Farahi, are using seaweed as the raw material and robotic electrospinning as the technique to grow materially ultra-efficient membranes at architectural scale.",
+    "words": 35
+   },
+   {
+    "en": "At the same time, the construction industry continues to extract resources, emit carbon, and create waste, calling for new ways of building that use far less material to enclose far more space.",
+    "words": 32
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "As oceans warm, seaweed is piling up on coastlines worldwide. At the same time, the construction industry continues to extract resources, emit carbon, and create waste, calling for new ways of building that use far less material to enclose far more space. As more people look for ways to cut emissions, the MIT Media Lab’s Electrospun Architecture project offers an alternative to conventional construction. Researchers in the lab's Critical Matter group , directed by Assistant Professor Behnaz Farahi, are using seaweed as the raw material and robotic electrospinning as the technique to grow materially ultra-efficient membranes at architectural scale. With this approach, a robotic arm spins nanofibers from alginate, a substance in brown algae, into ultralight building membranes. The robot charges those fibers with high voltage, and electric fields pull them across a reusable aluminum frame. There is no digital blueprint to follow; instead, the form emerges as the material is made. This process happens within the Electrospun Pavilion, a 3.25-meter dome that uses about 2 grams of material per square meter. It uses roughly 175 times less than ETFE foil, a standard lightweight building film. Once the pavilion is no longer needed, the membrane can be dissolved with water and reused for the frame the next time. At a time when building and construction generate 37 percent of global emissions (according to the U.N. Environment Programme’s Global Status Report for Buildings and Construction 2025–2026 ) and account for nearly half of global material extraction (according to the U.N. International Resource Panel’s Global Resources Outlook 2024 ), this project is developing a low-material, low-energy, low-cost circular building model to address both. The power supply draws under 1 watt, and the process gives coastal communities a way to use waste seaweed as a resource. The team’s findings are detailed in the paper \"Electrospun Architecture: Upscaling Algae-Derived Nanofibers into Tensile Membranes,\" which was recently presented at the 2026 Association for Computer Aided Design in Architecture (ACADIA) Conference in late October and published as part of its official proceedings . While the membranes are currently best suited for interiors and exhibitions (as they’re still fragile and water-soluble), the team is actively working on durability and faster tools. As temperatures rise, seaweed blooms keep growing and our coastlines keep getting covered. This project offers a novel solution to coastal waste that could change the way we approach construction.",
+  "words": 394,
+  "measure": {
+   "words": 390,
+   "sentences": 18,
+   "asl": 21.7,
+   "flesch": 38.6,
+   "fkgl": 13.3,
+   "long_sent": 0.167,
+   "beyond": 0.115,
+   "cet6_density": 0.041,
+   "word_len": 5.38,
+   "beyond_words": [
+    "acadia",
+    "algae",
+    "algae-derived",
+    "alginate",
+    "aluminum",
+    "architectural",
+    "coastlines",
+    "electrospinning",
+    "etfe",
+    "fibers",
+    "lab's",
+    "lightweight"
+   ],
+   "cet6_words": [
+    "blueprint",
+    "coastal",
+    "dome",
+    "extract",
+    "extraction",
+    "foil",
+    "fragile",
+    "proceedings",
+    "team",
+    "watt",
+    "way",
+    "ways"
+   ],
+   "score": 88,
+   "in_band": true,
+   "issues": [],
+   "notes": [
+    "FRE 38.60 略低于舒适区 41.00"
+   ],
+   "kind": "reading"
+  },
+  "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217",
+  "source": "MIT News",
+  "title": "From waste to walls: Growing buildings out of seaweed"
+ },
+ "generated_at": "2026-12-21T08:56:53",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 289,
+    "asl": 20.6,
+    "flesch": 43.0,
+    "fkgl": 12.4,
+    "long_sent": 0.143,
+    "beyond": 0.131,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}

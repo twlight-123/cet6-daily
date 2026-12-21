@@ -1,0 +1,43 @@
+{
+ "id": "daily-2026-12-21",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-21",
+ "source_label": "每日一文 · MIT News",
+ "title_en": "From waste to walls: Growing buildings out of seaweed",
+ "title_zh": "从废弃物到墙壁：用海藻“种”出建筑",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "As oceans warm, seaweed is piling up on coastlines worldwide. At the same time, the construction industry continues to extract resources, emit carbon, and create waste, calling for new ways of building that use far less material to enclose far more space.",
+   "zh": "随着海洋变暖，海藻正在世界各地的海岸线上堆积。与此同时，建筑行业仍在不断开采资源、排放碳和产生废弃物，因此需要采用新的建筑方式，以远少于以往的材料来围合远多于以往的空间。"
+  },
+  {
+   "en": "As more people look for ways to cut emissions, the MIT Media Lab’s Electrospun Architecture project offers an alternative to conventional construction. Researchers in the lab's Critical Matter group , directed by Assistant Professor Behnaz Farahi, are using seaweed as the raw material and robotic electrospinning as the technique to grow materially ultra-efficient membranes at architectural scale.",
+   "zh": "随着越来越多的人寻求减少排放的方法，麻省理工学院媒体实验室的静电纺丝建筑项目为传统建筑提供了一种替代方案。由助理教授Behnaz Farahi领导的实验室Critical Matter小组的研究人员正在使用海藻作为原材料，并采用机器人静电纺丝技术，在建筑尺度上生长出材料超高效的薄膜。"
+  },
+  {
+   "en": "With this approach, a robotic arm spins nanofibers from alginate, a substance in brown algae, into ultralight building membranes. The robot charges those fibers with high voltage, and electric fields pull them across a reusable aluminum frame. There is no digital blueprint to follow; instead, the form emerges as the material is made.",
+   "zh": "采用这种方法，机械臂将褐藻中的一种物质——藻酸盐纺织成纳米纤维，再制成超轻型建筑膜。机器人对这些纤维施加高电压，电场将它们拉过一个可重复使用的铝制框架。没有需要遵循的数字蓝图；相反，随着材料的制成，形状也随之出现。"
+  },
+  {
+   "en": "This process happens within the Electrospun Pavilion, a 3.25-meter dome that uses about 2 grams of material per square meter. It uses roughly 175 times less than ETFE foil, a standard lightweight building film. Once the pavilion is no longer needed, the membrane can be dissolved with water and reused for the frame the next time.",
+   "zh": "这一过程发生在静电纺丝展亭内，该展亭是一个3.25米高的穹顶，每平方米约使用2克材料。与标准轻质建筑薄膜ETFE箔相比，其用量大约少了175倍。当不再需要该展馆时，可以用水溶解该膜，并在下次用于该框架。"
+  },
+  {
+   "en": "At a time when building and construction generate 37 percent of global emissions (according to the U.N. Environment Programme’s Global Status Report for Buildings and Construction 2025–2026 ) and account for nearly half of global material extraction (according to the U.N. International Resource Panel’s Global Resources Outlook 2024 ), this project is developing a low-material, low-energy, low-cost circular building model to address both. The power supply draws under 1 watt, and the process gives coastal communities a way to use waste seaweed as a resource.",
+   "zh": ""
+  },
+  {
+   "en": "The team’s findings are detailed in the paper \"Electrospun Architecture: Upscaling Algae-Derived Nanofibers into Tensile Membranes,\" which was recently presented at the 2026 Association for Computer Aided Design in Architecture (ACADIA) Conference in late October and published as part of its official proceedings . While the membranes are currently best suited for interiors and exhibitions (as they’re still fragile and water-soluble), the team is actively working on durability and faster tools.",
+   "zh": "该团队的研究成果详载于论文《静电纺丝建筑：将藻类衍生纳米纤维升级为拉伸膜》中，该论文最近于10月下旬在2026年建筑计算机辅助设计协会（ACADIA）大会上宣读，并作为其正式会议录的一部分发表。虽然这些膜目前最适合用于室内和展览（因为它们仍然很脆弱且易溶于水），但该团队正在积极致力于提高耐久性并开发更快的工具。"
+  },
+  {
+   "en": "As temperatures rise, seaweed blooms keep growing and our coastlines keep getting covered. This project offers a novel solution to coastal waste that could change the way we approach construction.",
+   "zh": "随着气温升高，海藻持续大量繁殖，我们的海岸线不断被覆盖。该项目为沿海废弃物提供了一种新颖的解决方案，可能会改变我们对待建筑的方式。"
+  }
+ ],
+ "vocab": [],
+ "translator": "mt",
+ "url": "https://news.mit.edu/2026/waste-walls-growing-buildings-out-seaweed-1217"
+}
