@@ -1,0 +1,260 @@
+{
+ "id": "2026-12-22",
+ "date": "2026-12-22",
+ "title": "A 70-year-old idea may make cold fusion possible within the next decade",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 734,
+  "sentences": 38,
+  "avg_sentence_len": 19.3,
+  "flesch_ease": 49.1,
+  "flesch_grade": 11.2,
+  "hard_word_ratio": 0.108,
+  "long_sent_ratio": 0.105,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 98
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "That’s largely due to what happened back in 1989 , when an experiment seemed to generate energy from fusing elements together in a lab at room [1]. Researchers and the public alike were thrilled – but the claim fell apart under [2], as did all other claims of cold fusion before and since. Today, it is mostly famous as a scientific [3]. As it turns out, though, there is another way to [4] nuclear fusion at a reasonable temperature. It’s older, discovered in 1956. It is also much more [5], a research topic that has been studied by renowned physicists and held up to their investigations. And it definitely works: it has been tested in different conditions, at temperatures from 500°C down to only a few degrees above [6] zero. “This is not like cold fusion, where there’s doubt whether things are happening. We know this happens,” says Lali Chatterjee , who researched the procedure in the 1980s at Jadavpur University in India. The [7], called muon-catalysed fusion, uses a particle called a muon to bind isotopes of hydrogen together to make helium. Muons last for only a matter of microseconds before decaying into smaller particles, though, so the technical challenges are immense. That has kept muon-catalysed fusion out of the limelight for decades, but it is now making a comeback. Research groups around the world have begun to make progress once again, [8] on by technological advances that have allowed them to [9] the process in more detail than ever before. If that progress [10], muon-catalysed fusion power could be a reality in less than a decade. In 1956, Luis Alvarez, a physicist at the University of California, Berkeley, was shooting subatomic particles into a tank of liquid hydrogen, observing the bubbles that formed in their wake.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "absolute"
+    },
+    {
+     "label": "B",
+     "word": "achieve"
+    },
+    {
+     "label": "C",
+     "word": "continues"
+    },
+    {
+     "label": "D",
+     "word": "credible"
+    },
+    {
+     "label": "E",
+     "word": "embarrassment"
+    },
+    {
+     "label": "F",
+     "word": "environment"
+    },
+    {
+     "label": "G",
+     "word": "observe"
+    },
+    {
+     "label": "H",
+     "word": "scrutiny"
+    },
+    {
+     "label": "I",
+     "word": "sponsor"
+    },
+    {
+     "label": "J",
+     "word": "spurred"
+    },
+    {
+     "label": "K",
+     "word": "subordinate"
+    },
+    {
+     "label": "L",
+     "word": "substitute"
+    },
+    {
+     "label": "M",
+     "word": "technique"
+    },
+    {
+     "label": "N",
+     "word": "temperature"
+    },
+    {
+     "label": "O",
+     "word": "vehicle"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "temperature",
+     "lower": "temperature",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "N"
+    },
+    {
+     "index": 2,
+     "word": "scrutiny",
+     "lower": "scrutiny",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "H"
+    },
+    {
+     "index": 3,
+     "word": "embarrassment",
+     "lower": "embarrassment",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "E"
+    },
+    {
+     "index": 4,
+     "word": "achieve",
+     "lower": "achieve",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "B"
+    },
+    {
+     "index": 5,
+     "word": "credible",
+     "lower": "credible",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "D"
+    },
+    {
+     "index": 6,
+     "word": "absolute",
+     "lower": "absolute",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "A"
+    },
+    {
+     "index": 7,
+     "word": "technique",
+     "lower": "technique",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "M"
+    },
+    {
+     "index": 8,
+     "word": "spurred",
+     "lower": "spurred",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "J"
+    },
+    {
+     "index": 9,
+     "word": "observe",
+     "lower": "observe",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G"
+    },
+    {
+     "index": 10,
+     "word": "continues",
+     "lower": "continues",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "C"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "New Scientist",
+  "url": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "long_sentences": [
+   {
+    "en": "Puzzled, he and his colleagues wrote in the journal Physical Review , “The problem presented is then to find the source of the energy that ‘rejuvenates’ the mu meson after it has come to rest”, using an older name for the muon particle.",
+    "words": 43
+   },
+   {
+    "en": "A decade earlier, two theorists separated by the Iron Curtain, Charles Frank in Bristol, UK, and Soviet nuclear physicist Andrei Sakharov, had speculated about a strange new kind of nuclear fusion, one that turned out to explain the mysterious energy in Alvarez’s experiment.",
+    "words": 43
+   },
+   {
+    "en": "That’s not because it’s a bad idea: if we could achieve cold fusion, it could generate huge amounts of clean energy without the pollution of fossil fuels or the meltdown risks and radioactive waste of nuclear fission.",
+    "words": 37
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "The technique, called muon-catalysed fusion, uses a particle called a muon to bind isotopes of hydrogen together to make helium. Muons last for only a matter of microseconds before decaying into smaller particles, though, so the technical challenges are immense. That has kept muon-catalysed fusion out of the limelight for decades, but it is now making a comeback. Research groups around the world have begun to make progress once again, spurred on by technological advances that have allowed them to observe the process in more detail than ever before. If that progress continues, muon-catalysed fusion power could be a reality in less than a decade. In 1956, Luis Alvarez, a physicist at the University of California, Berkeley, was shooting subatomic particles into a tank of liquid hydrogen, observing the bubbles that formed in their wake. Alvarez was a virtuoso at finding new phenomena in these bubble chambers, later receiving a Nobel prize for his work. Looking at the bubbles, Alvarez could track each particle as it twirled through the liquid. The paths split like the leaves of a fern, each new branch a place where an unstable particle decayed , a radioactive reaction shooting different particles in its wake. He could see a familiar story told again and again, with strange particles called kaons decaying into pions, pions decaying into muons and muons releasing electrons. But that day, some of the muons weren’t behaving themselves. Alvarez saw muons that appeared to slow down and stop, then suddenly start moving again. Puzzled, he and his colleagues wrote in the journal Physical Review , “The problem presented is then to find the source of the energy that ‘rejuvenates’ the mu meson after it has come to rest”, using an older name for the muon particle. As it turned out, theoretical physicists had already unwittingly found an explanation. A decade earlier, two theorists separated by the Iron Curtain, Charles Frank in Bristol, UK, and Soviet nuclear physicist Andrei Sakharov, had speculated about a strange new kind of nuclear fusion, one that turned out to explain the mysterious energy in Alvarez’s experiment. Ordinary nuclear fusion begins with deuterium and tritium, both radioactive forms of hydrogen. They are heated to upwards of 100 million degrees, which overcomes their electromagnetic repulsion, making them smash together. When that occurs, the nuclei combine into helium, releasing a neutron and a burst of energy. The potential here is huge. Fusion doesn’t release any of the pollutants spewed by gas and coal plants, making it a tempting technology to address climate change. Unlike solar or wind power, it doesn’t depend on the weather.",
+  "words": 433,
+  "measure": {
+   "words": 433,
+   "sentences": 21,
+   "asl": 20.6,
+   "flesch": 47.0,
+   "fkgl": 11.8,
+   "long_sent": 0.143,
+   "beyond": 0.111,
+   "cet6_density": 0.023,
+   "word_len": 5.02,
+   "beyond_words": [
+    "comeback",
+    "deuterium",
+    "doesn",
+    "electromagnetic",
+    "fern",
+    "helium",
+    "isotopes",
+    "kaons",
+    "limelight",
+    "meson",
+    "microseconds",
+    "mu"
+   ],
+   "cet6_words": [
+    "fusion",
+    "neutron",
+    "pollutants",
+    "start",
+    "unstable"
+   ],
+   "score": 100,
+   "in_band": true,
+   "issues": [],
+   "notes": [],
+   "kind": "reading"
+  },
+  "url": "https://www.newscientist.com/article/2600642-a-70-year-old-idea-may-make-cold-fusion-possible-within-the-next-decade/?utm_campaign=RSS|NSNS&utm_content=home&utm_medium=RSS&utm_source=NSNS",
+  "source": "New Scientist",
+  "title": "A 70-year-old idea may make cold fusion possible within the next decade"
+ },
+ "generated_at": "2026-12-22T11:03:44",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 295,
+    "asl": 19.7,
+    "flesch": 46.9,
+    "fkgl": 11.6,
+    "long_sent": 0.067,
+    "beyond": 0.085,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}
