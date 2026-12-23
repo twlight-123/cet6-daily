@@ -1,0 +1,265 @@
+{
+ "id": "2026-12-23",
+ "date": "2026-12-23",
+ "title": "'We can't show that … Oh, we're gonna show that': Ryan Reynolds narrates sea slug decapitation in upcoming 'Animal Oddballs' series",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 455,
+  "sentences": 24,
+  "avg_sentence_len": 19.0,
+  "flesch_ease": 44.1,
+  "flesch_grade": 11.8,
+  "hard_word_ratio": 0.112,
+  "long_sent_ratio": 0.125,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 96
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "\"Animal Oddballs,\" which is narrated by Ryan Reynolds and premieres Saturday (Dec. 26), will explore what National Geographic [1] as \" nature's quirkiest creatures .\" And the sacoglossan sea slugs ( Elysia cf. marginata ) [2] in the series certainly are quirky. They possess the remarkable ability to sever their own heads and regrow entire new bodies from scratch. \"I've filmed some fairly odd things over the years, but watching an animal remove its own head and carry on with its day is going to stay pretty high on the list, I'm sure,\" Gary Smith, [3] of \"Animal Oddballs,\" told Live Science in an email. Smith and the \"Animal Oddballs\" team filmed the slugs with Sayaka Mitoh , an [4] at Nara Women's University in Japan who studies sea slugs. The footage was [5] in a tank. \"The whole process took several hours, and there was something quite [6] about sitting there, willing a tiny sea slug to detach its head from its body, leaving its heart and [7] organs behind,\" Smith said. \"We were incredibly fortunate to capture the entire process. Using our bespoke macro lenses, we were able to capture the behaviour in such extraordinary detail that even Sayaka was seeing things she had never seen before.\" Nature has lots of [8] of animals regenerating body parts, but they usually involve the [9] of a damaged or lost limb, such as a tail or leg, rather than an entire body from the neck down. Mitoh led a 2021 study that documented the regenerative powers of Elysia cf. marginata and another sacoglossan sea slug, Elysia atroviridis . The regeneration [10] growing a new heart and other vital organs.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "bandit"
+    },
+    {
+     "label": "B",
+     "word": "captured"
+    },
+    {
+     "label": "C",
+     "word": "collapse"
+    },
+    {
+     "label": "D",
+     "word": "describes"
+    },
+    {
+     "label": "E",
+     "word": "digestive"
+    },
+    {
+     "label": "F",
+     "word": "director"
+    },
+    {
+     "label": "G",
+     "word": "ecologist"
+    },
+    {
+     "label": "H",
+     "word": "examples"
+    },
+    {
+     "label": "I",
+     "word": "featured"
+    },
+    {
+     "label": "J",
+     "word": "includes"
+    },
+    {
+     "label": "K",
+     "word": "modify"
+    },
+    {
+     "label": "L",
+     "word": "property"
+    },
+    {
+     "label": "M",
+     "word": "replacement"
+    },
+    {
+     "label": "N",
+     "word": "signal"
+    },
+    {
+     "label": "O",
+     "word": "surreal"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "describes",
+     "lower": "describes",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "D"
+    },
+    {
+     "index": 2,
+     "word": "featured",
+     "lower": "featured",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "I"
+    },
+    {
+     "index": 3,
+     "word": "director",
+     "lower": "director",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "F"
+    },
+    {
+     "index": 4,
+     "word": "ecologist",
+     "lower": "ecologist",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "G"
+    },
+    {
+     "index": 5,
+     "word": "captured",
+     "lower": "captured",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "B"
+    },
+    {
+     "index": 6,
+     "word": "surreal",
+     "lower": "surreal",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "O"
+    },
+    {
+     "index": 7,
+     "word": "digestive",
+     "lower": "digestive",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "E"
+    },
+    {
+     "index": 8,
+     "word": "examples",
+     "lower": "examples",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "H"
+    },
+    {
+     "index": 9,
+     "word": "replacement",
+     "lower": "replacement",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "M"
+    },
+    {
+     "index": 10,
+     "word": "includes",
+     "lower": "includes",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "J"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/animals/mollusks/we-cant-show-that-oh-were-gonna-show-that-ryan-reynolds-narrates-sea-slug-decapitation-in-upcoming-animal-oddballs-series",
+  "long_sentences": [
+   {
+    "en": "Using our bespoke macro lenses, we were able to capture the behaviour in such extraordinary detail that even Sayaka was seeing things she had never seen before.\" Nature has lots of examples of animals regenerating body parts, but they usually involve the replacement of a damaged or lost limb, such as a tail or leg, rather than an entire body from the neck down.",
+    "words": 64
+   },
+   {
+    "en": "\"I've filmed some fairly odd things over the years, but watching an animal remove its own head and carry on with its day is going to stay pretty high on the list, I'm sure,\" Gary Smith, director of \"Animal Oddballs,\" told Live Science in an email.",
+    "words": 46
+   },
+   {
+    "en": "\"The whole process took several hours, and there was something quite surreal about sitting there, willing a tiny sea slug to detach its head from its body, leaving its heart and digestive organs behind,\" Smith said.",
+    "words": 36
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "\"Animal Oddballs,\" which is narrated by Ryan Reynolds and premieres Saturday (Dec. 26), will explore what National Geographic describes as \" nature's quirkiest creatures .\" And the sacoglossan sea slugs ( Elysia cf. marginata ) featured in the series certainly are quirky. They possess the remarkable ability to sever their own heads and regrow entire new bodies from scratch. \"I've filmed some fairly odd things over the years, but watching an animal remove its own head and carry on with its day is going to stay pretty high on the list, I'm sure,\" Gary Smith, director of \"Animal Oddballs,\" told Live Science in an email. Smith and the \"Animal Oddballs\" team filmed the slugs with Sayaka Mitoh , an ecologist at Nara Women's University in Japan who studies sea slugs. The footage was captured in a tank. \"The whole process took several hours, and there was something quite surreal about sitting there, willing a tiny sea slug to detach its head from its body, leaving its heart and digestive organs behind,\" Smith said. \"We were incredibly fortunate to capture the entire process. Using our bespoke macro lenses, we were able to capture the behaviour in such extraordinary detail that even Sayaka was seeing things she had never seen before.\" Nature has lots of examples of animals regenerating body parts, but they usually involve the replacement of a damaged or lost limb, such as a tail or leg, rather than an entire body from the neck down. Mitoh led a 2021 study that documented the regenerative powers of Elysia cf. marginata and another sacoglossan sea slug, Elysia atroviridis . The regeneration includes growing a new heart and other vital organs. Interestingly, the slugs' discarded bodies can also continue living for days — or even months — after the decapitation, though they don't regrow heads, Live Science previously reported. Once decapitated, the slugs survive thanks to algae-harvested chloroplasts, the parts of a plant cell that convert sunlight into energy. Younger slugs can then return to feeding on algae within a few hours of decapitation and regenerate a whole body within around three weeks. \"Animal Oddballs\" premieres on National Geographic Saturday at 9 p.m. EST and will be available to stream on Disney+ and Hulu. Patrick Pester is the trending news writer at Live Science. His work has appeared on other science websites, such as BBC Science Focus and Scientific American. Patrick retrained as a journalist after spending his early career working in zoos and wildlife conservation. He was awarded the Master's Excellence Scholarship to study at Cardiff University where he completed a master's degree in international journalism.",
+  "words": 435,
+  "measure": {
+   "words": 425,
+   "sentences": 22,
+   "asl": 19.3,
+   "flesch": 45.5,
+   "fkgl": 11.7,
+   "long_sent": 0.136,
+   "beyond": 0.118,
+   "cet6_density": 0.019,
+   "word_len": 5.07,
+   "beyond_words": [
+    "algae",
+    "algae-harvested",
+    "atroviridis",
+    "bbc",
+    "behaviour",
+    "bespoke",
+    "cf",
+    "chloroplasts",
+    "decapitated",
+    "decapitation",
+    "digestive",
+    "don't"
+   ],
+   "cet6_words": [
+    "detach",
+    "premieres",
+    "regenerate",
+    "regenerating",
+    "regenerative",
+    "team",
+    "wildlife"
+   ],
+   "score": 98,
+   "in_band": true,
+   "issues": [],
+   "notes": [
+    "平均句长 19.30 略低于舒适区 20.00"
+   ],
+   "kind": "reading"
+  },
+  "url": "https://www.livescience.com/animals/mollusks/we-cant-show-that-oh-were-gonna-show-that-ryan-reynolds-narrates-sea-slug-decapitation-in-upcoming-animal-oddballs-series",
+  "source": "Live Science",
+  "title": "'We can't show that … Oh, we're gonna show that': Ryan Reynolds narrates sea slug decapitation in upcoming 'Animal Oddballs' series"
+ },
+ "generated_at": "2026-12-23T09:58:50",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 271,
+    "asl": 20.8,
+    "flesch": 46.8,
+    "fkgl": 11.9,
+    "long_sent": 0.231,
+    "beyond": 0.107,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}
