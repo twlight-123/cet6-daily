@@ -1,0 +1,262 @@
+{
+ "id": "2026-12-24",
+ "date": "2026-12-24",
+ "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 726,
+  "sentences": 30,
+  "avg_sentence_len": 24.2,
+  "flesch_ease": 39.6,
+  "flesch_grade": 13.7,
+  "hard_word_ratio": 0.084,
+  "long_sent_ratio": 0.233,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.4,
+  "issues": [],
+  "score": 97
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Despite these conditions, ice continued to cover Camp Century. The contrast suggests that the length of a warm period may be as [1] as the degree of warming itself. Elevated temperatures around 416,000 years ago may have [2] for considerably longer, possibly tens of thousands of years, allowing more time for the Greenland Ice Sheet to shrink. \"Today's human-caused warming is more intense than the warm period 400,000 years ago,\" Thomas says. \"And climate projections suggest that this warmth could [3] for hundreds or thousands of years. Both the magnitude and [4] of warming are important to understanding how the ice sheet will respond.\" Chester Langway, who oversaw ice core drilling at Camp Century, [5] the samples to UB in 1975. They were preserved at the university's Central Ice Core Storage Facility and Information Exchange until Langway retired from UB in the mid-1990s. The samples subsequently ended up at the University of Copenhagen in Denmark, where they remained largely [6] for more than 20 years. An unexpected discovery during a freezer cleanout in 2018 brought the ancient sediment back to the attention of researchers. Since its [7], Thomas has worked alongside collaborators from the University of Vermont to uncover the information preserved within the sediment. She views the latest findings as the [8] of years of research with Aguilar. \"The type of [9] analysis we did in this study is something we do all the time in my lab, but interpreting the results was unusually challenging. We had to account for how the land's [10] changed as the ice sheet grew and melted, which affects how temperatures can be compared across time,\" Thomas says. \"What may look like a routine analysis actually took years to figure out.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "brought"
+    },
+    {
+     "label": "B",
+     "word": "culmination"
+    },
+    {
+     "label": "C",
+     "word": "duration"
+    },
+    {
+     "label": "D",
+     "word": "elevation"
+    },
+    {
+     "label": "E",
+     "word": "influential"
+    },
+    {
+     "label": "F",
+     "word": "irrespective"
+    },
+    {
+     "label": "G",
+     "word": "kindle"
+    },
+    {
+     "label": "H",
+     "word": "molecular"
+    },
+    {
+     "label": "I",
+     "word": "overlooked"
+    },
+    {
+     "label": "J",
+     "word": "persist"
+    },
+    {
+     "label": "K",
+     "word": "persisted"
+    },
+    {
+     "label": "L",
+     "word": "rediscovery"
+    },
+    {
+     "label": "M",
+     "word": "revenge"
+    },
+    {
+     "label": "N",
+     "word": "signal"
+    },
+    {
+     "label": "O",
+     "word": "tighten"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "influential",
+     "lower": "influential",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "E"
+    },
+    {
+     "index": 2,
+     "word": "persisted",
+     "lower": "persisted",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "K"
+    },
+    {
+     "index": 3,
+     "word": "persist",
+     "lower": "persist",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "J"
+    },
+    {
+     "index": 4,
+     "word": "duration",
+     "lower": "duration",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C"
+    },
+    {
+     "index": 5,
+     "word": "brought",
+     "lower": "brought",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A"
+    },
+    {
+     "index": 6,
+     "word": "overlooked",
+     "lower": "overlooked",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "I"
+    },
+    {
+     "index": 7,
+     "word": "rediscovery",
+     "lower": "rediscovery",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "L"
+    },
+    {
+     "index": 8,
+     "word": "culmination",
+     "lower": "culmination",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "B"
+    },
+    {
+     "index": 9,
+     "word": "molecular",
+     "lower": "molecular",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "H"
+    },
+    {
+     "index": 10,
+     "word": "elevation",
+     "lower": "elevation",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "D"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+  "long_sentences": [
+   {
+    "en": "An ancient sediment sample collected beneath a former U.S. military base in Greenland has revealed that the area was once free of ice when summers were only a few degrees warmer than they are today, according to new research led by the University at Buffalo (UB).",
+    "words": 46
+   },
+   {
+    "en": "\"This work gives us a better understanding of how the ice sheet responds to sustained warming and what may be possible in the future,\" says corresponding author Elizabeth Thomas, PhD, associate professor in the Department of Earth Sciences in the UB College of Arts and Sciences.",
+    "words": 46
+   },
+   {
+    "en": "\"It's striking that a period of moderately warmer temperatures coincided with such a substantial retreat of the ice sheet,\" says the study's first author, John Michael Aguilar, a postdoctoral fellow at the UB RENEW Institute.",
+    "words": 35
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "In the latest study, the team used these ancient samples to determine how warm summers were at Camp Century when the ground was exposed. The researchers believe their results represent the first numerical estimate of summer temperatures on land anywhere in Greenland during this ancient warm interval. Reconstructing temperatures from that period has proved particularly difficult because the subsequent expansion of ice sheets destroyed much of the sedimentary record. \"The types and proportions of these molecules change depending on the temperature,\" Aguilar says. \"By comparing them with similar molecules found in modern Arctic lakes, we were able to estimate how warm it was at Camp Century.\" The reconstructed temperatures presented the scientists with an unexpected puzzle. Between approximately 5,000 and 10,000 years ago, following the last Ice Age, Greenland experienced summer temperatures comparable to those recorded during the much earlier warm period. Despite these conditions, ice continued to cover Camp Century. The contrast suggests that the length of a warm period may be as influential as the degree of warming itself. Elevated temperatures around 416,000 years ago may have persisted for considerably longer, possibly tens of thousands of years, allowing more time for the Greenland Ice Sheet to shrink. \"Today's human-caused warming is more intense than the warm period 400,000 years ago,\" Thomas says. \"And climate projections suggest that this warmth could persist for hundreds or thousands of years. Both the magnitude and duration of warming are important to understanding how the ice sheet will respond.\" Chester Langway, who oversaw ice core drilling at Camp Century, brought the samples to UB in 1975. They were preserved at the university's Central Ice Core Storage Facility and Information Exchange until Langway retired from UB in the mid-1990s. The samples subsequently ended up at the University of Copenhagen in Denmark, where they remained largely overlooked for more than 20 years. An unexpected discovery during a freezer cleanout in 2018 brought the ancient sediment back to the attention of researchers. Since its rediscovery, Thomas has worked alongside collaborators from the University of Vermont to uncover the information preserved within the sediment. She views the latest findings as the culmination of years of research with Aguilar. \"The type of molecular analysis we did in this study is something we do all the time in my lab, but interpreting the results was unusually challenging. We had to account for how the land's elevation changed as the ice sheet grew and melted, which affects how temperatures can be compared across time,\" Thomas says. \"What may look like a routine analysis actually took years to figure out. It's been quite a journey, not unlike the journey these sediment samples took to get here.\"",
+  "words": 445,
+  "measure": {
+   "words": 439,
+   "sentences": 21,
+   "asl": 20.9,
+   "flesch": 42.2,
+   "fkgl": 12.6,
+   "long_sent": 0.095,
+   "beyond": 0.087,
+   "cet6_density": 0.014,
+   "word_len": 5.31,
+   "beyond_words": [
+    "cleanout",
+    "collaborators",
+    "culmination",
+    "human-caused",
+    "it's",
+    "mid-",
+    "oversaw",
+    "projections",
+    "reconstructed",
+    "reconstructing",
+    "rediscovery",
+    "researchers"
+   ],
+   "cet6_words": [
+    "elevated",
+    "elevation",
+    "magnitude",
+    "molecular",
+    "numerical",
+    "team"
+   ],
+   "score": 100,
+   "in_band": true,
+   "issues": [],
+   "notes": [],
+   "kind": "reading"
+  },
+  "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm",
+  "source": "ScienceDaily",
+  "title": "A secret Cold War project uncovered a 416,000-year-old warning beneath Greenland’s ice"
+ },
+ "generated_at": "2026-12-24T10:17:14",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 283,
+    "asl": 20.2,
+    "flesch": 46.4,
+    "fkgl": 11.8,
+    "long_sent": 0.071,
+    "beyond": 0.078,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}
