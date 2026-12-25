@@ -1,0 +1,265 @@
+{
+ "id": "2026-12-25",
+ "date": "2026-12-25",
+ "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 721,
+  "sentences": 30,
+  "avg_sentence_len": 24.0,
+  "flesch_ease": 42.3,
+  "flesch_grade": 13.3,
+  "hard_word_ratio": 0.111,
+  "long_sent_ratio": 0.267,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "We are introduced to a self-decapitating sea slug; a father-and-son pair of marmots battling over territory; rock penguins sliding down a steep cliff; a baby baboon throwing a tantrum; a species of “vegetarian” jumping spider that eats plants instead of insects; and (showcased in the clip below) a mother black lace-weaver spider letting her many spiderlings [1] her for sustenance so they can survive. Entomologist Mark Eastburn served as a science [2] for the jumping spider segments, focusing on an unusual vegetarian species called Bagheera kiplingi . Eastburn calls this switch in dietary [3] a niche shift, comparing Bagheera to a [4] species in Texas and Oklahoma and to another jumping spider he discovered on acacia plants in Panama, called Frigga crocuta . “ Bagheera seems to be very much like a typical jumping spider,” he said. “I’ve kept them in Mexico in cups feeding them fruit flies. They can survive on a diet of insects, but they can also now process the plant material. And if the Bagheera are left for a time not eating plants, they actually stop becoming vegetarian.” “It’s one of the very few situations where you have two closest relatives with completely [5] diets,” said Eastburn. “The closest other example are bears. You have the polar bear, which is primarily [6], and then you have the panda, which is primarily [7]. It’s like having one type of lion being a plant eater and one type of lion being a meat eater. You don’t find that very often in nature.” The vegetarian spiders do cheat occasionally, consuming ant larvae to get certain key nutrients. “I really think a lot of it is based on a bacterial shift,” said Eastburn. “That’s the [8] and we’re still trying to build to a [9] [10].",
+   "bank": [
+    {
+     "label": "A",
+     "word": "apologize"
+    },
+    {
+     "label": "B",
+     "word": "bacterium"
+    },
+    {
+     "label": "C",
+     "word": "carnivorous"
+    },
+    {
+     "label": "D",
+     "word": "conclusion"
+    },
+    {
+     "label": "E",
+     "word": "consultant"
+    },
+    {
+     "label": "F",
+     "word": "consume"
+    },
+    {
+     "label": "G",
+     "word": "corporate"
+    },
+    {
+     "label": "H",
+     "word": "definitive"
+    },
+    {
+     "label": "I",
+     "word": "different"
+    },
+    {
+     "label": "J",
+     "word": "enthusiasm"
+    },
+    {
+     "label": "K",
+     "word": "herbivorous"
+    },
+    {
+     "label": "L",
+     "word": "hypothesis"
+    },
+    {
+     "label": "M",
+     "word": "permeate"
+    },
+    {
+     "label": "N",
+     "word": "preference"
+    },
+    {
+     "label": "O",
+     "word": "related"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "consume",
+     "lower": "consume",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F"
+    },
+    {
+     "index": 2,
+     "word": "consultant",
+     "lower": "consultant",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "E"
+    },
+    {
+     "index": 3,
+     "word": "preference",
+     "lower": "preference",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "N"
+    },
+    {
+     "index": 4,
+     "word": "related",
+     "lower": "related",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "O"
+    },
+    {
+     "index": 5,
+     "word": "different",
+     "lower": "different",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "I"
+    },
+    {
+     "index": 6,
+     "word": "carnivorous",
+     "lower": "carnivorous",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "C"
+    },
+    {
+     "index": 7,
+     "word": "herbivorous",
+     "lower": "herbivorous",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "K"
+    },
+    {
+     "index": 8,
+     "word": "hypothesis",
+     "lower": "hypothesis",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "L"
+    },
+    {
+     "index": 9,
+     "word": "definitive",
+     "lower": "definitive",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "H"
+    },
+    {
+     "index": 10,
+     "word": "conclusion",
+     "lower": "conclusion",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "D"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Ars Technica",
+  "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+  "long_sentences": [
+   {
+    "en": "We are introduced to a self-decapitating sea slug; a father-and-son pair of marmots battling over territory; rock penguins sliding down a steep cliff; a baby baboon throwing a tantrum; a species of “vegetarian” jumping spider that eats plants instead of insects; and (showcased in the clip below) a mother black lace-weaver spider letting her many spiderlings consume her for sustenance so they can survive.",
+    "words": 64
+   },
+   {
+    "en": "“It’s literally the only time anyone listens to me.” As before, the episodes organize the various oddball creatures according to themes: “Daringly Different,” “Terrible Kids,” and “Scrappy Eaters.” The film crew spent over 700 days, across five continents, capturing the behavior of these very unusual creatures, employing underwater drones, motion-controlled robotics, and custom-built macro camera systems to do so.",
+    "words": 59
+   },
+   {
+    "en": "Narrated with hilarious irreverence by Ryan Reynolds—the anti-Richard Attenborough—the five-part series highlighted nature’s less cool and majestic creatures: the outcasts and benchwarmers, more noteworthy for their “unconventional hygiene choices” and “unsavory courtship rituals.” It was like The Suicide Squad or Thunderbolts* , except these creatures actually exist.",
+    "words": 47
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "We are introduced to a self-decapitating sea slug; a father-and-son pair of marmots battling over territory; rock penguins sliding down a steep cliff; a baby baboon throwing a tantrum; a species of “vegetarian” jumping spider that eats plants instead of insects; and (showcased in the clip below) a mother black lace-weaver spider letting her many spiderlings consume her for sustenance so they can survive. Entomologist Mark Eastburn served as a science consultant for the jumping spider segments, focusing on an unusual vegetarian species called Bagheera kiplingi . Eastburn calls this switch in dietary preference a niche shift, comparing Bagheera to a related species in Texas and Oklahoma and to another jumping spider he discovered on acacia plants in Panama, called Frigga crocuta . “ Bagheera seems to be very much like a typical jumping spider,” he said. “I’ve kept them in Mexico in cups feeding them fruit flies. They can survive on a diet of insects, but they can also now process the plant material. And if the Bagheera are left for a time not eating plants, they actually stop becoming vegetarian.” “It’s one of the very few situations where you have two closest relatives with completely different diets,” said Eastburn. “The closest other example are bears. You have the polar bear, which is primarily carnivorous, and then you have the panda, which is primarily herbivorous. It’s like having one type of lion being a plant eater and one type of lion being a meat eater. You don’t find that very often in nature.” The vegetarian spiders do cheat occasionally, consuming ant larvae to get certain key nutrients. “I really think a lot of it is based on a bacterial shift,” said Eastburn. “That’s the hypothesis and we’re still trying to build to a definitive conclusion. It seems like there are associations between certain bacteria that live inside the ant larvae and certain bacteria that live on the spider. But distinguishing between bacteria can be quite challenging, especially if they only live within the guts of arthropods like ants and spiders.” Ironically, Eastburn was a bit of an arachnophobe growing up—particularly after serving in the Peace Corps in Panama. “If I left a piece of furniture in one spot for too long, I knew if I moved it, I’d find a tarantula,” he told Ars. “There’s also this creature called a tailless whip scorpion, a mix between a crab and a spider. They’d be on my walls at night and I’d use my machete to flick them out of the house.” It was during his graduate studies at Villanova University that he discovered jumping spiders and even went on a research trip to Mexico to study them.",
+  "words": 447,
+  "measure": {
+   "words": 455,
+   "sentences": 18,
+   "asl": 25.3,
+   "flesch": 48.4,
+   "fkgl": 12.8,
+   "long_sent": 0.278,
+   "beyond": 0.095,
+   "cet6_density": 0.026,
+   "word_len": 4.65,
+   "beyond_words": [
+    "acacia",
+    "arachnophobe",
+    "arthropods",
+    "baboon",
+    "bacterial",
+    "carnivorous",
+    "crocuta",
+    "d",
+    "dietary",
+    "don",
+    "entomologist",
+    "father-and-son"
+   ],
+   "cet6_words": [
+    "clip",
+    "crab",
+    "definitive",
+    "diet",
+    "diets",
+    "hypothesis",
+    "penguins",
+    "polar",
+    "vegetarian"
+   ],
+   "score": 100,
+   "in_band": true,
+   "issues": [],
+   "notes": [],
+   "kind": "reading"
+  },
+  "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+  "source": "Ars Technica",
+  "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs"
+ },
+ "generated_at": "2026-12-25T10:12:59",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 100,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 299,
+    "asl": 23.0,
+    "flesch": 47.4,
+    "fkgl": 12.4,
+    "long_sent": 0.231,
+    "beyond": 0.097,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ }
+}
