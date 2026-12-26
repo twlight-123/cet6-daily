@@ -1,0 +1,264 @@
+{
+ "id": "2026-12-26",
+ "date": "2026-12-26",
+ "title": "MIT engineers turn plastic waste into food ingredients",
+ "source": "auto",
+ "engine": "local",
+ "topics": [
+  "历史人文",
+  "调查研究"
+ ],
+ "minutes": 15,
+ "measure": {
+  "words": 736,
+  "sentences": 30,
+  "avg_sentence_len": 24.5,
+  "flesch_ease": 36.9,
+  "flesch_grade": 14.2,
+  "hard_word_ratio": 0.128,
+  "long_sent_ratio": 0.3,
+  "level": "六级",
+  "in_band": true,
+  "distance": 3.1,
+  "issues": [],
+  "score": 93
+ },
+ "sections": [
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "For this project, the researchers adapted the technique so it would generate shorter chains, which are easier for microbes to consume. Many species of [1] use succinic acid, a four-carbon DCA, as a food source, and some can also use longer chains. In this study, the researchers focused on a type of bacteria called Acinetobacter baylyi . These microbes, originally found in soil, are often used to synthesize biomolecules because they can be [2] to produce a variety of outputs. A. baylyi naturally [3] six-carbon DCAs, as well as some other even-numbered chain lengths. In this study, the researchers engineered the microbe so that it could also consume other DCAs, including five-carbon and seven-carbon chains. Those carbon [4] enter the cells’ citric acid cycle, which [5] energy and converts the compounds into building blocks that can be used to produce other useful molecules. The researchers can control what happens to those building blocks by inserting genes that encode the enzymes needed for different [6] pathways. In this case, they added five genes that encode riboflavin synthesis, more commonly known as vitamin B2, or 14 genes that encode [7] of beta-carotene, which the body converts to vitamin A. They also showed that they could induce the cells to produce several essential amino acids (amino acids that human cells can’t produce on their own), [8] into the proteins casein and myoglobin sourced from the cow genome. “We don’t usually think of plastic or plastic byproducts as food, but they are just [9]. And if you put the pathway for the conversion of those chemicals into metabolites, via enzymes, then it enters into the [10] of the cells and they grow biomass,” Voigt says.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "afford"
+    },
+    {
+     "label": "B",
+     "word": "bacteria"
+    },
+    {
+     "label": "C",
+     "word": "cartridge"
+    },
+    {
+     "label": "D",
+     "word": "chemicals"
+    },
+    {
+     "label": "E",
+     "word": "compounds"
+    },
+    {
+     "label": "F",
+     "word": "consumes"
+    },
+    {
+     "label": "G",
+     "word": "engineered"
+    },
+    {
+     "label": "H",
+     "word": "generates"
+    },
+    {
+     "label": "I",
+     "word": "incorporated"
+    },
+    {
+     "label": "J",
+     "word": "indication"
+    },
+    {
+     "label": "K",
+     "word": "inhibit"
+    },
+    {
+     "label": "L",
+     "word": "materialize"
+    },
+    {
+     "label": "M",
+     "word": "metabolic"
+    },
+    {
+     "label": "N",
+     "word": "metabolism"
+    },
+    {
+     "label": "O",
+     "word": "production"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "bacteria",
+     "lower": "bacteria",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "B"
+    },
+    {
+     "index": 2,
+     "word": "engineered",
+     "lower": "engineered",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G"
+    },
+    {
+     "index": 3,
+     "word": "consumes",
+     "lower": "consumes",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F"
+    },
+    {
+     "index": 4,
+     "word": "compounds",
+     "lower": "compounds",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "E"
+    },
+    {
+     "index": 5,
+     "word": "generates",
+     "lower": "generates",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "H"
+    },
+    {
+     "index": 6,
+     "word": "metabolic",
+     "lower": "metabolic",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "M"
+    },
+    {
+     "index": 7,
+     "word": "production",
+     "lower": "production",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "O"
+    },
+    {
+     "index": 8,
+     "word": "incorporated",
+     "lower": "incorporated",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "I"
+    },
+    {
+     "index": 9,
+     "word": "chemicals",
+     "lower": "chemicals",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "D"
+    },
+    {
+     "index": 10,
+     "word": "metabolism",
+     "lower": "metabolism",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "N"
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "MIT News",
+  "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+  "long_sentences": [
+   {
+    "en": "“We started with a microbe and engineered it to have vitamin pathways, or to overproduce cow protein, allowing us to move toward having almost a perfect balance of amino acids, with all of those different components made from the breakdown of waste plastic,” says Christopher Voigt, head of MIT’s Department of Biological Engineering and the senior author of the study.",
+    "words": 60
+   },
+   {
+    "en": "We can potentially expand this process to cover additional waste streams like nylon, lignocellulose, environmental contaminants, or agricultural runoff,” says Daniel Yoo, a former MIT postdoc who is now an assistant professor of chemical engineering at Texas Tech University.",
+    "words": 39
+   },
+   {
+    "en": "They also showed that they could induce the cells to produce several essential amino acids (amino acids that human cells can’t produce on their own), incorporated into the proteins casein and myoglobin sourced from the cow genome.",
+    "words": 37
+   }
+  ]
+ },
+ "reading_draft": {
+  "text": "He is the lead author of the study, which appears today in Nature Chemical Engineering . Plastics such as polyethylene, which is used to make plastic bottles and other types of packaging, are rich in carbon but inedible because of their crystalline structure and high molecular stability. To convert those compounds into nutrients, the researchers developed a two-stage process that begins with a chemical breakdown of the plastics into a form that microbes can consume. During the chemical breakdown phase, plastics are exposed to highly acidic conditions, which degrades the material into organic compounds known as dicarboxylic acids (DCAs). Dicarboxylic acids consist of chains of carbon that can range in length from two to 30 carbon atoms. To obtain raw materials, the researchers worked with a company that recycles mixed plastics. In that facility, polyester, polystyrene, and polyethylene terephthalate (PET) are broken down into a mix of longer and shorter DCA chains. For this project, the researchers adapted the technique so it would generate shorter chains, which are easier for microbes to consume. Many species of bacteria use succinic acid, a four-carbon DCA, as a food source, and some can also use longer chains. In this study, the researchers focused on a type of bacteria called Acinetobacter baylyi . These microbes, originally found in soil, are often used to synthesize biomolecules because they can be engineered to produce a variety of outputs. A. baylyi naturally consumes six-carbon DCAs, as well as some other even-numbered chain lengths. In this study, the researchers engineered the microbe so that it could also consume other DCAs, including five-carbon and seven-carbon chains. Those carbon compounds enter the cells’ citric acid cycle, which generates energy and converts the compounds into building blocks that can be used to produce other useful molecules. The researchers can control what happens to those building blocks by inserting genes that encode the enzymes needed for different metabolic pathways. In this case, they added five genes that encode riboflavin synthesis, more commonly known as vitamin B2, or 14 genes that encode production of beta-carotene, which the body converts to vitamin A. They also showed that they could induce the cells to produce several essential amino acids (amino acids that human cells can’t produce on their own), incorporated into the proteins casein and myoglobin sourced from the cow genome. “We don’t usually think of plastic or plastic byproducts as food, but they are just chemicals. And if you put the pathway for the conversion of those chemicals into metabolites, via enzymes, then it enters into the metabolism of the cells and they grow biomass,” Voigt says.",
+  "words": 433,
+  "measure": {
+   "words": 431,
+   "sentences": 19,
+   "asl": 22.7,
+   "flesch": 40.7,
+   "fkgl": 13.2,
+   "long_sent": 0.211,
+   "beyond": 0.142,
+   "cet6_density": 0.012,
+   "word_len": 5.21,
+   "beyond_words": [
+    "acidic",
+    "amino",
+    "b",
+    "baylyi",
+    "beta-carotene",
+    "biomass",
+    "biomolecules",
+    "byproducts",
+    "casein",
+    "citric",
+    "crystalline",
+    "dca"
+   ],
+   "cet6_words": [
+    "degrades",
+    "incorporated",
+    "metabolic",
+    "molecular",
+    "synthesis"
+   ],
+   "score": 99,
+   "in_band": true,
+   "issues": [],
+   "notes": [
+    "FRE 40.70 略低于舒适区 41.00",
+    "超纲词率 0.14 略高于舒适区 0.14"
+   ],
+   "kind": "reading"
+  },
+  "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+  "source": "MIT News",
+  "title": "MIT engineers turn plastic waste into food ingredients"
+ },
+ "generated_at": "2026-12-26T10:03:33",
+ "notice": "今日为本地算法引擎生成：仅「选词填空」可自动出题。配置大模型接口（设置页）后，可自动生成听力与阅读全套题目。",
+ "difficulty": {
+  "score": 96,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "banked_cloze",
+    "words": 281,
+    "asl": 23.4,
+    "flesch": 42.2,
+    "fkgl": 13.2,
+    "long_sent": 0.25,
+    "beyond": 0.157,
+    "in_band": true,
+    "score": 96
+   }
+  ]
+ }
+}
