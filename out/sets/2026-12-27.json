@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-27",
+ "date": "2026-12-27",
+ "title": "A Protein-Folding Expert Would Like a Word With Mathematicians",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 740,
+  "sentences": 34,
+  "avg_sentence_len": 21.8,
+  "flesch_ease": 42.8,
+  "flesch_grade": 12.7,
+  "hard_word_ratio": 0.127,
+  "long_sent_ratio": 0.206,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "两名研究生在实验室讨论如何应对人工智能工具对科研工作的冲击。",
+   "script": [
+    {
+     "sp": "W",
+     "en": "You look exhausted, Tom. Have you been up all night running those simulations again?"
+    },
+    {
+     "sp": "M",
+     "en": "Worse. I spent the whole night trying to figure out whether my thesis proposal is still worth pursuing. Have you seen the latest AI system that can generate hypotheses and design experiments on its own?"
+    },
+    {
+     "sp": "W",
+     "en": "I saw the headlines. But surely that doesn't mean our work is pointless. Someone still has to interpret the results and decide what questions matter."
+    },
+    {
+     "sp": "M",
+     "en": "That's what my supervisor said. But the system produced a dozen plausible hypotheses in ten minutes, and half of them were ones we'd never considered. It feels like we're competing against something that doesn't sleep."
+    },
+    {
+     "sp": "W",
+     "en": "I understand the anxiety. But remember how calculators didn't replace mathematicians—they just changed what mathematicians spent their time on. Maybe AI will do the same for us."
+    },
+    {
+     "sp": "M",
+     "en": "That's a comforting analogy, but calculators don't make creative leaps. This thing is proposing entirely new experimental designs. Last week it suggested a method that our lab hadn't tried in twenty years."
+    },
+    {
+     "sp": "W",
+     "en": "Did the method work?"
+    },
+    {
+     "sp": "M",
+     "en": "Actually, yes. That's what's so unsettling. If it can do that, what's left for us? I'm starting to wonder whether I should switch to a field that's less vulnerable to automation."
+    },
+    {
+     "sp": "W",
+     "en": "I think the key is to stop seeing AI as a rival and start treating it as a tool. You said yourself that the system generates ideas, but someone has to test them and judge their value. That's still a human job."
+    },
+    {
+     "sp": "M",
+     "en": "Maybe. But the speed is overwhelming. By the time we validate one hypothesis, the system has produced fifty more. It's hard not to feel obsolete."
+    },
+    {
+     "sp": "W",
+     "en": "What if you focused on the questions AI can't answer—like why a particular result matters for patients, or how to communicate uncertainty to the public? Those require judgment, not just computation."
+    },
+    {
+     "sp": "M",
+     "en": "You're right. I suppose I've been so focused on the technical race that I forgot the broader purpose. Still, I think our training should include more about working alongside these systems."
+    },
+    {
+     "sp": "W",
+     "en": "Absolutely. In fact, I heard the department is planning a workshop on AI-assisted research methods next month. We should both sign up."
+    },
+    {
+     "sp": "M",
+     "en": "That sounds like a plan. Maybe it'll help me see this as an opportunity rather than a threat."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the two speakers mainly discussing?",
+     "options": [
+      "The technical limitations of a new AI research system",
+      "The ethical rules for using AI in laboratory experiments",
+      "How to respond to AI's growing role in scientific research",
+      "Why the man's thesis proposal was rejected by his supervisor"
+     ],
+     "answer": 2,
+     "explain": "对话围绕AI系统对科研工作的冲击及应对展开，女士建议将其视为工具并关注人类判断力，故C正确。A项是细节而非主旨；B项伦理规则未提及；D项提案被拒属无中生有。",
+     "evidence": "I think the key is to stop seeing AI as a rival and start treating it as a tool."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What did the AI system do that unsettled the man?",
+     "options": [
+      "It replaced his supervisor's role in the lab",
+      "It proposed a method the lab had not used for decades",
+      "It refused to share its experimental data with researchers",
+      "It made errors that invalidated months of lab work"
+     ],
+     "answer": 1,
+     "explain": "男士明确提到系统上周建议了一种实验室二十年未尝试的方法，故B正确。A项张冠李戴；C项数据共享未提及；D项错误导致实验作废属无中生有。",
+     "evidence": "Last week it suggested a method that our lab hadn't tried in twenty years."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the woman's view of AI in research?",
+     "options": [
+      "It should be banned from generating hypotheses without oversight",
+      "It will eventually replace most laboratory technicians",
+      "It is most useful when it operates without human input",
+      "It can complement human judgment rather than replace it"
+     ],
+     "answer": 3,
+     "explain": "女士以计算器类比并强调人类负责判断与沟通，推断AI可辅助而非取代人类，故D正确。A项禁止生成属过度推断；B项取代技术员无依据；C项无需人类输入与女士观点相反。",
+     "evidence": "Someone still has to interpret the results and decide what questions matter."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the man's attitude toward the proposed workshop?",
+     "options": [
+      "He is skeptical that it will change his mind",
+      "He is willing to attend and hopes it will help",
+      "He is indifferent because he plans to leave the field",
+      "He is opposed to the department's spending on it"
+     ],
+     "answer": 1,
+     "explain": "男士最后说“That sounds like a plan”并希望借此看到机会而非威胁，表明愿意参加并抱有期待，故B正确。A项怀疑未体现；C项漠不关心与结尾矛盾；D项反对开支无依据。",
+     "evidence": "That sounds like a plan. Maybe it'll help me see this as an opportunity rather than a threat."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "In the past decade, artificial intelligence has moved from the margins of scientific research to its center. What began as a tool for sorting data has become a generator of hypotheses, a designer of experiments, and, in some fields, a competitor to human researchers. The reaction from the scientific community has been mixed. Some welcome the speed and scale that AI brings, arguing that it frees researchers from routine tasks and allows them to focus on creative thinking. Others worry that the technology is advancing faster than our ability to understand or evaluate its outputs. A recent survey of research universities found that more than half of faculty members now use AI tools in their work, yet fewer than a third feel confident in assessing the reliability of AI-generated results. This gap between use and understanding is a source of growing concern. Critics point out that when a system produces a plausible answer, researchers may be tempted to accept it without the scrutiny they would apply to a colleague's work. The result, they warn, could be a subtle erosion of scientific rigor. Supporters respond that such fears, while understandable, are misplaced. They note that scientific instruments have always been trusted to some degree, and that AI is simply the latest in a long line of tools that have transformed research. What matters, they argue, is not whether AI is used but how it is integrated into the research process. Institutions are beginning to respond by developing guidelines for AI use, requiring researchers to document how AI contributed to their findings, and training students to critically evaluate machine-generated output. The debate is unlikely to be settled soon. But one thing seems clear: the question is no longer whether AI will play a role in science, but what kind of role it will play. How the scientific community answers that question will shape not only the pace of discovery but also the public's trust in science itself."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The technical challenges of building reliable AI systems",
+      "The mixed reactions to AI's growing role in science",
+      "The history of scientific instruments before AI",
+      "The decline of public trust in university research"
+     ],
+     "answer": 1,
+     "explain": "短文围绕科学界对AI作用的不同反应展开，包括支持与担忧及机构应对，故B正确。A项技术挑战是局部细节；C项仪器史非主旨；D项公众信任下降属过度推断。",
+     "evidence": "The reaction from the scientific community has been mixed."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What does the survey reveal about faculty members?",
+     "options": [
+      "Most of them refuse to use AI in their research",
+      "Most of them use AI but few trust its reliability",
+      "Most of them have received formal AI training",
+      "Most of them believe AI should be banned from universities"
+     ],
+     "answer": 1,
+     "explain": "调查显示超半数教师使用AI工具，但不到三分之一有信心评估其结果可靠性，故B正确。A项拒绝使用与数据相反；C项正式培训未提及；D项禁止AI无依据。",
+     "evidence": "more than half of faculty members now use AI tools in their work, yet fewer than a third feel confident in assessing the reliability of AI-generated results."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about the critics' concern?",
+     "options": [
+      "AI tools are too expensive for most universities",
+      "Researchers may accept AI outputs without sufficient scrutiny",
+      "AI-generated results are always scientifically invalid",
+      "Students are better at using AI than their professors"
+     ],
+     "answer": 1,
+     "explain": "批评者担心研究者可能因答案看似合理而放弃严格审查，从而侵蚀科学严谨性，故B正确。A项费用未提及；C项“总是无效”绝对化；D项学生更擅长属无中生有。",
+     "evidence": "researchers may be tempted to accept it without the scrutiny they would apply to a colleague's work."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "When AI Outsiders Solve the Problem",
+   "passage": "For decades, the protein-folding problem was a flagship challenge in structural biology. Researchers like Mohammed AlQuraishi at Columbia University devoted their careers to predicting the three-dimensional shape of proteins from their molecular code alone. Their computational methods improved steadily, though slowly, and they regarded themselves as the natural successors to the crystallographers whose painstaking work had defined the field. Then, in 2018, a team of engineers from the AI startup DeepMind unveiled AlphaFold, a machine learning system whose predictions were more than twice as accurate as the best existing methods. The announcement stunned the international community and left established researchers reeling, and alQuraishi was candid about the shock. In a widely read blog post, he admitted that researchers who had bet their careers on making crystallographers obsolete now feared becoming obsolete themselves. Two years later, DeepMind returned with AlphaFold2, whose predictions exceeded 90 percent accuracy, and field leaders declared the problem essentially solved. In a few short years, an outside team had dispatched a multigenerational challenge, opened new avenues in medicine, and rendered computational protein-folding researchers, at least ostensibly, redundant. The pattern did not stop there, and in 2022, natural language processing experienced a similar disruption. By 2026, the AI companies had turned their formidable resources toward pure mathematics, producing highly publicized proofs of long-standing open problems such as the Navier-Stokes equations and the Riemann hypothesis. As with biologists earlier, the mathematical community reacted with a mixture of stupefaction and concern. Terence Tao, a Fields medalist, publicly observed that while AI-helped solutions may be technically correct, they bypass the questions that naturally arise on the way to conventional human-derived solutions, potentially undermining productive future lines of inquiry. AlQuraishi's message to his mathematician colleagues is pragmatic: do not fight it. Since AlphaFold2 effectively vaporized his field, he has redirected his lab toward a grander objective—simulating an entire metazoan cell from the bottom up. Without AI, he says, he would never have dared to imagine such a simulation might be possible. His experience suggests that the appropriate response to disruption is not resistance but adaptation, however uncomfortable the transition may be. Yet the adaptation is not straightforward, and alQuraishi suspects that science will bifurcate into two parallel paths. One path pushes as hard as possible for results, regardless of whether the resulting solutions are human-interpretable. The other path cares less about accuracy and more about distilling a narrative that humans can understand. In his own group, he notes, researchers create checks to ensure correctness but do not necessarily expect to understand every line of code. The tension between these paths raises a profound question about the future of scientific understanding. The deeper issue is not whether AI can solve problems, but what kind of knowledge it produces. If AI-generated proofs and simulations proliferate without human comprehension, science may gain predictive power while losing explanatory depth.",
+   "source": {
+    "name": "Quanta",
+    "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The technical evolution of protein-folding prediction methods",
+      "How AI outsiders are reshaping scientific fields and the response to it",
+      "Why mathematicians are better prepared for AI than biologists",
+      "The ethical rules governing AI use in pure mathematics"
+     ],
+     "answer": 1,
+     "explain": "文章以蛋白质折叠为引，论述AI外部团队对生物学、语言学、数学等领域的冲击及学界的应对与反思，故B正确。A项技术演变是局部引子；C项数学家更准备充分属无中生有；D项伦理规则未提及。",
+     "evidence": "The pattern did not stop there, and in 2022, natural language processing experienced a similar disruption.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did AlQuraishi admit in his blog post after AlphaFold's debut?",
+     "options": [
+      "He feared researchers like him might become obsolete",
+      "He believed crystallography would soon be revived",
+      "He had been consulted by DeepMind during the project",
+      "He doubted the accuracy of AlphaFold's predictions"
+     ],
+     "answer": 0,
+     "explain": "原文明确提到他承认曾以淘汰晶体学家为职业目标的研究者如今担心自己被淘汰，故A正确。B项晶体学复兴与文意相反；C项被咨询未提及；D项怀疑准确性无依据。",
+     "evidence": "In a widely read blog post, he admitted that researchers who had bet their careers on making crystallographers obsolete now feared becoming obsolete themselves.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What concern did Terence Tao raise about AI-assisted mathematical solutions?",
+     "options": [
+      "They are usually incorrect and cannot be verified",
+      "They rely too heavily on conventional human methods",
+      "They are too expensive for most research institutions",
+      "They may skip questions that lead to productive inquiry"
+     ],
+     "answer": 3,
+     "explain": "Tao指出AI辅助解法虽可能技术正确，却绕过了通往常规解法途中自然产生的问题，可能损害未来研究，故D正确。A项通常错误与“technically correct”矛盾；B项依赖人类方法属偷换概念；C项费用未提及。",
+     "evidence": "Terence Tao, a Fields medalist, publicly observed that while AI-helped solutions may be technically correct, they bypass the questions that naturally arise on the way to conventional human-derived solutions, potentially undermining productive future lines of inquiry.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about AlQuraishi's current research direction?",
+     "options": [
+      "He has abandoned computational biology altogether",
+      "He now avoids using AI in his laboratory work",
+      "He sees AI as enabling ambitions he once thought impossible",
+      "He believes AI should be restricted to protein folding"
+     ],
+     "answer": 2,
+     "explain": "原文说他将实验室转向模拟整个后生动物细胞，并称没有AI他绝不敢想象这可行，推断AI使他敢于追求曾认为不可能的目标，故C正确。A项完全放弃计算生物学无依据；B项回避AI与原文相反；D项限制AI于蛋白质折叠属过度推断。",
+     "evidence": "Without AI, he says, he would never have dared to imagine such a simulation might be possible.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"bifurcate\" in Paragraph 5 is closest in meaning to ______.",
+     "options": [
+      "merge into a single path",
+      "slow down considerably",
+      "split into two branches",
+      "lose scientific rigor"
+     ],
+     "answer": 2,
+     "explain": "bifurcate意为“分叉、分成两支”，后文明确提到two parallel paths，故C正确。A项合并为单一路径与文意相反；B项大幅放缓属望文生义；D项失去严谨性是上下文后果而非词义。",
+     "evidence": "Yet the adaptation is not straightforward, and alQuraishi suspects that science will bifurcate into two parallel paths.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "As with biologists earlier, the mathematical community reacted with a mixture of [1] and concern. Terence Tao, a Fields medalist, publicly [2] that while AI-assisted solutions may be technically correct, they [3] the questions that naturally arise on the way to conventional human-derived solutions, potentially undermining productive future lines of inquiry.\n\nAlQuraishi's message to his mathematician colleagues is pragmatic: do not fight it. Since AlphaFold2 effectively vaporized his field, he has [4] his lab toward a grander objective—simulating an entire metazoan cell from the bottom up. Without AI, he says, he would never have dared to imagine such a [5] might be possible. His experience suggests that the appropriate response to disruption is not resistance but adaptation, however [6] the transition may be.\n\nYet the adaptation is not straightforward. AlQuraishi suspects that science will bifurcate into two parallel paths. One path pushes as hard as possible for results, regardless of whether the resulting solutions are human-interpretable. The other path cares less about accuracy and more about distilling a [7] that humans can understand. In his own group, he notes, researchers create checks to ensure correctness but do not necessarily expect to understand every line of code.\n\nThe tension between these paths raises a [8] question about the future of scientific understanding. The deeper issue is not whether AI can solve problems, but what kind of knowledge it produces. If AI-generated proofs and simulations [9] without human comprehension, science may gain predictive power while losing explanatory depth.\n\nAlQuraishi's proposed compromise—using AI to generate results and then distilling them into human-readable narratives—may be the most realistic way to [10] both. The alternative, a discipline that values output over understanding, would be a poor bargain for a field whose purpose is to explain the world.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "arrangement"
+    },
+    {
+     "label": "B",
+     "word": "bypass"
+    },
+    {
+     "label": "C",
+     "word": "dentist"
+    },
+    {
+     "label": "D",
+     "word": "design"
+    },
+    {
+     "label": "E",
+     "word": "narrative"
+    },
+    {
+     "label": "F",
+     "word": "observed"
+    },
+    {
+     "label": "G",
+     "word": "preserve"
+    },
+    {
+     "label": "H",
+     "word": "profound"
+    },
+    {
+     "label": "I",
+     "word": "proliferate"
+    },
+    {
+     "label": "J",
+     "word": "redirected"
+    },
+    {
+     "label": "K",
+     "word": "simulation"
+    },
+    {
+     "label": "L",
+     "word": "slaughter"
+    },
+    {
+     "label": "M",
+     "word": "stupefaction"
+    },
+    {
+     "label": "N",
+     "word": "treasurer"
+    },
+    {
+     "label": "O",
+     "word": "uncomfortable"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "stupefaction",
+     "lower": "stupefaction",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "As with biologists earlier, the mathematical community reacted with a mixture of stupefaction and concern."
+    },
+    {
+     "index": 2,
+     "word": "observed",
+     "lower": "observed",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "遵守",
+     "context": "Terence Tao, a Fields medalist, publicly observed that while AI-assisted solutions may be technically correct, they [3] the questions that naturally arise on the way to conventional human-derived solutions, potentially undermining productive future lines of inquiry."
+    },
+    {
+     "index": 3,
+     "word": "bypass",
+     "lower": "bypass",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "B",
+     "gloss": "旁通管；v 绕过",
+     "context": "Terence Tao, a Fields medalist, publicly [2] that while AI-assisted solutions may be technically correct, they bypass the questions that naturally arise on the way to conventional human-derived solutions, potentially undermining productive future lines of inquiry."
+    },
+    {
+     "index": 4,
+     "word": "redirected",
+     "lower": "redirected",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "J",
+     "gloss": "",
+     "context": "Since AlphaFold2 effectively vaporized his field, he has redirected his lab toward a grander objective—simulating an entire metazoan cell from the bottom up."
+    },
+    {
+     "index": 5,
+     "word": "simulation",
+     "lower": "simulation",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "K",
+     "gloss": "",
+     "context": "Without AI, he says, he would never have dared to imagine such a simulation might be possible."
+    },
+    {
+     "index": 6,
+     "word": "uncomfortable",
+     "lower": "uncomfortable",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "His experience suggests that the appropriate response to disruption is not resistance but adaptation, however uncomfortable the transition may be."
+    },
+    {
+     "index": 7,
+     "word": "narrative",
+     "lower": "narrative",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "E",
+     "gloss": "叙述文， 故事； 叙述， 讲述",
+     "context": "The other path cares less about accuracy and more about distilling a narrative that humans can understand."
+    },
+    {
+     "index": 8,
+     "word": "profound",
+     "lower": "profound",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "深厚的",
+     "context": "The tension between these paths raises a profound question about the future of scientific understanding."
+    },
+    {
+     "index": 9,
+     "word": "proliferate",
+     "lower": "proliferate",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "I",
+     "gloss": "",
+     "context": "If AI-generated proofs and simulations proliferate without human comprehension, science may gain predictive power while losing explanatory depth."
+    },
+    {
+     "index": 10,
+     "word": "preserve",
+     "lower": "preserve",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "保护",
+     "context": "AlQuraishi's proposed compromise—using AI to generate results and then distilling them into human-readable narratives—may be the most realistic way to preserve both."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Quanta",
+  "url": "https://www.quantamagazine.org/a-protein-folding-expert-would-like-a-word-with-mathematicians-20261214/",
+  "long_sentences": [
+   {
+    "en": "Then, I also suspect there’s going to be an aspect of science that becomes more like, “OK, we have this model, it’s created this giant simulation, it’s derived some results or some predictions.” And then maybe what we would want — almost more for our own edification, not necessarily for a practical reason — is for the model to distill that down to something which is interpretable , understandable.",
+    "words": 69
+   },
+   {
+    "en": "That’s when a team of engineers from the AI startup DeepMind, then newly acquired by Google and freshly resourced with compute and cash, surprised the international protein-folding community with AlphaFold, a machine learning system whose predictions were more than twice as accurate as those made by state-of-the-art methods.",
+    "words": 48
+   },
+   {
+    "en": "Seeking new challenges for their models and to outdo their rivals, the AI companies have shifted their formidable resources to pure mathematics, producing highly publicized proofs of some of the biggest and most long-standing open problems, such as the Navier-Stokes equations and the Riemann hypothesis .",
+    "words": 46
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-27T09:14:59",
+ "difficulty": {
+  "score": 75,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 374,
+    "asl": 11.0,
+    "flesch": 69.7,
+    "fkgl": 6.3,
+    "long_sent": 0.0,
+    "beyond": 0.088,
+    "in_band": true,
+    "score": 87
+   },
+   {
+    "type": "passage_listening",
+    "words": 325,
+    "asl": 20.3,
+    "flesch": 50.1,
+    "fkgl": 11.3,
+    "long_sent": 0.062,
+    "beyond": 0.08,
+    "in_band": true,
+    "score": 93
+   },
+   {
+    "type": "reading",
+    "words": 470,
+    "asl": 20.4,
+    "flesch": 27.2,
+    "fkgl": 14.5,
+    "long_sent": 0.087,
+    "beyond": 0.132,
+    "in_band": false,
+    "score": 59
+   },
+   {
+    "type": "banked_cloze",
+    "words": 295,
+    "asl": 18.4,
+    "flesch": 31.5,
+    "fkgl": 13.4,
+    "long_sent": 0.062,
+    "beyond": 0.102,
+    "in_band": false,
+    "score": 62
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 75（接近六级），与六级区间有偏差。"
+}
