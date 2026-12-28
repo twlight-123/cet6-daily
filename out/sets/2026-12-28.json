@@ -1,0 +1,524 @@
+{
+ "id": "2026-12-28",
+ "date": "2026-12-28",
+ "title": "MIT engineers turn plastic waste into food ingredients",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 736,
+  "sentences": 30,
+  "avg_sentence_len": 24.5,
+  "flesch_ease": 36.9,
+  "flesch_grade": 14.2,
+  "hard_word_ratio": 0.128,
+  "long_sent_ratio": 0.3,
+  "level": "六级",
+  "in_band": true,
+  "distance": 3.1,
+  "issues": [],
+  "score": 93
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A graduate student and a faculty advisor discuss a research proposal on converting food waste into biodegradable plastics.",
+   "script": [
+    {
+     "sp": "M",
+     "en": "Professor, I've been working on a proposal for turning food waste into biodegradable plastics, and I'd like your feedback before I submit it to the sustainability grant committee."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds promising. I've read a few papers on that. What's your specific angle?"
+    },
+    {
+     "sp": "M",
+     "en": "I'm focusing on using bacteria to convert the sugars from fruit and vegetable scraps into a polymer that breaks down in soil within a few weeks."
+    },
+    {
+     "sp": "W",
+     "en": "And how do you plan to make the process economically viable? That's often the bottleneck."
+    },
+    {
+     "sp": "M",
+     "en": "I'm proposing a two-stage system: first, a chemical pretreatment to release the sugars, and then a fermentation step. I think the key is to use mixed waste streams, which are cheaper than pure substrates."
+    },
+    {
+     "sp": "W",
+     "en": "Mixed streams are cheaper, but they can introduce contaminants that inhibit the bacteria. Have you considered how to handle that?"
+    },
+    {
+     "sp": "M",
+     "en": "Yes, I plan to include a filtration step before fermentation, and I'll test several bacterial strains to see which one is most robust."
+    },
+    {
+     "sp": "W",
+     "en": "That's reasonable. But you should also think about the end product's properties. If the polymer is too brittle, it won't be useful for packaging."
+    },
+    {
+     "sp": "M",
+     "en": "I know. I've already run some preliminary tests, and the polymer seems flexible enough, but I need to improve its tensile strength."
+    },
+    {
+     "sp": "W",
+     "en": "Good. You might want to collaborate with the materials science department. They have equipment for testing mechanical properties."
+    },
+    {
+     "sp": "M",
+     "en": "I'll reach out to them. Do you think the grant committee will see the commercial potential?"
+    },
+    {
+     "sp": "W",
+     "en": "If you can show a cost estimate and a clear path to scale, yes. They like projects that address both environmental and economic concerns."
+    },
+    {
+     "sp": "M",
+     "en": "I'll add a section on scaling up and a preliminary cost analysis. Thanks for the advice."
+    },
+    {
+     "sp": "W",
+     "en": "You're welcome. Let me know if you want me to review the final draft."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the man mainly working on?",
+     "options": [
+      "A plan to improve the tensile strength of packaging materials",
+      "A proposal to turn food waste into biodegradable plastics",
+      "A study on bacterial strains for soil cleanup",
+      "A cost analysis for a sustainability grant"
+     ],
+     "answer": 1,
+     "explain": "男士明确说正在写一份将食物垃圾转化为可生物降解塑料的提案。B项是提案中需改进的细节；C项是初步测试内容而非主要工作；D项是提案中需补充的部分。",
+     "evidence": "Professor, I've been working on a proposal for turning food waste into biodegradable plastics, and I'd like your feedback before I submit it to the sustainability grant committee."
+    },
+    {
+     "id": "l1_2",
+     "stem": "Why does the woman mention the materials science department?",
+     "options": [
+      "To recommend a different bacterial strain",
+      "To warn about contamination risks",
+      "To suggest collaboration on mechanical testing",
+      "To ask for a cost estimate"
+     ],
+     "answer": 2,
+     "explain": "女士建议男士与材料科学系合作，因为他们有测试机械性能的设备。B项是女士之前提到的污染问题；C项是男士自己提出的测试内容；D项是女士后来提到资助委员会关注的内容。",
+     "evidence": "You might want to collaborate with the materials science department. They have equipment for testing mechanical properties."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the grant committee?",
+     "options": [
+      "They prioritize projects with both environmental and economic benefits",
+      "They require collaboration with the materials science department",
+      "They are unlikely to fund projects using mixed waste streams",
+      "They focus exclusively on soil degradation rates"
+     ],
+     "answer": 0,
+     "explain": "女士说委员会喜欢同时解决环境和经济问题的项目，可推知他们优先考虑兼具环境与经济效益的提案。B项是女士的个人建议；C项与原文相反；D项过度推断。",
+     "evidence": "They like projects that address both environmental and economic concerns."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward the man's proposal?",
+     "options": [
+      "Supportive but cautious",
+      "Dismissive and skeptical",
+      "Enthusiastic and uncritical",
+      "Indifferent and distracted"
+     ],
+     "answer": 0,
+     "explain": "女士认为提案有前景，但指出经济可行性、污染和材料性能等挑战，态度是支持但谨慎。B项过于否定；C项忽视了她提出的问题；D项与她的积极反馈不符。",
+     "evidence": "That sounds promising. I've read a few papers on that. What's your specific angle?"
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "A new report comes from the Global Plastics Council. It warns that governments and industries must invest quickly and heavily in recycling systems. Without this, the world will soon face a growing mountain of plastic waste. Existing systems simply cannot manage it, and the report says global plastic production will double by 2040. Yet recycling rates remain below 10 percent in most countries. This means the gap between what is produced and what is recycled will keep widening fast. The council argues that current recycling methods often use a lot of energy. They also produce low-quality materials that cannot be reused in high-value products, and so the economic reason to recycle remains weak. As a result, much collected plastic is burned or sent to landfills. It is not returned to the production cycle, and to meet this challenge, the report recommends a three-part strategy. First, redesign packaging to use fewer mixed materials, and this makes sorting simpler. Second, invest in advanced sorting technologies that can handle complex waste streams. Third, create stable markets for recycled plastics through government buying policies, and critics point out that the report focuses heavily on downstream solutions. It neglects the need to reduce overall plastic production at the source. They argue that without caps on virgin plastic production, recycling efforts will be overwhelmed. The sheer volume of new plastic entering the market each year is too great. The council acknowledges this criticism, and but it maintains that recycling and reduction are not mutually exclusive. It calls for a balanced approach that combines both strategies. The report will be presented at the United Nations Environment Assembly next month."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A report on the plastic waste crisis and its recommended solutions",
+      "The failure of the United Nations Environment Assembly",
+      "The economic benefits of virgin plastic production",
+      "A comparison of recycling methods in different countries"
+     ],
+     "answer": 0,
+     "explain": "短文主要介绍全球塑料理事会报告对塑料废物危机的警告及三管齐下的解决策略。B项未提及联大失败；C项与报告主旨相反；D项只是细节之一。",
+     "evidence": "A new report comes from the Global Plastics Council."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What does the report recommend as one of its strategies?",
+     "options": [
+      "Redesigning packaging to use fewer mixed materials",
+      "Banning all virgin plastic production immediately",
+      "Increasing landfill capacity in developing countries",
+      "Subsidizing energy-intensive recycling plants"
+     ],
+     "answer": 0,
+     "explain": "报告建议重新设计包装以减少混合材料的使用。B项是批评者的主张；C项未提及；D项与报告指出的回收方法能耗高相悖。",
+     "evidence": "First, redesign packaging to use fewer mixed materials, and this makes sorting simpler."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about the critics' view?",
+     "options": [
+      "They believe recycling alone cannot solve the plastic crisis",
+      "They support the report's focus on downstream solutions",
+      "They think government procurement policies are unnecessary",
+      "They advocate for more energy-intensive recycling methods"
+     ],
+     "answer": 0,
+     "explain": "批评者认为报告忽视减少塑料生产，若不限制原生塑料生产，回收努力将被淹没，可推知他们认为仅靠回收无法解决危机。B项与批评者立场相反；C项未提及；D项无依据。",
+     "evidence": "They argue that without caps on virgin plastic production, recycling efforts will be overwhelmed."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "From Plastic Waste to Edible Nutrients",
+   "passage": "Every year, the United States generates over 40 million metric tons of plastic waste, a staggering figure that has prompted researchers to seek unconventional solutions. A team of MIT engineers has proposed an innovative approach: converting plastic waste into edible nutrients. In a recent study, they engineered bacteria to transform organic compounds derived from plastic into riboflavin, beta-carotene, and bovine protein. After purification to remove contaminants, the bacteria and the nutrients they produce could be incorporated into food ingredients, as showed by the creation of edible protein bars.\n\n\"We started with a microbe and engineered it to have vitamin pathways, or to overproduce cow protein, allowing us to move toward having almost a perfect balance of amino acids, with all of those different components made from the breakdown of waste plastic,\" says Christopher Voigt, head of MIT's Department of Biological Engineering and senior author of the study. With further development to ensure the process can be scaled up, this type of conversion could potentially be performed at plastic recycling plants, or in portable facilities deployed to disaster zones. The process could also be adapted to produce other useful materials, including pharmaceuticals.\n\nPlastics such as polyethylene are rich in carbon but inedible due to their crystalline structure and high molecular stability. To convert these compounds into nutrients, the researchers developed a two-stage process. First, plastics are exposed to highly acidic conditions, which degrades the material into organic compounds known as dicarboxylic acids (DCAs). These consist of carbon chains ranging from two to 30 carbon atoms. To get raw materials, the researchers worked with a company that recycles mixed plastics, adapting the technique to generate shorter chains, which are easier for microbes to consume.\n\nMany species of bacteria use succinic acid, a four-carbon DCA, as a food source. In this study, the researchers focused on Acinetobacter baylyi, a soil bacterium often used to synthesize biomolecules. A. baylyi naturally consumes six-carbon DCAs and some other even-numbered chains. The researchers engineered the microbe to also consume five-carbon and seven-carbon chains. Those carbon compounds enter the cells' citric acid cycle, which generates energy and converts the compounds into building blocks for other useful molecules.\n\nThe researchers can control what happens to those building blocks by inserting genes that encode enzymes for different metabolic pathways. They added five genes for riboflavin synthesis, or 14 genes for beta-carotene production. They also induced the cells to produce essential amino acids, incorporated into proteins casein and myoglobin sourced from the cow genome. \"We don't usually think of plastic or plastic byproducts as food, but they are just chemicals,\" Voigt says. \"And if you put the pathway for the conversion of those chemicals into metabolites, via enzymes, then it enters into the metabolism of the cells and they grow biomass.\"\n\nWhile the technology is still in its early stages, the researchers believe that with further refinement, it could offer a sustainable solution to both plastic pollution and food insecurity.",
+   "source": {
+    "name": "MIT News",
+    "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main idea of the passage?",
+     "options": [
+      "Plastic waste is being turned into pharmaceuticals on a large scale.",
+      "MIT engineers have modified bacteria to convert plastic into edible nutrients.",
+      "Bacteria can naturally break down all plastics without genetic changes.",
+      "The United States produces more plastic waste than any other nation."
+     ],
+     "answer": 1,
+     "explain": "文章核心是MIT团队通过基因改造细菌将塑料废物转化为可食用营养成分。A项将未来可能生产的药物夸大为当前大规模应用；C项与原文需基因改造且仅处理特定碳链不符；D项只是开篇数据，非全文主旨。",
+     "evidence": "In a recent study, they engineered bacteria to transform organic compounds derived from plastic into riboflavin, beta-carotene, and bovine protein.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What is the first stage of the conversion process?",
+     "options": [
+      "Plastics are purified to remove contaminants before fermentation.",
+      "Bacteria are genetically modified to consume longer carbon chains.",
+      "Plastics are chemically broken down into dicarboxylic acids.",
+      "Proteins are extracted from the cow genome for incorporation."
+     ],
+     "answer": 2,
+     "explain": "原文明确指出第一阶段是用强酸条件将塑料降解为二羧酸。A项是转化后的纯化步骤，非第一阶段；B项是后续对细菌的改造；D项是生产氨基酸时的基因来源，与第一阶段无关。",
+     "evidence": "First, plastics are exposed to highly acidic conditions, which degrades the material into organic compounds known as dicarboxylic acids (DCAs).",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What did researchers modify A. baylyi to do?",
+     "options": [
+      "Synthesize all essential amino acids naturally",
+      "Produce beta-carotene without gene insertion",
+      "Break down polyethylene directly without acid treatment",
+      "Consume five-carbon and seven-carbon DCAs"
+     ],
+     "answer": 3,
+     "explain": "原文指出研究人员改造该细菌使其也能消耗五碳和七碳链。A项错在细菌并非自然合成所有必需氨基酸，而是经诱导产生；B项需插入基因才能生产β-胡萝卜素；C项与需酸处理降解塑料不符。",
+     "evidence": "The researchers engineered the microbe to also consume five-carbon and seven-carbon chains.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the future of this technology?",
+     "options": [
+      "It may help address both plastic pollution and food shortages.",
+      "It will soon replace traditional plastic recycling plants.",
+      "It is currently ready for industrial-scale production.",
+      "It is unlikely to be applied beyond disaster zones."
+     ],
+     "answer": 0,
+     "explain": "文章结尾指出该技术经完善后可能同时解决塑料污染和粮食不安全问题。B项过度推断，原文未提取代传统回收厂；C项与仍处早期阶段矛盾；D项与可扩展至回收厂或便携设施等表述不符。",
+     "evidence": "While the technology is still in its early stages, the researchers believe that with further refinement, it could offer a sustainable solution to both plastic pollution and food insecurity.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"incorporated\" in the first paragraph is closest in meaning to ______.",
+     "options": [
+      "included",
+      "excluded",
+      "dissolved",
+      "separated"
+     ],
+     "answer": 0,
+     "explain": "incorporate意为“包含、并入”，与include同义，指细菌和营养素可被加入食品原料中。exclude为反义；dissolve指溶解；separate指分离，均与语境不符。",
+     "evidence": "After purification to remove contaminants, the bacteria and the nutrients they produce could be incorporated into food ingredients, as showed by the creation of edible protein bars.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "To convert these compounds into nutrients, the researchers developed a two-stage process. First, plastics are exposed to highly acidic conditions, which [1] the material into organic compounds known as dicarboxylic acids (DCAs). These [2] of carbon chains ranging from two to 30 carbon atoms. To obtain raw materials, the researchers worked with a company that recycles mixed plastics, adapting the [3] to generate shorter chains, which are easier for microbes to consume.\n\nMany species of bacteria use [4] acid, a four-carbon DCA, as a food source. In this study, the researchers focused on Acinetobacter baylyi, a soil [5] often used to synthesize biomolecules. A. baylyi naturally consumes six-carbon DCAs and some other even-numbered chains. The researchers [6] the microbe to also consume five-carbon and seven-carbon chains.\n\nThose carbon compounds enter the cells' citric acid cycle, which [7] energy and converts the compounds into building blocks for other useful molecules. The researchers can control what happens to those building blocks by inserting genes that encode enzymes for different [8] pathways. They added five genes for riboflavin synthesis, or 14 genes for beta-carotene production. They also induced the cells to produce essential amino acids, incorporated into [9] casein and myoglobin sourced from the cow genome.\n\n\"We don't usually think of plastic or plastic byproducts as food, but they are just chemicals,\" Voigt says. \"And if you put the pathway for the [10] of those chemicals into metabolites, via enzymes, then it enters into the metabolism of the cells and they grow biomass.\"\n\nWhile the technology is still in its early stages, the researchers believe that with further refinement, it could offer a sustainable solution to both plastic pollution and food insecurity. The team is now working on increasing the efficiency of the bacterial conversion and exploring ways to scale up the process for industrial applications.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "bacterium"
+    },
+    {
+     "label": "B",
+     "word": "consist"
+    },
+    {
+     "label": "C",
+     "word": "conversion"
+    },
+    {
+     "label": "D",
+     "word": "degrades"
+    },
+    {
+     "label": "E",
+     "word": "engineered"
+    },
+    {
+     "label": "F",
+     "word": "extract"
+    },
+    {
+     "label": "G",
+     "word": "generates"
+    },
+    {
+     "label": "H",
+     "word": "intertwine"
+    },
+    {
+     "label": "I",
+     "word": "message"
+    },
+    {
+     "label": "J",
+     "word": "metabolic"
+    },
+    {
+     "label": "K",
+     "word": "prestige"
+    },
+    {
+     "label": "L",
+     "word": "proteins"
+    },
+    {
+     "label": "M",
+     "word": "succinic"
+    },
+    {
+     "label": "N",
+     "word": "suspicious"
+    },
+    {
+     "label": "O",
+     "word": "technique"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "degrades",
+     "lower": "degrades",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "使降低；使堕落",
+     "context": "First, plastics are exposed to highly acidic conditions, which degrades the material into organic compounds known as dicarboxylic acids (DCAs)."
+    },
+    {
+     "index": 2,
+     "word": "consist",
+     "lower": "consist",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "B",
+     "gloss": "由……组成",
+     "context": "These consist of carbon chains ranging from two to 30 carbon atoms."
+    },
+    {
+     "index": 3,
+     "word": "technique",
+     "lower": "technique",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "O",
+     "gloss": "技术，技能；技巧，手艺",
+     "context": "To obtain raw materials, the researchers worked with a company that recycles mixed plastics, adapting the technique to generate shorter chains, which are easier for microbes to consume."
+    },
+    {
+     "index": 4,
+     "word": "succinic",
+     "lower": "succinic",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "M",
+     "gloss": "",
+     "context": "Many species of bacteria use succinic acid, a four-carbon DCA, as a food source."
+    },
+    {
+     "index": 5,
+     "word": "bacterium",
+     "lower": "bacterium",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "A",
+     "gloss": "细菌",
+     "context": "In this study, the researchers focused on Acinetobacter baylyi, a soil bacterium often used to synthesize biomolecules."
+    },
+    {
+     "index": 6,
+     "word": "engineered",
+     "lower": "engineered",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "工程师，技师",
+     "context": "The researchers engineered the microbe to also consume five-carbon and seven-carbon chains."
+    },
+    {
+     "index": 7,
+     "word": "generates",
+     "lower": "generates",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "G",
+     "gloss": "产生",
+     "context": "Those carbon compounds enter the cells' citric acid cycle, which generates energy and converts the compounds into building blocks for other useful molecules."
+    },
+    {
+     "index": 8,
+     "word": "metabolic",
+     "lower": "metabolic",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "J",
+     "gloss": "代谢作用的， 新陈代谢的",
+     "context": "The researchers can control what happens to those building blocks by inserting genes that encode enzymes for different metabolic pathways."
+    },
+    {
+     "index": 9,
+     "word": "proteins",
+     "lower": "proteins",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "蛋白质，朊",
+     "context": "They also induced the cells to produce essential amino acids, incorporated into proteins casein and myoglobin sourced from the cow genome."
+    },
+    {
+     "index": 10,
+     "word": "conversion",
+     "lower": "conversion",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "转变，转化；改变",
+     "context": "\"And if you put the pathway for the conversion of those chemicals into metabolites, via enzymes, then it enters into the metabolism of the cells and they grow biomass.\" While the technology is still in its early stages, the researchers believe that with further refinement, it could offer a sustainable solution to both plastic pollution and food insecurity."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "MIT News",
+  "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+  "long_sentences": [
+   {
+    "en": "“We started with a microbe and engineered it to have vitamin pathways, or to overproduce cow protein, allowing us to move toward having almost a perfect balance of amino acids, with all of those different components made from the breakdown of waste plastic,” says Christopher Voigt, head of MIT’s Department of Biological Engineering and the senior author of the study.",
+    "words": 60
+   },
+   {
+    "en": "We can potentially expand this process to cover additional waste streams like nylon, lignocellulose, environmental contaminants, or agricultural runoff,” says Daniel Yoo, a former MIT postdoc who is now an assistant professor of chemical engineering at Texas Tech University.",
+    "words": 39
+   },
+   {
+    "en": "They also showed that they could induce the cells to produce several essential amino acids (amino acids that human cells can’t produce on their own), incorporated into the proteins casein and myoglobin sourced from the cow genome.",
+    "words": 37
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-28T09:59:28",
+ "difficulty": {
+  "score": 71,
+  "level": "偏易（四级水平）",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 294,
+    "asl": 12.2,
+    "flesch": 61.5,
+    "fkgl": 7.7,
+    "long_sent": 0.0,
+    "beyond": 0.102,
+    "in_band": true,
+    "score": 89
+   },
+   {
+    "type": "passage_listening",
+    "words": 270,
+    "asl": 14.2,
+    "flesch": 54.5,
+    "fkgl": 9.2,
+    "long_sent": 0.0,
+    "beyond": 0.041,
+    "in_band": true,
+    "score": 73
+   },
+   {
+    "type": "reading",
+    "words": 486,
+    "asl": 22.1,
+    "flesch": 31.9,
+    "fkgl": 14.3,
+    "long_sent": 0.136,
+    "beyond": 0.14,
+    "in_band": false,
+    "score": 57
+   },
+   {
+    "type": "banked_cloze",
+    "words": 301,
+    "asl": 20.1,
+    "flesch": 35.3,
+    "fkgl": 13.3,
+    "long_sent": 0.067,
+    "beyond": 0.15,
+    "in_band": false,
+    "score": 64
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 71（偏易（四级水平）），与六级区间有偏差。"
+}

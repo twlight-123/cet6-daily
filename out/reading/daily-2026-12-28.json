@@ -1,0 +1,55 @@
+{
+ "id": "daily-2026-12-28",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-28",
+ "source_label": "每日一文 · MIT News",
+ "title_en": "MIT engineers turn plastic waste into food ingredients",
+ "title_zh": "麻省理工学院工程师将塑料废弃物转化为食品成分",
+ "minutes": 4,
+ "paragraphs": [
+  {
+   "en": "Images for download on the MIT News office website are made available to non-commercial entities, press and the general public under a \n Creative Commons Attribution Non-Commercial No Derivatives license .\n You may not alter the images provided, other than to crop them to size. A credit line must be used when reproducing images; if one is not provided \n below, credit the images to \"MIT.\"",
+   "zh": "麻省理工学院新闻办公室网站上供下载的图片，依据知识共享署名—非商业性使用—禁止演绎许可协议，向非商业机构、媒体及公众开放。除按尺寸裁剪外，不得对所提供的图片作任何改动。转载图片时必须注明出处；如下方未提供出处，请将图片署名为“MIT”。"
+  },
+  {
+   "en": "Every year, the United States produces more than 40 million metric tons of plastic waste. A team of MIT engineers wants to turn some of that plastic into something that can be eaten.",
+   "zh": "美国每年产生超过4000万公吨塑料垃圾。麻省理工学院（MIT）的一个工程师团队希望把其中一部分塑料变成可以吃的东西。"
+  },
+  {
+   "en": "In a new study, the researchers engineered bacteria to transform organic compounds derived from plastic waste into riboflavin, beta-carotene, and bovine protein. After purification to remove any contaminants from treated plastic waste, the bacteria and the nutrients they produce could be incorporated into a food ingredient, which the researchers demonstrated by making edible protein bars.",
+   "zh": "在一项新研究中，研究人员对细菌进行了改造，使其能够将源自塑料垃圾的有机化合物转化为核黄素、β-胡萝卜素和牛蛋白。经过净化处理、去除经处理的塑料垃圾中的污染物后，这些细菌及其产生的营养物质可以被制成一种食品原料；研究人员通过制作可食用的蛋白棒对此进行了验证。"
+  },
+  {
+   "en": "“We started with a microbe and engineered it to have vitamin pathways, or to overproduce cow protein, allowing us to move toward having almost a perfect balance of amino acids, with all of those different components made from the breakdown of waste plastic,” says Christopher Voigt, head of MIT’s Department of Biological Engineering and the senior author of the study.",
+   "zh": "“我们从一种微生物入手，通过改造让它具备维生素合成途径，或者过量产生牛蛋白，从而使我们能够朝着氨基酸近乎完美平衡的方向迈进，而所有这些不同成分都来自废塑料的分解，”麻省理工学院生物工程系主任、该研究的资深作者克里斯托弗·沃伊特（Christopher Voigt）说。"
+  },
+  {
+   "en": "With further development to ensure the process can be scaled up, this type of conversion could potentially be performed at plastic recycling plants, or in portable facilities that could be deployed to disaster zones. The process could also be adapted to produce other useful materials from plastics, including pharmaceuticals.",
+   "zh": "随着进一步开发以确保该工艺能够扩大规模，这类转化有望在塑料回收厂进行，也可以在可部署到灾区的便携式设施中进行。该工艺还可以调整用于从塑料中生产其他有用材料，包括药物。"
+  },
+  {
+   "en": "“But why stop at just plastic? We can potentially expand this process to cover additional waste streams like nylon, lignocellulose, environmental contaminants, or agricultural runoff,” says Daniel Yoo, a former MIT postdoc who is now an assistant professor of chemical engineering at Texas Tech University. He is the lead author of the study, which appears today in Nature Chemical Engineering .",
+   "zh": "“但为什么要止步于塑料呢？我们有可能把这一工艺扩展到更多废物流，比如尼龙、木质纤维素、环境污染物或农业径流，”麻省理工学院前博士后、现为得克萨斯理工大学化学工程助理教授的丹尼尔·柳（Daniel Yoo）说。他是这项研究的第一作者，该研究今天发表在《自然·化学工程》（Nature Chemical Engineering）上。"
+  },
+  {
+   "en": "Plastics such as polyethylene, which is used to make plastic bottles and other types of packaging, are rich in carbon but inedible because of their crystalline structure and high molecular stability. To convert those compounds into nutrients, the researchers developed a two-stage process that begins with a chemical breakdown of the plastics into a form that microbes can consume.",
+   "zh": "聚乙烯等用于制造塑料瓶和其他类型包装的塑料富含碳，但由于其晶体结构和高分子稳定性而无法食用。为了将这些化合物转化为营养物质，研究人员开发了一种两阶段工艺，首先将塑料化学分解成微生物可以消耗的形式。"
+  },
+  {
+   "en": "During the chemical breakdown phase, plastics are exposed to highly acidic conditions, which degrades the material into organic compounds known as dicarboxylic acids (DCAs). Dicarboxylic acids consist of chains of carbon that can range in length from two to 30 carbon atoms.",
+   "zh": "在化学分解阶段，塑料被置于强酸性条件下，使材料降解为被称为二羧酸（DCA）的有机化合物。二羧酸由碳链组成，链长可从2个碳原子到30个碳原子不等。"
+  },
+  {
+   "en": "To obtain raw materials, the researchers worked with a company that recycles mixed plastics. In that facility, polyester, polystyrene, and polyethylene terephthalate (PET) are broken down into a mix of longer and shorter DCA chains. For this project, the researchers adapted the technique so it would generate shorter chains, which are easier for microbes to consume.",
+   "zh": "为获得原材料，研究人员与一家回收混合塑料的公司合作。在该设施中，聚酯、聚苯乙烯和聚对苯二甲酸乙二醇酯（PET）被分解成长短不一的DCA链混合物。针对本项目，研究人员对该技术进行了调整，使其生成更短的链，因为微生物更容易消耗这些短链。"
+  },
+  {
+   "en": "Many species of bacteria use succinic acid, a four-carbon DCA, as a food source, and some can also use longer chains. In this study, the researchers focused on a type of bacteria called Acinetobacter baylyi . These microbes, originally found in soil, are often used to synthesize biomolecules because they can be engineered to produce a variety of outputs.",
+   "zh": "许多种类的细菌以琥珀酸（一种四碳二羧酸）为食物来源，有些细菌也能利用更长的链。在本研究中，研究人员重点研究了一种名为贝氏不动杆菌（Acinetobacter baylyi）的细菌。这些微生物最初发现于土壤中，常被用于合成生物分子，因为可以通过改造使它们产生多种产物。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224"
+}
