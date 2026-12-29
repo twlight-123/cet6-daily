@@ -1,0 +1,43 @@
+{
+ "id": "daily-2026-12-29",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-29",
+ "source_label": "每日一文 · Ars Technica",
+ "title_en": "Trump's attempts to prop up coal aren't working",
+ "title_zh": "",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "Last week, the US Energy Information Administration released its latest report on the state of the US power grid. The report is based on data that runs through October 2026, and so should provide a pretty clear picture of what the year as a whole looked like. The data show a strong growth in demand, with power use up three percent compared to the same period a year before. The added demand is being met by a mix of generating sources—though despite the Trump administration’s promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation.",
+   "zh": "上周，美国能源信息署（EIA）发布了关于美国电网状况的最新报告。该报告基于截至2026年10月的数据，因此应当能相当清晰地反映全年整体情况。数据显示需求强劲增长，用电量较上年同期上升3%。新增需求由多种发电来源共同满足——不过，尽管特朗普政府作出种种承诺，煤炭用量仍下降逾6%，降至总发电量的仅15%。"
+  },
+  {
+   "en": "If you look at the fraction of the grid derived from each source of power, then not a lot has changed compared to the same period a year before. Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer. The exceptions are solar, which is up over a percent, and coal, which is down by 1.5 percent.",
+   "zh": "如果考察各电源在电网中所占的比例，与上年同期相比变化并不大。天然气、核能、水电和风电的占比与上年相比均在零点几个百分点之内，表面上的差异源于四舍五入至最接近的整数。例外的是太阳能，其占比上升逾一个百分点；以及煤炭，其占比下降1.5个百分点。"
+  },
+  {
+   "en": "Overall, the grid served 107 terawatt-hours more power than it did the year before. And we used coal to generate 40 terawatt-hours fewer, leaving us with about 150 TWh that had to be made up for by other sources. Natural gas and solar accounted for about a third of this figure each (natural gas producing just over 49 TWh more than the year before, solar a bit over 50 TWh). The remainder was mostly accounted for by wind power; nuclear and hydro both changed by less than 10 TWh.",
+   "zh": "总体而言，电网供电量比上年多出107太瓦时。而煤炭发电量减少了40太瓦时，这意味着约有150太瓦时需由其他来源补足。天然气和太阳能各占其中约三分之一（天然气发电量比上年多出略逾49太瓦时，太阳能多出略逾50太瓦时）。其余部分主要由风电补足；核能与水电的变化均不到10太瓦时。"
+  },
+  {
+   "en": "It’s also notable that small-scale solar, which includes rooftop installations, is estimated to have grown by 10TWh compared to the year before, produced 91 TWh. This largely has the effect of lowering demand on the grid, but doesn’t show up in the generation numbers aggregated by the EIA.",
+   "zh": "同样值得注意的是，包括屋顶光伏在内的小型太阳能估计比上年增长10太瓦时，发电量达91太瓦时。这主要起到降低电网需求的作用，但不会体现在EIA汇总的发电量数据中。"
+  },
+  {
+   "en": "The US has recently seen the construction of a number of data centers that are running dedicated natural gas generators, which behave in a similar manner; currently, those are not included in the EIA analysis.Those generators are significant because they may grow to become a major source of carbon emissions.",
+   "zh": "美国近期新建了一批数据中心，它们使用专用的天然气发电机，运行方式与此类似；目前这些并未纳入EIA的分析。这些发电机之所以重要，是因为它们可能发展成碳排放的一大来源。"
+  },
+  {
+   "en": "Otherwise, emission numbers continue to improve. Coal use keeps falling, and renewables appear to be on track to produce over a quarter of the US’ electricity in 2026. Combined with nuclear power, the figures show that 43 percent of the US’ electricity comes from a source that doesn’t produce carbon emissions.",
+   "zh": "除此之外，排放数据继续改善。煤炭用量持续下降，可再生能源有望在2026年生产美国逾四分之一的电力。加上核电，数据显示美国43%的电力来自不产生碳排放的来源。"
+  },
+  {
+   "en": "While there’s still a long way to go, just a decade ago solar accounted for less than one percent of US generation, producing less than wood-powered facilities. Coal accounted for nearly a third of our generation, and produced more than double the amount of power of all renewables combined. While it’s clear the US could be doing considerably more, the pace of change is quite dramatic.",
+   "zh": "尽管仍有很长的路要走，但就在十年前，太阳能占美国发电量的比例还不到1%，发电量甚至低于木材发电设施。当时煤炭占我们发电量的近三分之一，发电量是所有可再生能源合计的两倍多。虽然美国显然还可以做得更多，但变化的速度已相当惊人。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+}

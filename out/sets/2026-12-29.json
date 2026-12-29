@@ -1,0 +1,516 @@
+{
+ "id": "2026-12-29",
+ "date": "2026-12-29",
+ "title": "Trump's attempts to prop up coal aren't working",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 482,
+  "sentences": 20,
+  "avg_sentence_len": 24.1,
+  "flesch_ease": 54.9,
+  "flesch_grade": 11.6,
+  "hard_word_ratio": 0.052,
+  "long_sent_ratio": 0.15,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 94
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "两名研究生在校园咖啡厅讨论能源政策课程的期末项目。",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hi Mark, do you have a minute? I'm still struggling with the data section of our energy policy project, and I could really use your perspective."
+    },
+    {
+     "sp": "M",
+     "en": "Sure, I just finished my own analysis, so the numbers are fresh in my mind. What's troubling you?"
+    },
+    {
+     "sp": "W",
+     "en": "Well, I've been comparing the latest federal grid report with the administration's public statements, and the gap between the two is striking. The report shows coal generation falling by more than six percent, but the White House keeps talking about a coal revival."
+    },
+    {
+     "sp": "M",
+     "en": "That's exactly what I noticed too. The rhetoric and the data seem to be operating in completely different worlds. But for our project, I think we need to be careful not to just point at the contradiction—we should explain why it exists."
+    },
+    {
+     "sp": "W",
+     "en": "Right. My hypothesis is that policy support for coal is largely symbolic, aimed at a specific voter base, rather than a serious attempt to reverse market trends. Natural gas and renewables are simply cheaper now."
+    },
+    {
+     "sp": "M",
+     "en": "That makes sense, but I'd push you to consider one more factor: the time lag. Even if the administration wanted to boost coal, new plants take years to permit and build. So any effect would be delayed, and meanwhile the market keeps moving."
+    },
+    {
+     "sp": "W",
+     "en": "Good point. I hadn't thought about the lag. So our analysis should distinguish between short-term symbolic gestures and long-term structural shifts."
+    },
+    {
+     "sp": "M",
+     "en": "Exactly. And don't forget the data centers. They're a wild card—some are building their own gas generators, which aren't even counted in the federal figures. That could complicate the emissions picture."
+    },
+    {
+     "sp": "W",
+     "en": "I read about that. It seems like a loophole that could undermine the progress we're seeing elsewhere. Should we include it as a caveat in our conclusion?"
+    },
+    {
+     "sp": "M",
+     "en": "Definitely. A good conclusion acknowledges what the data can't capture. That will make our argument more credible to Professor Chen."
+    },
+    {
+     "sp": "W",
+     "en": "Alright, I'll revise the draft tonight and send it over. Thanks for helping me see the bigger picture."
+    },
+    {
+     "sp": "M",
+     "en": "No problem. Let's meet tomorrow to finalize the presentation."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "Whether data centers should be regulated by the government",
+      "Why the administration's coal policy has failed completely",
+      "How to interpret a federal energy report for a class project",
+      "How to design a survey on public attitudes toward energy"
+     ],
+     "answer": 2,
+     "explain": "对话围绕如何分析联邦电网报告与政府声明之间的差距展开，并讨论项目论证方法，故A正确。B项将“政策效果有限”夸大为“完全失败”，属绝对化；C项数据中心的监管只是细节；D项调查设计文中未提。",
+     "evidence": "I'm still struggling with the data section of our energy policy project, and I could really use your perspective."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the woman say about the federal grid report?",
+     "options": [
+      "It confirms a slight increase in coal generation.",
+      "It contrasts sharply with the administration's claims.",
+      "It excludes all renewable energy sources.",
+      "It was published by the White House."
+     ],
+     "answer": 1,
+     "explain": "女士明确说报告显示煤电下降超6%，而白宫却谈复兴，二者反差鲜明，故B正确。A项与原文“下降”相反；C项报告包含可再生能源，只是未计某些自备电厂；D项报告由联邦机构发布，非白宫。",
+     "evidence": "The report shows coal generation falling by more than six percent, but the White House keeps talking about a coal revival."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What does the man imply about the time lag?",
+     "options": [
+      "It makes policy effects difficult to observe quickly.",
+      "It proves that coal plants are unnecessary.",
+      "It explains why data centers are growing fast.",
+      "It shows the report's data are outdated."
+     ],
+     "answer": 0,
+     "explain": "男士指出新电厂需多年审批建设，即便有意扶持，效果也会延迟，故A正确。B项“证明不必要”过度推断；C项数据中心增长与时间差无关；D项报告数据截至近期，并非过时。",
+     "evidence": "Even if the administration wanted to boost coal, new plants take years to permit and build. So any effect would be delayed, and meanwhile the market keeps moving."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward including the data-center issue?",
+     "options": [
+      "She considers it irrelevant to their analysis.",
+      "She thinks it should be mentioned as a limitation.",
+      "She believes it proves the report is unreliable.",
+      "She wants to focus on it exclusively."
+     ],
+     "answer": 1,
+     "explain": "女士问是否应将其作为“caveat”写入结论，男士赞同，表明她认为应作为局限提及，故B正确。A项与“undermine progress”的担忧相反；C项并未否定报告整体；D项“exclusively”绝对化。",
+     "evidence": "Should we include it as a caveat in our conclusion?"
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When a government promises to revive an industry, the public often expects immediate results. Yet in the energy sector, such promises often collide with slower economic and technological realities. A recent federal report on the US power grid offers a telling example. Despite repeated pledges to support coal, the data show coal generation falling by more than six percent, reducing its share to just fifteen percent of total electricity. Meanwhile, demand for power rose by three percent, and the gap was filled mainly by natural gas and solar. This pattern is not unique to one country, and policymakers often underestimate how quickly markets can shift when costs change. Natural gas and renewables have become cheaper and more efficient, making coal increasingly uncompetitive. Even generous subsidies may not reverse such structural trends, because they cannot alter the fundamental economics that drive investment decisions. What subsidies can do is slow the decline, but rarely stop it. The report also highlights a subtler challenge: small-scale solar, including rooftop panels, grew significantly but does not appear in the aggregated generation figures. Similarly, some data centers now run their own gas generators, which are excluded from official analysis. These omissions mean that official statistics may understate both the growth of clean energy and the rise of new emissions sources. For analysts, this is a reminder that data are never complete, and conclusions must be drawn with caution, and still, the long-term direction is clear. A decade ago, solar produced less than one percent of US electricity, while coal supplied nearly a third. Today, renewables and nuclear together provide forty-three percent of the grid's power without carbon emissions. The pace of change is dramatic, even if it remains insufficient. The lesson for policymakers is that credible energy strategy must be built on market realities, not on nostalgia for the past."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The gap between political promises and energy market trends",
+      "The technical advantages of natural gas over coal",
+      "The need to regulate data centers' emissions",
+      "The history of solar power in the United States"
+     ],
+     "answer": 0,
+     "explain": "全文以煤电政策承诺与市场数据落差为主线，说明政策需尊重市场现实，故A正确。B项天然气优势只是局部论据；C项数据中心是细节例证；D项太阳能历史仅为结尾对比。",
+     "evidence": "When a government promises to revive an industry, the public often expects immediate results."
+    },
+    {
+     "id": "l2_2",
+     "stem": "According to the passage, what happened to coal generation?",
+     "options": [
+      "It increased slightly due to subsidies.",
+      "It dropped by over six percent.",
+      "It remained stable at fifteen percent.",
+      "It was replaced entirely by solar."
+     ],
+     "answer": 1,
+     "explain": "原文明确煤电下降超6%，份额降至15%，故B正确。A项与“下降”相反；C项“稳定”错误，份额是下降后的结果；D项“完全取代”绝对化，原文为多种能源填补。",
+     "evidence": "Despite repeated pledges to support coal, the data show coal generation falling by more than six percent, reducing its share to just fifteen percent of total electricity."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about official energy statistics?",
+     "options": [
+      "They are deliberately manipulated by policymakers.",
+      "They may not capture all generation sources.",
+      "They are more reliable than market data.",
+      "They exclude natural gas and nuclear power."
+     ],
+     "answer": 1,
+     "explain": "文中指出屋顶光伏和自备燃气电厂未被计入官方汇总，说明统计可能遗漏部分来源，故B正确。A项“故意操纵”无依据；C项与“数据永不完整”矛盾；D项天然气和核能均在统计内。",
+     "evidence": "These omissions mean that official statistics may understate both the growth of clean energy and the rise of new emissions sources."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Gap Between Rhetoric and Reality in US Energy Policy",
+   "passage": "When the US Energy Information Administration released its latest report on the power grid, it offered a clear picture of a year marked by rising demand and shifting supply. Electricity use climbed by three percent compared with the same period a year earlier, yet coal generation fell by more than six percent, dropping to just fifteen percent of total output. The contrast between these figures and the administration's repeated promises to support coal has been striking, prompting analysts to question whether policy rhetoric can truly reverse market trends.\n\nA closer look at the generation mix reveals that most sources held steady. Natural gas, nuclear, hydro, and wind remained within a fraction of a percent of their previous levels, with minor differences attributable to rounding. The exceptions were solar, which rose by over a percent, and coal, which declined by 1.5 percent. Overall, the grid supplied 107 terawatt-hours more electricity than the year before, while coal produced 40 terawatt-hours less, leaving roughly 150 TWh to be compensated for by other sources. Natural gas and solar each contributed about a third of this gap, with wind accounting for most of the remainder.\n\nSmall-scale solar, including rooftop installations, is estimated to have grown by 10 TWh and produced 91 TWh. This largely reduces demand on the grid but does not appear in the aggregated generation figures. Similarly, a number of data centers now run dedicated natural gas generators, which behave in a comparable manner and are excluded from the EIA analysis. These generators are significant because they may grow into a major source of carbon emissions, complicating the otherwise improving emissions picture.\n\nIndeed, emission numbers continue to improve. Coal use keeps falling, and renewables appear on track to produce over a quarter of US electricity in 2026. Combined with nuclear power, the figures show that 43 percent of US electricity comes from sources that do not produce carbon emissions. A decade ago, solar accounted for less than one percent of generation and produced less than wood-powered facilities, while coal supplied nearly a third of the total and generated more than double the power of all renewables combined.\n\nThe pace of change is therefore quite dramatic, even if the US could be doing considerably more. The lesson for policymakers is that credible energy strategy must be built on market realities rather than nostalgia for the past. As the data demonstrate, subsidies may slow a decline but rarely reverse it, because they cannot alter the fundamental economics that drive investment. Understanding this distinction is essential for anyone who seeks to design effective policy in an era of rapid technological change.",
+   "source": {
+    "name": "Ars Technica",
+    "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main point of the passage?",
+     "options": [
+      "Coal's decline reflects market forces that policy rhetoric cannot easily reverse.",
+      "Natural gas has become the dominant source of US electricity.",
+      "Data centers are the primary cause of rising carbon emissions.",
+      "Solar power has completely replaced coal in the US grid."
+     ],
+     "answer": 0,
+     "explain": "全文以煤电下降与政策承诺的落差为主线，强调市场力量难以被口号逆转，故A正确。B项天然气只是填补缺口之一；C项数据中心是局部风险；D项“完全取代”绝对化，煤仍占15%。",
+     "evidence": "The contrast between these figures and the administration's repeated promises to support coal has been striking, prompting analysts to question whether policy rhetoric can truly reverse market trends.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, which source rose by over one percent?",
+     "options": [
+      "Natural gas",
+      "Wind",
+      "Solar",
+      "Nuclear"
+     ],
+     "answer": 2,
+     "explain": "原文明确指出例外是太阳能上升超一个百分点，煤下降1.5个百分点，故C正确。A项天然气、B项风能、D项核能均在“fraction of a percent”内保持稳定。",
+     "evidence": "The exceptions were solar, which rose by over a percent, and coal, which declined by 1.5 percent.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What does the passage say about small-scale solar?",
+     "options": [
+      "It is included in the EIA's aggregated figures.",
+      "It reduces grid demand but is not counted in generation totals.",
+      "It produced less electricity than wood-powered facilities.",
+      "It has declined compared with the previous year."
+     ],
+     "answer": 1,
+     "explain": "原文指出屋顶光伏降低电网需求但未出现在汇总发电数据中，故B正确。A项与“does not appear”矛盾；C项是十年前太阳能的对比，非小规模光伏；D项原文为增长10 TWh，非下降。",
+     "evidence": "This largely reduces demand on the grid but does not appear in the aggregated generation figures.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about data centers' gas generators?",
+     "options": [
+      "They are already the largest source of emissions.",
+      "They may weaken the accuracy of official emissions data.",
+      "They are regulated under the EIA analysis.",
+      "They produce less carbon than coal plants."
+     ],
+     "answer": 1,
+     "explain": "原文称这些自备发电机未被EIA计入，且可能成为主要排放源，暗示官方排放数据可能不完整，故B正确。A项“已最大”过度推断；C项与“excluded”相反；D项未比较排放量。",
+     "evidence": "These generators are significant because they may grow into a major source of carbon emissions, complicating the otherwise improving emissions picture.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "What does the word \"nostalgia\" most nearly mean in the passage?",
+     "options": [
+      "A longing for the past",
+      "A fear of the future",
+      "A distrust of statistics",
+      "A preference for technology"
+     ],
+     "answer": 0,
+     "explain": "nostalgia意为“怀旧、对过去的留恋”，文中指对煤炭时代的留恋，故A正确。B项“恐惧未来”与语境不符；C项“不信任数据”无依据；D项“偏好技术”偏离“past”的核心含义。",
+     "evidence": "The lesson for policymakers is that credible energy strategy must be built on market realities rather than nostalgia for the past.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "A closer look at the generation mix reveals that most sources held steady. Natural gas, nuclear, hydro, and wind remained within a [1] of a percent of their previous levels, with minor [2] attributable to rounding. The exceptions were solar, which rose by over a percent, and coal, which declined by 1.5 percent. Overall, the grid supplied 107 terawatt-hours more electricity than the year before, while coal produced 40 terawatt-hours less, leaving roughly 150 TWh to be [3] for by other sources. Natural gas and solar each contributed about a third of this gap, with wind accounting for most of the remainder.\n\nSmall-scale solar, including rooftop [4], is estimated to have grown by 10 TWh and produced 91 TWh. This largely reduces demand on the grid but does not appear in the [5] generation figures. Similarly, a number of data centers now run [6] natural gas generators, which behave in a [7] manner and are excluded from the EIA analysis. These generators are significant because they may grow into a major source of carbon emissions, complicating the otherwise improving emissions picture.\n\nIndeed, [8] numbers continue to improve. Coal use keeps falling, and renewables appear on track to produce over a quarter of US electricity in 2026. Combined with nuclear power, the figures show that 43 percent of US electricity comes from sources that do not produce carbon emissions.\n\nA decade ago, solar [9] for less than one percent of generation and produced less than wood-powered facilities, while coal supplied nearly a third of the total and generated more than double the power of all renewables [10]. The pace of change is therefore quite dramatic, even if the US could be doing considerably more.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "accounted"
+    },
+    {
+     "label": "B",
+     "word": "aggregated"
+    },
+    {
+     "label": "C",
+     "word": "bachelor"
+    },
+    {
+     "label": "D",
+     "word": "combined"
+    },
+    {
+     "label": "E",
+     "word": "comparable"
+    },
+    {
+     "label": "F",
+     "word": "compensated"
+    },
+    {
+     "label": "G",
+     "word": "dedicated"
+    },
+    {
+     "label": "H",
+     "word": "differences"
+    },
+    {
+     "label": "I",
+     "word": "emission"
+    },
+    {
+     "label": "J",
+     "word": "energetic"
+    },
+    {
+     "label": "K",
+     "word": "fraction"
+    },
+    {
+     "label": "L",
+     "word": "installations"
+    },
+    {
+     "label": "M",
+     "word": "intimidate"
+    },
+    {
+     "label": "N",
+     "word": "location"
+    },
+    {
+     "label": "O",
+     "word": "notification"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "fraction",
+     "lower": "fraction",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "K",
+     "gloss": "小部分；片断；分数",
+     "context": "Natural gas, nuclear, hydro, and wind remained within a fraction of a percent of their previous levels, with minor [2] attributable to rounding."
+    },
+    {
+     "index": 2,
+     "word": "differences",
+     "lower": "differences",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "H",
+     "gloss": "差别；差；分歧",
+     "context": "Natural gas, nuclear, hydro, and wind remained within a [1] of a percent of their previous levels, with minor differences attributable to rounding."
+    },
+    {
+     "index": 3,
+     "word": "compensated",
+     "lower": "compensated",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "弥补，补偿",
+     "context": "Overall, the grid supplied 107 terawatt-hours more electricity than the year before, while coal produced 40 terawatt-hours less, leaving roughly 150 TWh to be compensated for by other sources."
+    },
+    {
+     "index": 4,
+     "word": "installations",
+     "lower": "installations",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "安装，就任",
+     "context": "Small-scale solar, including rooftop installations, is estimated to have grown by 10 TWh and produced 91 TWh."
+    },
+    {
+     "index": 5,
+     "word": "aggregated",
+     "lower": "aggregated",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "B",
+     "gloss": "总计的， 合计的；n 总数，合计；vt  总计达， 合计； 使聚集， 使积聚",
+     "context": "This largely reduces demand on the grid but does not appear in the aggregated generation figures."
+    },
+    {
+     "index": 6,
+     "word": "dedicated",
+     "lower": "dedicated",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "G",
+     "gloss": "奉献；献身",
+     "context": "Similarly, a number of data centers now run dedicated natural gas generators, which behave in a [7] manner and are excluded from the EIA analysis."
+    },
+    {
+     "index": 7,
+     "word": "comparable",
+     "lower": "comparable",
+     "pos": "adj",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "可比较的； 类似的； 比得上的",
+     "context": "Similarly, a number of data centers now run [6] natural gas generators, which behave in a comparable manner and are excluded from the EIA analysis."
+    },
+    {
+     "index": 8,
+     "word": "emission",
+     "lower": "emission",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "I",
+     "gloss": "排放，辐射",
+     "context": "These generators are significant because they may grow into a major source of carbon emissions, complicating the otherwise improving emissions picture."
+    },
+    {
+     "index": 9,
+     "word": "accounted",
+     "lower": "accounted",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "记述；解释；帐目",
+     "context": "A decade ago, solar accounted for less than one percent of generation and produced less than wood-powered facilities, while coal supplied nearly a third of the total and generated more than double the power of all renewables [10]."
+    },
+    {
+     "index": 10,
+     "word": "combined",
+     "lower": "combined",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "D",
+     "gloss": "联合，结合",
+     "context": "A decade ago, solar [9] for less than one percent of generation and produced less than wood-powered facilities, while coal supplied nearly a third of the total and generated more than double the power of all renewables combined."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Ars Technica",
+  "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+  "long_sentences": [
+   {
+    "en": "The US has recently seen the construction of a number of data centers that are running dedicated natural gas generators, which behave in a similar manner; currently, those are not included in the EIA analysis.Those generators are significant because they may grow to become a major source of carbon emissions.",
+    "words": 50
+   },
+   {
+    "en": "The added demand is being met by a mix of generating sources—though despite the Trump administration’s promises, coal use is down by over six percent, dropping it to just 15 percent of the overall generation.",
+    "words": 35
+   },
+   {
+    "en": "Natural gas, nuclear, hydro, and wind were all within a fraction of a percent of where they were the year prior, with any apparent differences due rounding to the nearest integer.",
+    "words": 31
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-29T12:09:35",
+ "difficulty": {
+  "score": 87,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 335,
+    "asl": 12.4,
+    "flesch": 63.4,
+    "fkgl": 7.5,
+    "long_sent": 0.0,
+    "beyond": 0.063,
+    "in_band": true,
+    "score": 94
+   },
+   {
+    "type": "passage_listening",
+    "words": 304,
+    "asl": 17.9,
+    "flesch": 39.0,
+    "fkgl": 12.3,
+    "long_sent": 0.0,
+    "beyond": 0.049,
+    "in_band": false,
+    "score": 58
+   },
+   {
+    "type": "reading",
+    "words": 427,
+    "asl": 21.4,
+    "flesch": 39.1,
+    "fkgl": 13.1,
+    "long_sent": 0.1,
+    "beyond": 0.044,
+    "in_band": true,
+    "score": 96
+   },
+   {
+    "type": "banked_cloze",
+    "words": 275,
+    "asl": 19.6,
+    "flesch": 42.0,
+    "fkgl": 12.3,
+    "long_sent": 0.071,
+    "beyond": 0.044,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 87（接近六级），与六级区间有偏差。"
+}
