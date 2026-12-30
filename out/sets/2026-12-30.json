@@ -1,0 +1,516 @@
+{
+ "id": "2026-12-30",
+ "date": "2026-12-30",
+ "title": "13 standout health stories in 2026, from curing diabetes to recording the brain in the 'twilight' between life and death",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 724,
+  "sentences": 32,
+  "avg_sentence_len": 22.6,
+  "flesch_ease": 44.9,
+  "flesch_grade": 12.6,
+  "hard_word_ratio": 0.097,
+  "long_sent_ratio": 0.25,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "两名大学生在校园咖啡厅讨论是否参加一项关于抗生素使用认知的在线调查。",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hey, Mark, did you see the email from the student health center? They're recruiting volunteers for a survey on how young people use antibiotics."
+    },
+    {
+     "sp": "M",
+     "en": "I did, but I'm not sure it's worth my time. Most of these surveys just ask obvious questions and then conclude that people need to be more careful."
+    },
+    {
+     "sp": "W",
+     "en": "That's a fair concern, but this one seems different. It's run by the public health department, and they're specifically looking at whether students finish their full courses or stop when they feel better."
+    },
+    {
+     "sp": "M",
+     "en": "Okay, that's actually relevant. I remember my roommate stopped taking his antibiotics halfway through because he felt fine, and then he got sick again a week later."
+    },
+    {
+     "sp": "W",
+     "en": "Exactly! That's the kind of behavior that fuels resistance. The survey also asks whether people have ever taken antibiotics without a prescription, which is surprisingly common among international students."
+    },
+    {
+     "sp": "M",
+     "en": "True. I've heard friends say they brought antibiotics from home and just use them when they catch a cold. They don't realize it's useless against viruses."
+    },
+    {
+     "sp": "W",
+     "en": "And that's precisely the misconception the survey wants to measure. The researchers are hoping the data will help them design better awareness campaigns on campus."
+    },
+    {
+     "sp": "M",
+     "en": "Alright, you've convinced me. But how long does it take? I've got a paper due next week."
+    },
+    {
+     "sp": "W",
+     "en": "About fifteen minutes, and it's anonymous. You can do it online anytime before Friday. They're also offering a small discount at the bookstore for participants."
+    },
+    {
+     "sp": "M",
+     "en": "That's a nice bonus. I'll sign up tonight. Do they need any specific background?"
+    },
+    {
+     "sp": "W",
+     "en": "No, anyone who's taken antibiotics in the past year qualifies. I think they want a mix of science and non-science majors."
+    },
+    {
+     "sp": "M",
+     "en": "Good. I'll forward the link to my study group too. Maybe we can compare notes afterward."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "A new policy on prescribing antibiotics at the health center",
+      "A campus survey on antibiotic use among students",
+      "The risks of buying antibiotics online",
+      "A research paper on antibiotic resistance"
+     ],
+     "answer": 1,
+     "explain": "对话围绕学生健康中心招募抗生素使用调查志愿者展开，女士介绍调查内容并说服男士参加，故A正确。B项“新政策”未提及；C项“网上购药风险”只是男士提到的个别现象；D项“研究论文”是男士的作业，与调查无关。",
+     "evidence": "They're recruiting volunteers for a survey on how young people use antibiotics."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What does the woman say the survey specifically examines?",
+     "options": [
+      "Which antibiotics are most commonly prescribed",
+      "How many students have chronic diseases",
+      "Whether students complete their full antibiotic courses",
+      "How often students visit the health center"
+     ],
+     "answer": 2,
+     "explain": "女士明确说调查关注学生是完成整个疗程还是感觉好转就停药，A项为同义改写。B项“慢性病”未提；C项“最常开的抗生素”非调查重点；D项“就诊频率”无依据。",
+     "evidence": "they're specifically looking at whether students finish their full courses or stop when they feel better."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the man's roommate?",
+     "options": [
+      "He stopped medication early and relapsed",
+      "He never took any antibiotics",
+      "He bought antibiotics from abroad",
+      "He was allergic to antibiotics"
+     ],
+     "answer": 0,
+     "explain": "男士说室友中途停药后一周又病了，可推知停药导致复发，A项正确。B项与事实相反；C项是其他国际学生的做法，非室友；D项“过敏”未提及。",
+     "evidence": "I remember my roommate stopped taking his antibiotics halfway through because he felt fine, and then he got sick again a week later."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the man's attitude toward the survey at the end?",
+     "options": [
+      "He is willing to participate",
+      "He remains strongly opposed",
+      "He is indifferent to the reward",
+      "He doubts the survey's anonymity"
+     ],
+     "answer": 0,
+     "explain": "男士最后说“你已说服我”并打算今晚报名，还愿转发链接，表明愿意参加，A正确。B项与“说服”矛盾；C项他提到书店折扣是“不错的额外收获”；D项未质疑匿名性。",
+     "evidence": "Alright, you've convinced me. But how long does it take?"
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When we think of medical breakthroughs, we often imagine a single dramatic moment: a new drug that cures a disease overnight or a surgical technique that transforms a patient's life in a matter of hours. But the reality of medical progress is usually far less cinematic than such popular images suggest. Most advances emerge from years of incremental research conducted by large teams of scientists, and many promising ideas fail before they ever reach patients in clinical settings. Take the case of cellular therapies for type 1 diabetes as an instructive example. For decades, scientists have known that replacing the insulin-producing cells destroyed by the disease could, in theory, restore normal blood sugar control and free patients from daily injections. Yet turning that theory into a practical treatment has proven extraordinarily difficult for reasons that are both biological and logistical. Early attempts faced two major obstacles: the body's immune system often attacked the transplanted cells, and the supply of donor cells was severely limited by the scarcity of suitable organ donors. Recent developments have begun to address both problems in promising ways. Researchers have engineered cells that are less likely to trigger an immune response, and they have found ways to generate insulin-producing cells from stem cells in the laboratory, potentially removing the dependence on donors altogether. Clinical trials are now underway, and while no one is declaring victory yet, the mood among specialists has shifted from skepticism to cautious optimism. This pattern is familiar across nearly every branch of medicine. Progress rarely arrives as a sudden revolution; it accumulates through small, often unglamorous steps that may take decades to bear fruit. The challenge for the public and for policymakers is to appreciate this gradual process, to support long-term research, and to resist the temptation to dismiss fields that have not yet delivered a cure. After all, the history of medicine suggests that today's disappointment may well become tomorrow's breakthrough."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the main idea of the passage?",
+     "options": [
+      "Medical progress usually comes through gradual, cumulative steps",
+      "Type 1 diabetes will soon be cured by stem cells",
+      "Public expectations of medicine are too high",
+      "Clinical trials are the only way to validate treatments"
+     ],
+     "answer": 0,
+     "explain": "短文以糖尿病细胞疗法为例说明医学进步通常是渐进积累而非戏剧性突破，A正确。B项“很快治愈”是过度推断；C项“公众期望过高”只是末段提及的挑战之一，非主旨；D项“唯一途径”绝对化且非重点。",
+     "evidence": "Most advances emerge from years of incremental research conducted by large teams of scientists, and many promising ideas fail before they ever reach patients in clinical settings."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What were the two main obstacles to early cellular therapies for diabetes?",
+     "options": [
+      "Immune rejection and limited donor cells",
+      "High cost and long surgery time",
+      "Lack of funding and public opposition",
+      "Poor blood sugar monitoring and side effects"
+     ],
+     "answer": 0,
+     "explain": "原文明确指出早期尝试面临两大障碍：免疫系统攻击移植细胞和供体细胞严重不足，A项为同义概括。B项“费用和手术时间”未提；C项“资金和公众反对”无依据；D项“血糖监测和副作用”非所指障碍。",
+     "evidence": "Early attempts faced two major obstacles: the body's immune system often attacked the transplanted cells, and the supply of donor cells was severely limited by the scarcity of suitable organ donors."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about specialists' current view of diabetes cell therapy?",
+     "options": [
+      "They are cautiously hopeful about its prospects",
+      "They are convinced it will fail",
+      "They believe it is already a proven cure",
+      "They think it is irrelevant to other diseases"
+     ],
+     "answer": 0,
+     "explain": "原文说专家情绪从怀疑转向“谨慎乐观”，A项为同义改写。B项与“乐观”矛盾；C项“已证实治愈”过度推断；D项“与其他疾病无关”无依据。",
+     "evidence": "the mood among specialists has shifted from skepticism to cautious optimism."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Slow Road to Medical Breakthroughs",
+   "passage": "Medical science often appears to advance in dramatic leaps, yet the reality is more modest. Breakthroughs rarely arrive as sudden revolutions; they accumulate through years of incremental research, during which many promising ideas fail before reaching patients. Understanding this gradual process is essential for both the public and policymakers, who must resist the temptation to dismiss fields that have not yet delivered a cure.\n\nThe history of type 1 diabetes illustrates this pattern. For decades, scientists have known that replacing the insulin-producing cells destroyed by the disease could, in theory, restore normal blood sugar control. Yet turning that theory into a treatment has proven extraordinarily difficult. Early attempts faced two major obstacles: the body's immune system often attacked the transplanted cells, and the supply of donor cells was severely limited. These barriers seemed insurmountable for a long time.\n\nRecent developments, however, have begun to address both problems. Researchers have engineered cells that are less likely to trigger an immune response, and they have found ways to generate insulin-producing cells from stem cells in the laboratory, potentially removing the dependence on donors. Clinical trials are now underway, and while no one is declaring victory yet, the mood among specialists has shifted from skepticism to cautious optimism. The trajectory of the field has changed, though challenges remain.\n\nThis pattern is familiar across medicine. Progress rarely arrives as a sudden revolution; it accumulates through small, often unglamorous steps. The challenge for the public and for policymakers is to appreciate this gradual process, to support long-term research, and to resist the temptation to dismiss fields that have not yet delivered a cure. After all, the history of medicine suggests that today's disappointment may well become tomorrow's breakthrough.\n\nYet the public narrative often exaggerates the speed of progress. News reports tend to highlight dramatic cures rather than the slow, uncertain work behind them. This mismatch between expectation and reality can undermine trust in science when promised breakthroughs fail to materialize. It also makes it harder to secure funding for incremental research, which is precisely the kind of work that eventually produces results. A more realistic understanding of how science advances would benefit everyone.\n\nInstitutions, too, must adapt. Funding agencies often prefer projects with clear, short-term outcomes, yet the most transformative advances may require decades of sustained investment. Researchers who pursue such work need resilience, because failure is the norm rather than the exception. Recognizing this, some funding bodies have begun to allocate resources to long-term programs, acknowledging that the path to discovery is rarely linear.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/health/13-standout-health-stories-in-2026-from-curing-diabetes-to-recording-the-brain-in-the-twilight-between-life-and-death"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main idea of the passage?",
+     "options": [
+      "Medical progress usually comes through gradual accumulation of research",
+      "Type 1 diabetes will soon be cured by stem cell therapy",
+      "Public expectations of medicine are excessively high",
+      "Clinical trials are the only way to validate new treatments"
+     ],
+     "answer": 0,
+     "explain": "文章以糖尿病细胞疗法为例，说明医学突破通常是渐进积累而非突然革命，A项为同义概括。B项“很快治愈”属过度推断；C项“公众期望过高”只是文中提及的挑战之一，非主旨；D项“唯一途径”绝对化且非重点。",
+     "evidence": "Breakthroughs rarely arrive as sudden revolutions; they accumulate through years of incremental research, during which many promising ideas fail before reaching patients.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What were the two main obstacles to early cellular therapies for diabetes?",
+     "options": [
+      "Insufficient funding and public opposition",
+      "High cost and lengthy surgical procedures",
+      "Immune rejection and limited donor cells",
+      "Poor blood sugar monitoring and side effects"
+     ],
+     "answer": 2,
+     "explain": "原文明确指出早期尝试面临两大障碍：免疫系统攻击移植细胞和供体细胞严重不足，C项为同义概括。A项“资金和公众反对”无依据；B项“费用和手术时间”未提；D项“血糖监测和副作用”非所指障碍。",
+     "evidence": "Early attempts faced two major obstacles: the body's immune system often attacked the transplanted cells, and the supply of donor cells was severely limited.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What have researchers recently done to address the donor shortage?",
+     "options": [
+      "Reduced the cost of transplantation",
+      "Increased the number of organ donors",
+      "Developed drugs to suppress the immune system",
+      "Generated insulin-producing cells from stem cells"
+     ],
+     "answer": 3,
+     "explain": "原文说研究人员已找到从干细胞生成产胰岛素细胞的方法，可能摆脱对供体的依赖，D项正确。A项“降低移植费用”无依据；B项“增加供体”未提；C项“免疫抑制药物”是旧有思路，非新进展。",
+     "evidence": "they have found ways to generate insulin-producing cells from stem cells in the laboratory, potentially removing the dependence on donors.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the public's perception of medical progress?",
+     "options": [
+      "It often overestimates the speed of breakthroughs",
+      "It is entirely shaped by funding agencies",
+      "It has no influence on research funding",
+      "It accurately reflects the gradual nature of science"
+     ],
+     "answer": 0,
+     "explain": "原文说公众叙事常夸大进步速度，期望与现实脱节会削弱信任，可推知公众往往高估突破速度，A项正确。B项“完全由资助机构塑造”绝对化；C项“无影响”与“更难获得资金”矛盾；D项“准确反映”与原文相反。",
+     "evidence": "Yet the public narrative often exaggerates the speed of progress.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word 'undermine' in paragraph 5 is closest in meaning to ______.",
+     "options": [
+      "Weaken",
+      "Strengthen",
+      "Reveal",
+      "Restore"
+     ],
+     "answer": 0,
+     "explain": "undermine意为“削弱、损害”，与weaken同义，A项正确。B项strengthen“加强”为反义；C项reveal“揭示”与语境不符；D项restore“恢复”方向相反。",
+     "evidence": "This mismatch between expectation and reality can undermine trust in science when promised breakthroughs fail to materialize.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "Early attempts faced two major obstacles: the body's immune system often attacked the transplanted cells, and the supply of donor cells was severely limited. These [1] seemed insurmountable for a long time.\n\nRecent developments, however, have begun to address both problems. Researchers have engineered cells that are less likely to trigger an [2] response, and they have found ways to generate insulin-producing cells from stem cells in the laboratory, potentially removing the [3] on donors. Clinical trials are now underway, and while no one is declaring victory yet, the mood among specialists has shifted from skepticism to cautious [4]. The trajectory of the field has changed, though challenges remain.\n\nThis pattern is familiar across medicine. Progress rarely arrives as a sudden revolution; it accumulates through small, often [5] steps. The challenge for the public and for policymakers is to appreciate this gradual process, to support long-term research, and to resist the [6] to dismiss fields that have not yet delivered a cure. After all, the history of medicine suggests that today's disappointment may well become tomorrow's breakthrough.\n\nYet the public narrative often [7] the speed of progress. News reports tend to highlight dramatic cures rather than the slow, uncertain work behind them. This mismatch between expectation and reality can undermine trust in science when promised breakthroughs fail to [8]. It also makes it harder to secure funding for incremental research, which is precisely the kind of work that eventually [9] results. A more realistic understanding of how science advances would benefit everyone.\n\nInstitutions, too, must adapt. Funding agencies often prefer projects with clear, short-term outcomes, yet the most transformative advances may require decades of [10] investment. Researchers who pursue such work need resilience, because failure is the norm rather than the exception.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "barriers"
+    },
+    {
+     "label": "B",
+     "word": "dependence"
+    },
+    {
+     "label": "C",
+     "word": "exaggerates"
+    },
+    {
+     "label": "D",
+     "word": "immune"
+    },
+    {
+     "label": "E",
+     "word": "malicious"
+    },
+    {
+     "label": "F",
+     "word": "materialize"
+    },
+    {
+     "label": "G",
+     "word": "obstacle"
+    },
+    {
+     "label": "H",
+     "word": "optimism"
+    },
+    {
+     "label": "I",
+     "word": "outfit"
+    },
+    {
+     "label": "J",
+     "word": "produces"
+    },
+    {
+     "label": "K",
+     "word": "slavery"
+    },
+    {
+     "label": "L",
+     "word": "sustained"
+    },
+    {
+     "label": "M",
+     "word": "temptation"
+    },
+    {
+     "label": "N",
+     "word": "tropical"
+    },
+    {
+     "label": "O",
+     "word": "unglamorous"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "barriers",
+     "lower": "barriers",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "栅栏，屏障；障碍",
+     "context": "These barriers seemed insurmountable for a long time."
+    },
+    {
+     "index": 2,
+     "word": "immune",
+     "lower": "immune",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "免疫的， 有免疫力的， 不受影响的； 免除的， 豁免的",
+     "context": "Early attempts faced two major obstacles: the body's immune system often attacked the transplanted cells, and the supply of donor cells was severely limited."
+    },
+    {
+     "index": 3,
+     "word": "dependence",
+     "lower": "dependence",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "B",
+     "gloss": "",
+     "context": "Researchers have engineered cells that are less likely to trigger an [2] response, and they have found ways to generate insulin-producing cells from stem cells in the laboratory, potentially removing the dependence on donors."
+    },
+    {
+     "index": 4,
+     "word": "optimism",
+     "lower": "optimism",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "乐观",
+     "context": "Clinical trials are now underway, and while no one is declaring victory yet, the mood among specialists has shifted from skepticism to cautious optimism."
+    },
+    {
+     "index": 5,
+     "word": "unglamorous",
+     "lower": "unglamorous",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "Progress rarely arrives as a sudden revolution; it accumulates through small, often unglamorous steps."
+    },
+    {
+     "index": 6,
+     "word": "temptation",
+     "lower": "temptation",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "M",
+     "gloss": "诱惑，引诱",
+     "context": "The challenge for the public and for policymakers is to appreciate this gradual process, to support long-term research, and to resist the temptation to dismiss fields that have not yet delivered a cure."
+    },
+    {
+     "index": 7,
+     "word": "exaggerates",
+     "lower": "exaggerates",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "C",
+     "gloss": "夸张",
+     "context": "Yet the public narrative often exaggerates the speed of progress."
+    },
+    {
+     "index": 8,
+     "word": "materialize",
+     "lower": "materialize",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "F",
+     "gloss": "实现",
+     "context": "This mismatch between expectation and reality can undermine trust in science when promised breakthroughs fail to materialize."
+    },
+    {
+     "index": 9,
+     "word": "produces",
+     "lower": "produces",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "J",
+     "gloss": "生产；产生；展现",
+     "context": "It also makes it harder to secure funding for incremental research, which is precisely the kind of work that eventually produces results."
+    },
+    {
+     "index": 10,
+     "word": "sustained",
+     "lower": "sustained",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "L",
+     "gloss": "维持",
+     "context": "Funding agencies often prefer projects with clear, short-term outcomes, yet the most transformative advances may require decades of sustained investment."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/health/13-standout-health-stories-in-2026-from-curing-diabetes-to-recording-the-brain-in-the-twilight-between-life-and-death",
+  "long_sentences": [
+   {
+    "en": "In 2026, a rat-borne virus sparked infections on a cruise ship, screwworms cropped up in U.S. cows and dogs for the first time in decades, microscopic parasites infiltrated the lettuce supply, measles is officially back in the U.S. and mpox (formerly known as monkeypox) may be here to stay .",
+    "words": 50
+   },
+   {
+    "en": "In our series called \" A silent pandemic ,\" Live Science explores why that cash has been so motivating to clinicians, how it shifts the dynamic between doctors and patients, and whether a similar strategy could work in the United States.",
+    "words": 41
+   },
+   {
+    "en": "In a fascinating interview, Live Science spoke with ICU doctor and neuroscientist Dr. Tarvez Tucker about what happens in the brains of patients on the brink of death, after which the brain either shuts down or bounces back.",
+    "words": 38
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-30T10:30:32",
+ "difficulty": {
+  "score": 78,
+  "level": "接近六级",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 285,
+    "asl": 10.6,
+    "flesch": 67.9,
+    "fkgl": 6.4,
+    "long_sent": 0.0,
+    "beyond": 0.102,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "passage_listening",
+    "words": 319,
+    "asl": 22.8,
+    "flesch": 35.2,
+    "fkgl": 14.0,
+    "long_sent": 0.286,
+    "beyond": 0.082,
+    "in_band": false,
+    "score": 64
+   },
+   {
+    "type": "reading",
+    "words": 419,
+    "asl": 16.8,
+    "flesch": 39.0,
+    "fkgl": 12.0,
+    "long_sent": 0.08,
+    "beyond": 0.076,
+    "in_band": true,
+    "score": 82
+   },
+   {
+    "type": "banked_cloze",
+    "words": 292,
+    "asl": 16.2,
+    "flesch": 41.2,
+    "fkgl": 11.5,
+    "long_sent": 0.111,
+    "beyond": 0.079,
+    "in_band": true,
+    "score": 87
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 78（接近六级），与六级区间有偏差。"
+}
