@@ -1,0 +1,51 @@
+{
+ "id": "daily-2026-12-31",
+ "kind": "science",
+ "source": "daily",
+ "date": "2026-12-31",
+ "source_label": "每日一文 · Live Science",
+ "title_en": "Eating undercooked bear meat caused a hunter's respiratory failure — Diagnostic dilemma",
+ "title_zh": "食用未煮熟的熊肉导致猎人呼吸衰竭——诊断难题",
+ "minutes": 4,
+ "paragraphs": [
+  {
+   "en": "The symptoms: The man visited the hospital after having fever and muscle pain for five days. Additionally, he told doctors that one week prior to his hospital visit, he had experienced abdominal discomfort, vomiting and watery diarrhea that lasted for five days.",
+   "zh": "症状：该男子在发烧和肌肉疼痛五天后到医院就诊。此外，他告诉医生，在就医前一周，他曾出现腹部不适、呕吐和水样腹泻，持续了五天。"
+  },
+  {
+   "en": "What happened next: Upon admission, the patient's temperature was 102.9 degrees Fahrenheit (39.4 degrees Celsius) and his heartbeat was rapid at 130 beats per minute, whereas a normal resting heart rate is about 60 to 100 bpm. His blood pressure was lower than normal, and his calves and forearms were swollen. Blood tests showed that he had unusually high levels of eosinophils, a type of white blood cell that fights infection.",
+   "zh": "接下来发生了什么：入院时，患者的体温为102.9华氏度（39.4摄氏度），心率偏快，为每分钟130次，而正常静息心率为每分钟约60至100次。他的血压低于正常水平，小腿和前臂肿胀。血液检查显示，他的嗜酸性粒细胞（一种对抗感染的白细胞）水平异常高。"
+  },
+  {
+   "en": "The patient told doctors that, one week prior to hospital admission, he was at a campsite and had eaten meat from a brown bear ( Ursus arctos californicus ) that was cooked rare, doctors wrote in a report of the case . The man added that around 20 to 30 other people had also eaten that meat, but he did not say if they also became ill.",
+   "zh": "医生在病例报告中写道，患者告诉医生，在入院前一周，他在一个露营地吃过未煮熟的棕熊（ Ursus arctos californicus ）肉。该男子补充说，还有大约20至30人也食用了该肉，但他没有说明这些人是否也生病了。"
+  },
+  {
+   "en": "The diagnosis: The doctors suspected that he had swallowed a type of parasitic roundworm in the Trichinella genus. These parasites are commonly found in wild carnivorous mammals such as bears, wild boars and walruses.",
+   "zh": "诊断结果：医生怀疑他吞下了一种属于旋毛虫属的寄生性蛔虫。这些寄生虫常见于熊、野猪和海象等野生食肉哺乳动物体内。"
+  },
+  {
+   "en": "Trichinella parasites can infect humans if a person eats contaminated meat that is undercooked, causing a disease called trichinellosis . Additional testing of the man's body fluids identified proteins and antibodies that confirmed the presence of Trichinella parasites. The man's family then brought in leftover bear meat for testing, and a laboratory analysis detected Trichinella murrelli , a species within the Trichinella genus.",
+   "zh": "如果人们食用了未煮熟的受污染肉类，旋毛虫寄生虫就可能感染人类，从而导致一种名为旋毛虫病的疾病。对该男子体液的进一步检测发现了能够确认存在旋毛虫寄生虫的蛋白质和抗体。随后，该男子的家人将剩余的熊肉送去检测，实验室分析检测到了旋毛虫属中的一个物种——鼠旋毛虫。"
+  },
+  {
+   "en": "In their wild animal hosts, Trichinella worms produce larvae that hide in muscle tissue inside protective shells, called cysts. When this muscle tissue is eaten, encysted Trichinella larvae are released by digestive liquids in the stomach, leading to symptoms that include fever, diarrhea, nausea and abdominal pain. The unsheathed parasites then migrate into the new host's muscle tissue, causing myositis, or inflammation of the muscles. Serious infections with a heavy load of parasites can affect the muscles that control movement, breathing and heartbeat, and can thereby be fatal.",
+   "zh": ""
+  },
+  {
+   "en": "According to the Massachusetts Division of Fisheries and Wildlife , bear meat must be cooked to an internal temperature of at least 165 F (74 C) for at least three minutes in order to kill any parasites and make the meat safe to eat.",
+   "zh": "根据马萨诸塞州渔业和野生动物管理局的规定，熊肉必须加热至内部温度至少达到165华氏度（74摄氏度）并持续至少三分钟，以杀死所有寄生虫，使肉类安全食用。"
+  },
+  {
+   "en": "The treatment: Doctors gave the man albendazole , a broad-spectrum medicine for eliminating parasitic worms. But his infection was severe, and even after he began taking the medication, the parasites started affecting the muscles of his diaphragm.",
+   "zh": "治疗方法：医生给该男子服用了一种广谱药物——阿苯达唑，用于消灭寄生虫。但他的感染很严重，即使在开始服药后，寄生虫也开始影响他的膈肌。"
+  },
+  {
+   "en": "Four days after the patient's hospital admission, he developed acute respiratory distress and was moved into the intensive care unit and placed on a ventilator to help him breathe. The hospital monitored his status and continued administering the anti-parasite drug, and his condition gradually improved. After eight days, he was able to breathe without the ventilator, although he still required supplemental oxygen.",
+   "zh": "患者入院四天后出现急性呼吸窘迫，被转移到重症监护病房，并使用呼吸机辅助呼吸。医院监测了他的病情，并继续给他使用抗寄生虫药物，他的病情逐渐好转。八天后，他能够在没有呼吸机的情况下呼吸，但仍需要补充氧气。"
+  }
+ ],
+ "vocab": [],
+ "translator": "mt",
+ "url": "https://www.livescience.com/health/eating-undercooked-bear-meat-caused-a-hunters-respiratory-failure-diagnostic-dilemma"
+}

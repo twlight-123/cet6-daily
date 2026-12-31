@@ -1,0 +1,528 @@
+{
+ "id": "2026-12-31",
+ "date": "2026-12-31",
+ "title": "Eating undercooked bear meat caused a hunter's respiratory failure — Diagnostic dilemma",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 693,
+  "sentences": 29,
+  "avg_sentence_len": 23.9,
+  "flesch_ease": 40.2,
+  "flesch_grade": 13.6,
+  "hard_word_ratio": 0.113,
+  "long_sent_ratio": 0.172,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 98
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "A university student visits a campus health center to discuss symptoms after a camping trip.",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Good morning, Dr. Patel. I'm sorry to bother you, but I've been feeling terrible since I got back from a camping trip last weekend."
+    },
+    {
+     "sp": "M",
+     "en": "No need to apologize, Emma. Tell me what's going on. What symptoms have you noticed?"
+    },
+    {
+     "sp": "W",
+     "en": "Well, it started with a fever and muscle aches about three days ago. I also had some stomach trouble—nausea and diarrhea—but that seems to have eased off now."
+    },
+    {
+     "sp": "M",
+     "en": "Fever, muscle pain, and gastrointestinal symptoms after a camping trip. That's a classic triad for several foodborne or waterborne infections. Did you eat anything unusual while you were out there?"
+    },
+    {
+     "sp": "W",
+     "en": "We cooked most of our meals, but one night a friend brought some homemade jerky he'd made from deer meat. He said he'd smoked it himself. I had a few pieces."
+    },
+    {
+     "sp": "M",
+     "en": "Homemade jerky from wild game. That's a potential source of parasites, especially if the meat wasn't properly cooked or cured. Did anyone else who ate it get sick?"
+    },
+    {
+     "sp": "W",
+     "en": "Actually, yes. Two other people in our group have had similar symptoms—fever and muscle pain. One of them went to the emergency room yesterday because his calf muscles were so swollen he could hardly walk."
+    },
+    {
+     "sp": "M",
+     "en": "Swollen calves and fever after eating wild game—that raises a red flag for trichinellosis, a parasitic infection. We should run some blood tests to check your eosinophil levels. High eosinophils often indicate a parasitic infection."
+    },
+    {
+     "sp": "W",
+     "en": "Is that serious? I mean, can it be treated?"
+    },
+    {
+     "sp": "M",
+     "en": "It's treatable with anti-parasitic medication, but the key is early diagnosis. If the parasites migrate to muscle tissue, they can cause inflammation and, in severe cases, affect breathing muscles. So I'm glad you came in promptly."
+    },
+    {
+     "sp": "W",
+     "en": "I was worried it might just be a bad flu. I didn't realize food could cause something like this."
+    },
+    {
+     "sp": "M",
+     "en": "Many people don't. The important thing is that you mentioned the jerky—that detail helps us narrow down the cause. I'll order the tests and also notify the county health department, since others may have been exposed."
+    },
+    {
+     "sp": "W",
+     "en": "Should I warn my friends to get checked too?"
+    },
+    {
+     "sp": "M",
+     "en": "Absolutely. Anyone who shared that jerky should be evaluated, even if they feel fine now. Parasitic infections can sometimes take weeks to show symptoms."
+    },
+    {
+     "sp": "W",
+     "en": "Okay, I'll text them right away. Thank you, doctor."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The risks of camping in remote areas without medical supplies.",
+      "The proper methods for cooking wild game meat.",
+      "The diagnosis and prevention of a foodborne parasitic infection.",
+      "The symptoms and treatment of a common seasonal flu."
+     ],
+     "answer": 2,
+     "explain": "对话围绕学生食用自制鹿肉干后出现症状，医生怀疑寄生虫感染并讨论诊断与预防，故A正确。B项只是提及烹饪方式，非主旨；C项露营风险非核心；D项流感是学生猜测，医生已排除。",
+     "evidence": "Swollen calves and fever after eating wild game—that raises a red flag for trichinellosis, a parasitic infection."
+    },
+    {
+     "id": "l1_2",
+     "stem": "What food did the woman consume that may have caused her illness?",
+     "options": [
+      "Undercooked bear meat from a campsite.",
+      "Homemade jerky made from deer meat.",
+      "Raw fish caught during the camping trip.",
+      "Wild boar sausages purchased at a local market."
+     ],
+     "answer": 1,
+     "explain": "女士明确提到朋友带来的自制鹿肉干，故B正确。A项熊肉是原文案例，非对话内容；C项未提及；D项野猪肉香肠无依据。",
+     "evidence": "one night a friend brought some homemade jerky he'd made from deer meat."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What does the doctor imply about the woman's friends who also ate the jerky?",
+     "options": [
+      "They should be hospitalized immediately for severe infection.",
+      "They need to be tested even if they currently feel healthy.",
+      "They are unlikely to develop any symptoms because they ate less.",
+      "They should avoid all meat products for the next month."
+     ],
+     "answer": 1,
+     "explain": "医生强调所有吃过肉干的人都应接受检查，即使目前感觉良好，因为寄生虫感染症状可能延迟数周出现，故B正确。A项过度推断，未要求立即住院；C项与原文相反；D项无关。",
+     "evidence": "Anyone who shared that jerky should be evaluated, even if they feel fine now."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the doctor's attitude toward the woman's decision to seek medical help?",
+     "options": [
+      "Approving, because early diagnosis improves treatment outcomes.",
+      "Skeptical, because her symptoms are too mild to warrant concern.",
+      "Indifferent, since the condition is common and easily cured.",
+      "Alarmed, because the infection is highly contagious among humans."
+     ],
+     "answer": 0,
+     "explain": "医生表示“很高兴你及时来了”，并强调早期诊断的关键性，故A正确。B项与医生重视态度相反；C项医生并非漠不关心；D项寄生虫病不人传人，医生未表恐慌。",
+     "evidence": "It's treatable with anti-parasitic medication, but the key is early diagnosis."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "Foodborne parasitic infections are far more common than many people assume, yet they often go undiagnosed because their symptoms mimic ordinary illnesses. A recent report from the Centers for Disease Control and Prevention highlights that trichinellosis, a disease caused by roundworms of the genus Trichinella, affects about 15 people each year in the United States. While this number appears small, health officials warn that underreporting is likely, as mild cases are often mistaken for flu or gastroenteritis. The parasites are typically transmitted through the consumption of raw or undercooked meat from wild animals such as bears, wild boars, and walruses. In these hosts, the worms form cysts within muscle tissue. When humans eat contaminated meat, digestive juices release the larvae, which then migrate to the new host's muscles, causing inflammation known as myositis. Severe infections can impair the muscles controlling breathing and heartbeat, potentially leading to fatal complications. A critical challenge in controlling trichinellosis is public awareness. Many hunters and outdoor enthusiasts are unaware that freezing meat does not reliably kill Trichinella parasites, unlike some other foodborne pathogens. Proper cooking to an internal temperature of at least 165 degrees Fahrenheit is necessary to ensure safety. However, cultural traditions that involve consuming raw or lightly cooked meat continue to drive outbreaks, particularly in communities where such practices are deeply rooted. Health agencies emphasize that early detection is vital. When patients present with fever, muscle pain, and a history of wild game consumption, physicians should consider parasitic infection and order appropriate blood tests. Prompt treatment with anti-parasitic drugs can reduce the severity of symptoms and prevent long-term complications. As one epidemiologist noted, the key to managing these infections lies not only in medical intervention but also in educating the public about the risks associated with traditional food preparation methods."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The prevalence, transmission, and prevention of trichinellosis.",
+      "The decline of wild animal populations due to parasitic infections.",
+      "The effectiveness of freezing meat to kill foodborne pathogens.",
+      "The cultural significance of raw meat consumption in certain communities."
+     ],
+     "answer": 0,
+     "explain": "短文全面介绍了旋毛虫病的流行情况、传播途径和预防措施，故A正确。B项野生动物数量下降未提及；C项冷冻效果只是部分内容；D项文化习俗是原因之一，非主旨。",
+     "evidence": "A recent report from the Centers for Disease Control and Prevention highlights that trichinellosis, a disease caused by roundworms of the genus Trichinella, affects about 15 people each year in the United States."
+    },
+    {
+     "id": "l2_2",
+     "stem": "According to the passage, why might trichinellosis cases be underreported?",
+     "options": [
+      "Because the disease is not officially recognized by the CDC.",
+      "Because mild symptoms are often confused with common illnesses.",
+      "Because hunters are reluctant to report their own infections.",
+      "Because diagnostic tests are unavailable in most hospitals."
+     ],
+     "answer": 1,
+     "explain": "短文指出轻症常被误认为流感或肠胃炎，导致漏报，故B正确。A项CDC已确认病例；C项猎人隐瞒未提及；D项检测不可及与原文不符。",
+     "evidence": "While this number appears small, health officials warn that underreporting is likely, as mild cases are often mistaken for flu or gastroenteritis."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about freezing meat as a preventive measure?",
+     "options": [
+      "It is as effective as cooking for killing Trichinella larvae.",
+      "It is insufficient to eliminate the risk of trichinellosis.",
+      "It is recommended only for meat from domestic animals.",
+      "It is the primary method used by hunters to preserve game."
+     ],
+     "answer": 1,
+     "explain": "短文明确说冷冻不能可靠杀死旋毛虫，必须彻底烹饪，故B正确。A项与原文相反；C项未提及仅限家畜；D项猎人主要保存方法未涉及。",
+     "evidence": "Many hunters and outdoor enthusiasts are unaware that freezing meat does not reliably kill Trichinella parasites, unlike some other foodborne pathogens."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "A Rare Case of Trichinellosis Highlights Diagnostic Challenges",
+   "passage": "When a man sought hospital care after five days of fever and muscle pain, few suspected his illness stemmed from a campsite meal. He reported that a week before admission he had experienced abdominal discomfort, vomiting, and watery diarrhea lasting five days. On examination, his temperature reached 102.9 degrees Fahrenheit, his heart rate was 130 beats per minute, and his blood pressure was abnormally low. Blood tests revealed elevated eosinophils, a type of white blood cell that combats infection. The patient then disclosed that one week before hospitalization he had eaten meat from a brown bear at a campsite. The meat had been cooked rare. He added that roughly 20 to 30 others had also consumed the meat, though he did not know whether they had fallen ill. Doctors suspected he had ingested a parasitic roundworm of the Trichinella genus, which commonly inhabits wild carnivorous mammals such as bears, wild boars, and walruses. Trichinella parasites infect humans when a person eats contaminated meat that is undercooked, causing trichinellosis. more testing of the man's body fluids identified proteins and antibodies confirming the parasites' presence. His family then brought in leftover bear meat, and laboratory analysis detected Trichinella murrelli, a species within the genus. In their wild hosts, these worms produce larvae that hide in muscle tissue inside protective shells called cysts. When that tissue is eaten, digestive liquids release the larvae, which migrate into the new host's muscles, causing myositis, or muscle inflammation. Serious infections with a heavy parasite load can affect the muscles controlling movement, breathing, and heartbeat, and can thereby be fatal. According to the Massachusetts Division of Fisheries and Wildlife, bear meat must be cooked to an internal temperature of at least 165 degrees Fahrenheit for at least three minutes to kill any parasites and make the meat safe to eat. Doctors treated the man with albendazole, a broad-spectrum medicine for eliminating parasitic worms. But his infection was severe, and even after he began taking the medication, the parasites started affecting the muscles of his diaphragm. Four days after admission, the patient developed acute respiratory distress and was moved to the intensive care unit, where he was placed on a ventilator to help him breathe. The hospital monitored his status and continued administering the anti-parasite drug, and his condition gradually improved. After eight days, he could breathe without the ventilator, although he still needed supplemental oxygen. He was discharged 24 days after admission and continued taking albendazole and the steroid prednisone, which helps reduce inflammation. At a one-month follow-up, he reported persistent fatigue and shortness of breath on exertion, but by the two-month visit he had fully recovered. There are seven species in the Trichinella genus, and the parasites are found on every continent except Antarctica. Yet recorded trichinellosis cases in humans remain very low, with about 15 people diagnosed per year in the United States and 10,000 cases confirmed annually worldwide, according to the Centers for Disease Control and Prevention. Outbreaks have generally been linked to cultural habits involving consumption of raw or undercooked meat, scientists reported in a 2026 study. After the man was diagnosed, the California Department of Public Health investigated the effect of the contaminated bear meat on the other people who had eaten it. Officials found that about 26 people in that group experienced gut pain and diarrhea after the meal, although only the hospitalized man developed respiratory failure. The case underscores the importance of prompt recognition and thorough cooking in preventing severe outcomes.",
+   "source": {
+    "name": "Live Science",
+    "url": "https://www.livescience.com/health/eating-undercooked-bear-meat-caused-a-hunters-respiratory-failure-diagnostic-dilemma"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "The global spread of Trichinella and its animal hosts.",
+      "The proper cooking methods for wild game meat.",
+      "The clinical course and public health response to a parasitic infection.",
+      "The effectiveness of albendazole in treating severe infections."
+     ],
+     "answer": 2,
+     "explain": "全文以一例熊肉导致的旋毛虫病为主线，详述症状、诊断、治疗及公共卫生调查，故C正确。A项分布是背景信息；B项烹饪方法仅部分提及；D项药物疗效是治疗细节，非主旨。",
+     "evidence": "When a man sought hospital care after five days of fever and muscle pain, few suspected his illness stemmed from a campsite meal.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did blood tests show about the patient upon admission?",
+     "options": [
+      "An abnormally high count of a type of white blood cell.",
+      "A dangerously low level of red blood cells.",
+      "The presence of Trichinella larvae in his bloodstream.",
+      "An elevated level of antibodies against bear meat."
+     ],
+     "answer": 0,
+     "explain": "原文明确血液检测显示嗜酸性粒细胞（一种白细胞）升高，故A正确。B项红细胞未提及；C项幼虫在血液中未直接检测；D项抗体检测是后续体液测试，非入院血检。",
+     "evidence": "Blood tests revealed elevated eosinophils, a type of white blood cell that combats infection.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "According to the passage, what is required to make bear meat safe?",
+     "options": [
+      "Freezing it at a very low temperature for several days.",
+      "Cooking it to an internal temperature of at least 165°F for three minutes.",
+      "Smoking it thoroughly until the meat is fully dried.",
+      "Soaking it in salt water overnight before cooking."
+     ],
+     "answer": 1,
+     "explain": "原文引用马萨诸塞州渔业与野生动物部门规定，熊肉必须烹饪至内部温度至少165华氏度并持续三分钟，故B正确。A项冷冻无效；C项烟熏未提及；D项盐水浸泡无依据。",
+     "evidence": "According to the Massachusetts Division of Fisheries and Wildlife, bear meat must be cooked to an internal temperature of at least 165 degrees Fahrenheit for at least three minutes to kill any parasites and make the meat safe to eat.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about the other people who ate the contaminated meat?",
+     "options": [
+      "Most of them developed severe respiratory failure requiring hospitalization.",
+      "Many experienced gastrointestinal symptoms but none had respiratory failure.",
+      "They all recovered fully without any medical treatment.",
+      "They were not affected because they ate the meat well-cooked."
+     ],
+     "answer": 1,
+     "explain": "原文指出约26人出现腹痛和腹泻，但只有住院男子发展为呼吸衰竭，故B正确。A项与原文相反；C项未提及全部康复；D项他们吃的肉也被污染，且未提烹饪方式。",
+     "evidence": "Officials found that about 26 people in that group experienced gut pain and diarrhea after the meal, although only the hospitalized man developed respiratory failure.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"prompt\" in the last sentence is closest in meaning to:",
+     "options": [
+      "Quick",
+      "Careful",
+      "Gradual",
+      "Reluctant"
+     ],
+     "answer": 0,
+     "explain": "prompt意为迅速的、及时的，与quick同义，故A正确。B项careful仔细的；C项gradual逐渐的；D项reluctant不情愿的，均不符语境。",
+     "evidence": "The case underscores the importance of prompt recognition and thorough cooking in preventing severe outcomes.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "He reported that a week before admission he had experienced abdominal discomfort, vomiting, and watery diarrhea lasting five days. On examination, his [1] reached 102.9 degrees Fahrenheit, his heart rate was 130 beats per minute, and his blood pressure was abnormally low. Blood tests revealed [2] levels of eosinophils, a type of white blood cell that combats infection.\n\nThe patient then [3] that one week prior to hospitalization he had eaten meat from a brown bear at a campsite. The meat had been cooked rare. He added that roughly 20 to 30 other people had also consumed the meat, though he did not know whether they had fallen ill.\n\nDoctors suspected that he had ingested a [4] roundworm of the Trichinella genus, which commonly inhabits wild [5] mammals such as bears, wild boars, and walruses. Trichinella parasites infect humans when a person eats [6] meat that is undercooked, causing a disease called trichinellosis. Additional testing of the man's body fluids identified proteins and antibodies that confirmed the [7] of the parasites. His family then brought in leftover bear meat, and laboratory [8] detected Trichinella murrelli, a species within the genus.\n\nIn their wild hosts, these worms produce larvae that hide in muscle tissue inside protective shells called cysts. When that tissue is eaten, digestive liquids release the larvae, which then [9] into the new host's muscles, causing myositis, or inflammation of the muscles. Serious infections with a heavy [10] load can affect the muscles that control movement, breathing, and heartbeat, and can thereby be fatal.\n\nAccording to the Massachusetts Division of Fisheries and Wildlife, bear meat must be cooked to an internal temperature of at least 165 degrees Fahrenheit for at least three minutes to kill any parasites and make the meat safe to eat.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "analysis"
+    },
+    {
+     "label": "B",
+     "word": "carnivorous"
+    },
+    {
+     "label": "C",
+     "word": "colonial"
+    },
+    {
+     "label": "D",
+     "word": "commence"
+    },
+    {
+     "label": "E",
+     "word": "contaminated"
+    },
+    {
+     "label": "F",
+     "word": "disclosed"
+    },
+    {
+     "label": "G",
+     "word": "elevated"
+    },
+    {
+     "label": "H",
+     "word": "existence"
+    },
+    {
+     "label": "I",
+     "word": "inanimate"
+    },
+    {
+     "label": "J",
+     "word": "migrate"
+    },
+    {
+     "label": "K",
+     "word": "parasite"
+    },
+    {
+     "label": "L",
+     "word": "parasitic"
+    },
+    {
+     "label": "M",
+     "word": "presence"
+    },
+    {
+     "label": "N",
+     "word": "shelter"
+    },
+    {
+     "label": "O",
+     "word": "temperature"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "temperature",
+     "lower": "temperature",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "On examination, his temperature reached 102.9 degrees Fahrenheit, his heart rate was 130 beats per minute, and his blood pressure was abnormally low."
+    },
+    {
+     "index": 2,
+     "word": "elevated",
+     "lower": "elevated",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "G",
+     "gloss": "提升，举起；使高兴",
+     "context": "Blood tests revealed elevated levels of eosinophils, a type of white blood cell that combats infection."
+    },
+    {
+     "index": 3,
+     "word": "disclosed",
+     "lower": "disclosed",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "F",
+     "gloss": "揭开，揭发；透露",
+     "context": "The patient then disclosed that one week prior to hospitalization he had eaten meat from a brown bear at a campsite."
+    },
+    {
+     "index": 4,
+     "word": "parasitic",
+     "lower": "parasitic",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "L",
+     "gloss": "",
+     "context": "Doctors suspected that he had ingested a parasitic roundworm of the Trichinella genus, which commonly inhabits wild [5] mammals such as bears, wild boars, and walruses."
+    },
+    {
+     "index": 5,
+     "word": "carnivorous",
+     "lower": "carnivorous",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "B",
+     "gloss": "",
+     "context": "Doctors suspected that he had ingested a [4] roundworm of the Trichinella genus, which commonly inhabits wild carnivorous mammals such as bears, wild boars, and walruses."
+    },
+    {
+     "index": 6,
+     "word": "contaminated",
+     "lower": "contaminated",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "E",
+     "gloss": "污染，弄脏",
+     "context": "Trichinella parasites infect humans when a person eats contaminated meat that is undercooked, causing a disease called trichinellosis."
+    },
+    {
+     "index": 7,
+     "word": "presence",
+     "lower": "presence",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "M",
+     "gloss": "出席，到场；在",
+     "context": "Additional testing of the man's body fluids identified proteins and antibodies that confirmed the presence of the parasites."
+    },
+    {
+     "index": 8,
+     "word": "analysis",
+     "lower": "analysis",
+     "pos": "n",
+     "tier": "cet4",
+     "label": "A",
+     "gloss": "分析，分解，解析",
+     "context": "His family then brought in leftover bear meat, and laboratory analysis detected Trichinella murrelli, a species within the genus."
+    },
+    {
+     "index": 9,
+     "word": "migrate",
+     "lower": "migrate",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "J",
+     "gloss": "移民，迁徙",
+     "context": "When that tissue is eaten, digestive liquids release the larvae, which then migrate into the new host's muscles, causing myositis, or inflammation of the muscles."
+    },
+    {
+     "index": 10,
+     "word": "parasite",
+     "lower": "parasite",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "K",
+     "gloss": "寄生生物； 寄生虫",
+     "context": "Trichinella parasites infect humans when a person eats [6] meat that is undercooked, causing a disease called trichinellosis."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "Live Science",
+  "url": "https://www.livescience.com/health/eating-undercooked-bear-meat-caused-a-hunters-respiratory-failure-diagnostic-dilemma",
+  "long_sentences": [
+   {
+    "en": "According to the Massachusetts Division of Fisheries and Wildlife , bear meat must be cooked to an internal temperature of at least 165 F (74 C) for at least three minutes in order to kill any parasites and make the meat safe to eat.",
+    "words": 44
+   },
+   {
+    "en": "The patient told doctors that, one week prior to hospital admission, he was at a campsite and had eaten meat from a brown bear ( Ursus arctos californicus ) that was cooked rare, doctors wrote in a report of the case .",
+    "words": 42
+   },
+   {
+    "en": "But the number of recorded trichinellosis cases in humans is very low, with about 15 people diagnosed per year in the United States and 10,000 cases confirmed annually worldwide, according to the Centers for Disease Control and Prevention (CDC).",
+    "words": 39
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2026-12-31T10:15:06",
+ "difficulty": {
+  "score": 72,
+  "level": "偏易（四级水平）",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 373,
+    "asl": 10.4,
+    "flesch": 71.6,
+    "fkgl": 5.9,
+    "long_sent": 0.0,
+    "beyond": 0.137,
+    "in_band": true,
+    "score": 70
+   },
+   {
+    "type": "passage_listening",
+    "words": 295,
+    "asl": 19.7,
+    "flesch": 29.4,
+    "fkgl": 14.0,
+    "long_sent": 0.133,
+    "beyond": 0.142,
+    "in_band": false,
+    "score": 59
+   },
+   {
+    "type": "reading",
+    "words": 571,
+    "asl": 20.4,
+    "flesch": 39.0,
+    "fkgl": 12.9,
+    "long_sent": 0.071,
+    "beyond": 0.112,
+    "in_band": false,
+    "score": 59
+   },
+   {
+    "type": "banked_cloze",
+    "words": 290,
+    "asl": 20.7,
+    "flesch": 44.3,
+    "fkgl": 12.2,
+    "long_sent": 0.071,
+    "beyond": 0.121,
+    "in_band": true,
+    "score": 100
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 72（偏易（四级水平）），与六级区间有偏差。"
+}
