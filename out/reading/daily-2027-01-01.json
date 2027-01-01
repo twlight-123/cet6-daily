@@ -1,0 +1,51 @@
+{
+ "id": "daily-2027-01-01",
+ "kind": "science",
+ "source": "daily",
+ "date": "2027-01-01",
+ "source_label": "每日一文 · ScienceDaily",
+ "title_en": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+ "title_zh": "启发《最后生还者》的僵尸真菌有着令人不安的新秘密",
+ "minutes": 3,
+ "paragraphs": [
+  {
+   "en": "Researchers found that ants infected with Ophiocordyceps unilateralis remain attached to vegetation far longer than other small creatures killed by similar fungi. Their ability to \"hang on\" also exceeded scientists' expectations.",
+   "zh": "研究人员发现，感染偏侧蛇虫草菌（Ophiocordyceps unilateralis）的蚂蚁附着在植被上的时间，远长于被类似真菌杀死的其他小型生物。它们“抓牢不放”的能力也超出了科学家的预期。"
+  },
+  {
+   "en": "The findings come from an international study led by a team that included ecologist Dr. Tom Fayle of Queen Mary University of London and published in the journal PeerJ .",
+   "zh": "这一发现来自一项国际研究，该研究由伦敦玛丽女王大学（Queen Mary University of London）生态学家汤姆·费尔博士（Dr. Tom Fayle）等人领衔的团队开展，论文发表在《PeerJ》期刊上。"
+  },
+  {
+   "en": "The warmth and humidity of tropical forests create ideal conditions for fungi to flourish. Some have evolved to infect particular insects, gaining remarkable control over their behavior in the process.",
+   "zh": "热带森林的温暖和潮湿为真菌繁衍提供了理想条件。有些真菌已进化出感染特定昆虫的能力，并在此过程中获得了对其行为的惊人控制力。"
+  },
+  {
+   "en": "Among the most notorious are the \"zombie-ant fungi\" belonging to the genus Ophiocordyceps . Once inside a worker ant, these fungi manipulate its behavior, compelling it to climb nearby vegetation and firmly grip a plant before dying.",
+   "zh": "其中最臭名昭著的是属于蛇虫草属（Ophiocordyceps）的“僵尸蚂蚁真菌”。一旦进入工蚁体内，这些真菌便会操控其行为，迫使它爬上附近的植被，紧紧抓住一株植物，然后死去。"
+  },
+  {
+   "en": "What happens next is even more gruesome. A fungal stalk emerges from the dead ant's head and releases spores into the surrounding environment, giving the fungus an opportunity to infect new victims and repeat the cycle.",
+   "zh": "接下来发生的事更加骇人。一根真菌柄会从死蚁的头部伸出，向周围环境释放孢子，使真菌有机会感染新的宿主，重复这一循环。"
+  },
+  {
+   "en": "\"These extraordinary fungi literally make a take-away of their food,\" says Fayle, who is the senior author of the study. \"This is a fascinating example of one species manipulating the behavior of another for its own benefit.\"",
+   "zh": "“这些非同寻常的真菌简直是把它们的食物变成了‘外卖’，”该研究的资深作者费尔说，“这是一个引人入胜的例子，说明一个物种为了自身利益而操控另一个物种的行为。”"
+  },
+  {
+   "en": "Ants are hardly the only creatures vulnerable to this form of manipulation. Numerous other invertebrates in tropical forests face similar threats from specialized fungi that have evolved to target particular hosts.",
+   "zh": "蚂蚁远非唯一易受这种操控的生物。热带森林中还有许多其他无脊椎动物面临类似威胁，它们会遭到已进化出针对特定宿主能力的特化真菌的攻击。"
+  },
+  {
+   "en": "To investigate what happens after these infected creatures die, researchers ventured into the tropical forests of Malaysian Borneo. They wanted to determine how long the bodies remained attached to leaves and whether they tended to gather in particular locations or were scattered randomly throughout the forest.",
+   "zh": "为了探究这些被感染的生物死后会发生什么，研究人员深入马来西亚婆罗洲的热带森林。他们想弄清楚这些尸体附着在叶片上的时间有多长，以及它们倾向于聚集在特定地点，还是随机散布在森林各处。"
+  },
+  {
+   "en": "Over 10 months, the researchers conducted seven surveys across three forest plots, each covering 25 square meters. During each visit, they searched vegetation reaching up to 2.2 meters above the ground and recorded every dead arthropod they could find that showed signs of fungal infection.",
+   "zh": "在10个月的时间里，研究人员在三个森林样地开展了七次调查，每个样地面积为25平方米。每次调查时，他们都会搜索距地面最高2.2米范围内的植被，并记录下发现的每一个带有真菌感染迹象的死亡节肢动物。"
+  }
+ ],
+ "vocab": [],
+ "translator": "llm",
+ "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+}

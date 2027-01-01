@@ -1,0 +1,531 @@
+{
+ "id": "2027-01-01",
+ "date": "2027-01-01",
+ "title": "The zombie fungus that inspired “The Last of Us” has a disturbing new secret",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "时事新闻",
+  "调查研究"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 715,
+  "sentences": 33,
+  "avg_sentence_len": 21.7,
+  "flesch_ease": 43.1,
+  "flesch_grade": 12.6,
+  "hard_word_ratio": 0.083,
+  "long_sent_ratio": 0.182,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.0,
+  "issues": [],
+  "score": 100
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "两名大学生在校园咖啡馆讨论即将提交的生态学课程论文，涉及昆虫病原真菌的研究方法。",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Hey, Mark, you look exhausted. Have you been up all night working on that ecology paper?"
+    },
+    {
+     "sp": "M",
+     "en": "Pretty much. I'm trying to design a field survey for insect-killing fungi, but I keep running into problems with the sampling method."
+    },
+    {
+     "sp": "W",
+     "en": "What kind of problems? I thought you had a solid plan to search the leaf litter."
+    },
+    {
+     "sp": "M",
+     "en": "I did, but then I read that infected insects can stay attached to leaves for months. That means if I only survey once, I might count the same cadaver twice or overestimate how common infections are."
+    },
+    {
+     "sp": "W",
+     "en": "That's a good point. Our professor mentioned something similar last week—that a single snapshot can be misleading because dead bodies accumulate over time."
+    },
+    {
+     "sp": "M",
+     "en": "Exactly. So I'm thinking of doing repeated surveys in the same plots over several weeks to see how long the cadavers persist."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds more reliable, but won't that take a lot of time? You have three other courses and a part-time job."
+    },
+    {
+     "sp": "M",
+     "en": "It will, but I could reduce the number of plots and focus on one area. Maybe two plots instead of five."
+    },
+    {
+     "sp": "W",
+     "en": "And you could take photos of each infected insect so you can track individuals. That way you don't have to rely on memory."
+    },
+    {
+     "sp": "M",
+     "en": "That's a great idea. I could also record the exact position on the leaf, like the height above the ground."
+    },
+    {
+     "sp": "W",
+     "en": "Yes, because some studies suggest that infected ants tend to cluster in certain spots. You might find patterns related to humidity."
+    },
+    {
+     "sp": "M",
+     "en": "Right. But I'm also worried about identifying the fungi correctly. I'm not a taxonomist."
+    },
+    {
+     "sp": "W",
+     "en": "You don't need to identify every species. You can group them by host type—ants, beetles, spiders—and note whether there's a fungal stalk visible."
+    },
+    {
+     "sp": "M",
+     "en": "That's manageable. I'll ask my supervisor if I can borrow a macro lens for close-up photos."
+    },
+    {
+     "sp": "W",
+     "en": "Good luck. Just don't let the paper take over your life. Remember, it's only twenty percent of the grade."
+    },
+    {
+     "sp": "M",
+     "en": "I know, but I want to do it properly. Thanks for the advice—it's really helped me clarify my approach."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What are the speakers mainly discussing?",
+     "options": [
+      "Why insect-killing fungi are becoming more common",
+      "How to revise a field survey design for a course paper",
+      "How to apply for funding for a research project",
+      "Whether to change the topic of an ecology assignment"
+     ],
+     "answer": 1,
+     "explain": "对话中男士反复说明自己在调整昆虫病原真菌调查方法，女士提供改进建议，故A正确。B项将“调查方法”偷换为“真菌增多原因”；C项“申请经费”无中生有；D项“更换选题”与对话不符。",
+     "evidence": "I'm trying to design a field survey for insect-killing fungi, but I keep running into problems with the sampling method."
+    },
+    {
+     "id": "l1_2",
+     "stem": "Why is the man worried about a single survey?",
+     "options": [
+      "It may require too many plots to be practical.",
+      "It may fail to detect rare fungal species.",
+      "It may count the same dead insect more than once.",
+      "It may disturb the natural habitat of insects."
+     ],
+     "answer": 2,
+     "explain": "男士明确说单次调查可能把同一尸体重复计数，A项同义改写。B项“漏检稀有物种”未提及；C项“地块过多”是后文关于重复调查的顾虑；D项“干扰栖息地”无依据。",
+     "evidence": "That means if I only survey once, I might count the same cadaver twice or overestimate how common infections are."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What does the woman suggest the man do to track individual insects?",
+     "options": [
+      "Take photographs of each infected specimen.",
+      "Mark each leaf with a small label.",
+      "Collect samples and analyze them in a lab.",
+      "Ask other students to help with the survey."
+     ],
+     "answer": 0,
+     "explain": "女士建议拍照记录个体，A项正确。B项“贴标签”是对拍照定位的过度推断；C项“实验室分析”未提及；D项“请同学帮忙”无中生有。",
+     "evidence": "And you could take photos of each infected insect so you can track individuals."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the woman's attitude toward the man's revised plan?",
+     "options": [
+      "Supportive but concerned about his workload.",
+      "Doubtful that it will produce reliable results.",
+      "Indifferent because it is not her project.",
+      "Critical of his decision to reduce the plots."
+     ],
+     "answer": 0,
+     "explain": "女士肯定方案更可靠，同时提醒他时间紧张，A项正确。B项与“more reliable”矛盾；C项与主动提建议不符；D项她并未批评减少地块，而是担心工作量。",
+     "evidence": "That sounds more reliable, but won't that take a lot of time?"
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "独白式短文，介绍一项关于热带雨林中被真菌感染的节肢动物尸体留存时间的研究及其对生态调查的启示。",
+   "script": [
+    {
+     "sp": "N",
+     "en": "In the humid tropical forests of Southeast Asia, a group of fungi has evolved a remarkable way to reproduce. They infect small invertebrates, manipulate their behavior, and compel them to grip vegetation before death. After the host dies, a fungal stalk grows from its body and releases spores to infect new victims. For a long time, scientists assumed that these infected bodies decomposed quickly in the heat and moisture of the tropics. However, a recent international study has overturned that assumption. Researchers conducted repeated surveys in the forests of Malaysian Borneo over ten months, recording every dead arthropod showing signs of fungal infection. The results were surprising. More than sixty percent of the infected creatures were ants, but the team also found beetles, flies, true bugs, and spiders. Many of the cadavers remained attached to leaves in the same positions for months. Ants, in particular, stayed longer than other invertebrates, possibly because the fungus induces a 'death grip' that locks the ant's jaws onto a leaf. The researchers also noticed that infected bodies tended to cluster in certain locations. They propose two explanations: the fungi may manipulate hosts to die in places with optimal temperature and humidity, or spores from one cadaver may spread to nearby insects. This finding has important implications for ecological studies. If infected bodies persist for months, then a single survey that finds many cadavers may reflect accumulated deaths rather than a high rate of new infections. As one researcher put it, seeing lots of infected bodies could simply mean they stay in the environment for a long time."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "A study showing that infected insect bodies persist longer than expected",
+      "The life cycle of a fungus that turns ants into zombies",
+      "Methods for estimating fungal infection rates in tropical forests",
+      "The diversity of invertebrates in Malaysian Borneo"
+     ],
+     "answer": 0,
+     "explain": "短文核心是一项研究发现感染尸体留存时间远超预期及其对调查的启示，A项正确。B项只涉及背景且非重点；C项是启示之一而非主旨；D项为细节。",
+     "evidence": "However, a recent international study has overturned that assumption."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What did the researchers find about infected ants?",
+     "options": [
+      "They remained attached to leaves longer than other invertebrates.",
+      "They were less common than beetles in the survey.",
+      "They decomposed faster than other infected creatures.",
+      "They were found only in areas with low humidity."
+     ],
+     "answer": 0,
+     "explain": "原文指出蚂蚁停留时间比其他无脊椎动物更长，A项同义改写。B项与“超过60%”矛盾；C项与“留存数月”相反；D项湿度条件未提及。",
+     "evidence": "Ants, in particular, stayed longer than other invertebrates, possibly because the fungus induces a 'death grip' that locks the ant's jaws onto a leaf."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about a single survey that finds many infected bodies?",
+     "options": [
+      "It may overestimate the current infection rate.",
+      "It may underestimate the diversity of fungi.",
+      "It may miss the peak season of infection.",
+      "It may confuse ants with other insects."
+     ],
+     "answer": 0,
+     "explain": "原文说大量尸体可能反映累积死亡而非高感染率，故单次调查可能高估当前感染率，A项正确。B项“低估真菌多样性”无依据；C项“错过高峰”未提及；D项“混淆物种”无依据。",
+     "evidence": "If infected bodies persist for months, then a single survey that finds many cadavers may reflect accumulated deaths rather than a high rate of new infections."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "The Long Afterlife of Zombie-Ant Fungi",
+   "passage": "In the humid tropical forests of Southeast Asia, a group of fungi has evolved a remarkable strategy for reproduction that depends on precise manipulation of animal behavior. These fungi infect small invertebrates, manipulate their behavior in ways that serve the fungus, and compel them to grip vegetation firmly before death. After the host dies, a fungal stalk emerges from its body and releases spores into the surrounding environment, giving the fungus an opportunity to infect new victims. Among the most notorious are the so-called zombie-ant fungi, which force worker ants to climb plants and bite onto leaves. For years, scientists assumed that infected bodies decomposed rapidly in the heat and moisture of the tropics, leaving little trace within a short time. However, an international study published in PeerJ has overturned that assumption with systematic field observations. Researchers conducted seven surveys across three forest plots in Malaysian Borneo over ten months, searching vegetation up to 2.2 meters above the ground and recording every dead arthropod showing signs of fungal infection. Ants accounted for more than 60% of the specimens, but the team also found beetles, flies, true bugs, and spiders. The most striking finding was the persistence of the cadavers, which remained in place far longer than expected. Many infected creatures remained attached to leaves in the same positions for months after death. Ants stayed longer than other invertebrates, possibly because the fungus induces a \"death grip\" that locks the ant's jaws onto a leaf. \"It was very interesting to see that many of the cadavers were still there when we checked again after 10 months,\" said lead author Qian Qun Koid. The researchers also observed that infected bodies tended to cluster in certain locations rather than being distributed evenly, and two explanations have been proposed to account for this pattern. The fungi might manipulate hosts to die in places with optimal temperature and humidity, or spores from one cadaver could spread to nearby insects. \"Cadavers of both ants and other invertebrate groups were found in clusters,\" said co-author Kalsum M. Yusah. These findings have significant implications for ecological studies that rely on short-term observations. If infected bodies persist for months, a single survey that finds many cadavers may reflect accumulated deaths rather than a high rate of new infections. \"Our work indicates that seeing lots of infected cadavers could mean that they stay for a long time in the environment, rather than showing that there is a high rate of infection,\" said senior author Tom Fayle. The study thus urges researchers to interpret snapshot surveys with caution.",
+   "source": {
+    "name": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the main purpose of the passage?",
+     "options": [
+      "To explain how zombie-ant fungi manipulate host behavior",
+      "To report a study on the persistence of fungus-infected insect bodies",
+      "To compare fungal infection rates across tropical forests",
+      "To argue that tropical forests hold undiscovered fungi"
+     ],
+     "answer": 1,
+     "explain": "全文围绕一项发现感染尸体留存时间远超预期的研究及其启示展开，B项正确。A项是背景细节；C项“比较感染率”非重点；D项“未发现真菌”过度推断。",
+     "evidence": "However, an international study published in PeerJ has overturned that assumption with systematic field observations.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "What did the researchers do during each survey?",
+     "options": [
+      "They measured temperature and humidity in three plots.",
+      "They collected live insects for laboratory analysis.",
+      "They recorded dead arthropods with fungal infection signs.",
+      "They photographed fungi growing on living leaves."
+     ],
+     "answer": 2,
+     "explain": "原文明确说记录所有有真菌感染迹象的死亡节肢动物，C项同义改写。A项“测量温湿度”未提及；B项“采集活虫”与原文“dead”矛盾；D项“拍摄活叶上的真菌”偷换概念。",
+     "evidence": "Researchers conducted seven surveys across three forest plots in Malaysian Borneo over ten months, searching vegetation up to 2.2 meters above the ground and recording every dead arthropod showing signs of fungal infection.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "Why might infected ants remain attached to leaves longer than other invertebrates?",
+     "options": [
+      "They are less likely to be eaten by predators.",
+      "Their bodies are too small to be decomposed quickly.",
+      "They die in locations with lower humidity.",
+      "A fungal-induced bite locks their jaws onto the leaf."
+     ],
+     "answer": 3,
+     "explain": "原文指出“death grip”使蚂蚁咬住叶子，D项同义改写。A项“被捕食少”无依据；B项“体型小”未提及；C项“低湿度”与热带环境矛盾。",
+     "evidence": "Ants stayed longer than other invertebrates, possibly because the fungus induces a \"death grip\" that locks the ant's jaws onto a leaf.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What can be inferred about a snapshot survey finding many infected bodies?",
+     "options": [
+      "It may overestimate the current infection rate.",
+      "It may underestimate the diversity of fungi.",
+      "It may miss the peak season of infection.",
+      "It may confuse ants with other insects."
+     ],
+     "answer": 0,
+     "explain": "原文说大量尸体可能反映累积死亡而非高感染率，故单次调查可能高估当前感染率，A项正确。B项“低估多样性”无依据；C项“错过高峰”未提及；D项“混淆物种”无依据。",
+     "evidence": "If infected bodies persist for months, a single survey that finds many cadavers may reflect accumulated deaths rather than a high rate of new infections.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word \"persistence\" in paragraph 3 is closest in meaning to ______.",
+     "options": [
+      "continued existence",
+      "rapid decay",
+      "random distribution",
+      "sudden appearance"
+     ],
+     "answer": 0,
+     "explain": "persistence指尸体持续存在，与continued existence同义，A项正确。B项“快速腐烂”与原文相反；C项“随机分布”是另一发现；D项“突然出现”与长期留存矛盾。",
+     "evidence": "The most striking finding was the persistence of the cadavers, which remained in place far longer than expected.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "In the humid tropical forests of Southeast Asia, a group of fungi has evolved a remarkable strategy for reproduction. These fungi infect small invertebrates, [1] their behavior, and compel them to grip vegetation before death. After the host dies, a fungal stalk emerges from its body and [2] spores, giving the fungus an opportunity to infect new victims. Among the most [3] are the so-called zombie-ant fungi, which force worker ants to climb plants and bite onto leaves.\n\nFor years, scientists assumed that infected bodies [4] rapidly in the heat and moisture of the tropics. However, an international study published in PeerJ has [5] that assumption. Researchers conducted seven surveys across three forest plots in Malaysian Borneo over ten months, searching vegetation up to 2.2 meters above the ground and recording every dead arthropod showing signs of fungal [6]. Ants accounted for more than 60% of the specimens, but the team also found [7], flies, true bugs, and spiders.\n\nThe most striking finding was the persistence of the cadavers. Many infected creatures remained attached to leaves in the same positions for months. Ants stayed longer than other invertebrates, possibly because the fungus induces a \"death grip\" that locks the ant's jaws onto a leaf. \"It was very interesting to see that many of the cadavers were still there when we checked again after 10 months,\" said lead author Qian Qun Koid.\n\nThe researchers also observed that infected bodies tended to cluster in certain locations. Two explanations have been proposed. The fungi might manipulate hosts to die in places with optimal [8] and humidity, or spores from one cadaver could spread to nearby insects. \"Cadavers of both ants and other invertebrate groups were found in [9],\" said co-author Kalsum M. Yusah.\n\nThese findings have significant implications for [10] studies.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "attach"
+    },
+    {
+     "label": "B",
+     "word": "beetles"
+    },
+    {
+     "label": "C",
+     "word": "clusters"
+    },
+    {
+     "label": "D",
+     "word": "decomposed"
+    },
+    {
+     "label": "E",
+     "word": "ecological"
+    },
+    {
+     "label": "F",
+     "word": "infection"
+    },
+    {
+     "label": "G",
+     "word": "interview"
+    },
+    {
+     "label": "H",
+     "word": "manipulate"
+    },
+    {
+     "label": "I",
+     "word": "negative"
+    },
+    {
+     "label": "J",
+     "word": "notorious"
+    },
+    {
+     "label": "K",
+     "word": "overturned"
+    },
+    {
+     "label": "L",
+     "word": "rectify"
+    },
+    {
+     "label": "M",
+     "word": "releases"
+    },
+    {
+     "label": "N",
+     "word": "simulate"
+    },
+    {
+     "label": "O",
+     "word": "temperature"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "manipulate",
+     "lower": "manipulate",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "操纵",
+     "context": "These fungi infect small invertebrates, manipulate their behavior, and compel them to grip vegetation before death."
+    },
+    {
+     "index": 2,
+     "word": "releases",
+     "lower": "releases",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "M",
+     "gloss": "发布，释放",
+     "context": "After the host dies, a fungal stalk emerges from its body and releases spores, giving the fungus an opportunity to infect new victims."
+    },
+    {
+     "index": 3,
+     "word": "notorious",
+     "lower": "notorious",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "J",
+     "gloss": "臭名昭著的",
+     "context": "Among the most notorious are the so-called zombie-ant fungi, which force worker ants to climb plants and bite onto leaves."
+    },
+    {
+     "index": 4,
+     "word": "decomposed",
+     "lower": "decomposed",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "腐败；分解",
+     "context": "For years, scientists assumed that infected bodies decomposed rapidly in the heat and moisture of the tropics."
+    },
+    {
+     "index": 5,
+     "word": "overturned",
+     "lower": "overturned",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "K",
+     "gloss": "推翻",
+     "context": "However, an international study published in PeerJ has overturned that assumption."
+    },
+    {
+     "index": 6,
+     "word": "infection",
+     "lower": "infection",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "F",
+     "gloss": "",
+     "context": "Researchers conducted seven surveys across three forest plots in Malaysian Borneo over ten months, searching vegetation up to 2.2 meters above the ground and recording every dead arthropod showing signs of fungal infection."
+    },
+    {
+     "index": 7,
+     "word": "beetles",
+     "lower": "beetles",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "B",
+     "gloss": "甲虫",
+     "context": "Ants accounted for more than 60% of the specimens, but the team also found beetles, flies, true bugs, and spiders."
+    },
+    {
+     "index": 8,
+     "word": "temperature",
+     "lower": "temperature",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "The fungi might manipulate hosts to die in places with optimal temperature and humidity, or spores from one cadaver could spread to nearby insects."
+    },
+    {
+     "index": 9,
+     "word": "clusters",
+     "lower": "clusters",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "C",
+     "gloss": "串，束，簇；群，组；v 群聚；聚集",
+     "context": "\"Cadavers of both ants and other invertebrate groups were found in clusters,\" said co-author Kalsum M."
+    },
+    {
+     "index": 10,
+     "word": "ecological",
+     "lower": "ecological",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "E",
+     "gloss": "生态学的",
+     "context": "Yusah. These findings have significant implications for ecological studies."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "ScienceDaily",
+  "url": "https://www.sciencedaily.com/releases/2026/12/261229020627.htm",
+  "long_sentences": [
+   {
+    "en": "\"This might be because of the 'death grip', where the fungus makes the ant bite onto a leaf before the ant dies.\" \"Cadavers of both ants and other invertebrate groups were found in clusters,\" said paper co-author and tropical ecologist Dr. Kalsum M.",
+    "words": 43
+   },
+   {
+    "en": "\"It could also be that the fungus on one cadaver could spread spores to other nearby insects.\" The discovery that infected bodies can remain visible for so many months could change how scientists estimate the frequency of fungal infections in the wild.",
+    "words": 42
+   },
+   {
+    "en": "Once you start looking underneath living leaves just above the forest floor you can see them everywhere!\" says lead author and entomologist Qian Qun Koid of the Biology Centre of the Czech Academy of Sciences.",
+    "words": 35
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2027-01-01T10:30:16",
+ "difficulty": {
+  "score": 90,
+  "level": "六级",
+  "in_band": true,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 336,
+    "asl": 11.6,
+    "flesch": 73.5,
+    "fkgl": 5.9,
+    "long_sent": 0.0,
+    "beyond": 0.08,
+    "in_band": true,
+    "score": 86
+   },
+   {
+    "type": "passage_listening",
+    "words": 263,
+    "asl": 17.5,
+    "flesch": 49.8,
+    "fkgl": 10.7,
+    "long_sent": 0.0,
+    "beyond": 0.087,
+    "in_band": true,
+    "score": 80
+   },
+   {
+    "type": "reading",
+    "words": 424,
+    "asl": 22.3,
+    "flesch": 44.1,
+    "fkgl": 12.6,
+    "long_sent": 0.105,
+    "beyond": 0.094,
+    "in_band": true,
+    "score": 100
+   },
+   {
+    "type": "banked_cloze",
+    "words": 295,
+    "asl": 17.4,
+    "flesch": 48.4,
+    "fkgl": 10.8,
+    "long_sent": 0.059,
+    "beyond": 0.105,
+    "in_band": true,
+    "score": 94
+   }
+  ]
+ }
+}
