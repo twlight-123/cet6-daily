@@ -1,0 +1,520 @@
+{
+ "id": "2027-01-02",
+ "date": "2027-01-02",
+ "title": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
+ "source": "auto",
+ "engine": "llm",
+ "topics": [
+  "历史人文",
+  "时事新闻"
+ ],
+ "minutes": 35,
+ "measure": {
+  "words": 694,
+  "sentences": 38,
+  "avg_sentence_len": 18.3,
+  "flesch_ease": 57.9,
+  "flesch_grade": 9.7,
+  "hard_word_ratio": 0.072,
+  "long_sent_ratio": 0.105,
+  "level": "六级",
+  "in_band": true,
+  "distance": 0.9,
+  "issues": [],
+  "score": 79
+ },
+ "sections": [
+  {
+   "id": "sec_l1",
+   "type": "long_conversation",
+   "title": "Conversation 1",
+   "scene": "校园应急管理办公室内，一名学生记者与校园安全协调员讨论极端天气下的校园应对准备。",
+   "script": [
+    {
+     "sp": "W",
+     "en": "Thanks for meeting me, Mr. Alvarez. I'm writing a feature for the campus paper on how the university prepares for severe winter storms. Could you walk me through the basic protocol?"
+    },
+    {
+     "sp": "M",
+     "en": "Of course. The first trigger is the National Weather Service warning. Once a flood watch is issued for our county, we convene a small emergency team and start monitoring low-lying areas, especially the tunnels near the engineering building."
+    },
+    {
+     "sp": "W",
+     "en": "I've heard students complain that alerts often arrive too late. Is that a fair criticism?"
+    },
+    {
+     "sp": "M",
+     "en": "It's a common perception, but the reality is more nuanced. We send the first message as soon as a watch is issued, but we deliberately avoid over-alerting. If we send ten messages a day, people stop reading them. The challenge is calibrating urgency without causing fatigue."
+    },
+    {
+     "sp": "W",
+     "en": "So how do you decide when to escalate to a full evacuation?"
+    },
+    {
+     "sp": "M",
+     "en": "Escalation depends on three factors: the forecast intensity, the saturation of the ground, and whether the storm coincides with a high-traffic period like final exams. We never rely on a single data point. The decision is made jointly by the safety office and the provost's team."
+    },
+    {
+     "sp": "W",
+     "en": "What about students with disabilities or those without cars? I imagine they face greater risks."
+    },
+    {
+     "sp": "M",
+     "en": "Absolutely. We maintain a registry of students who need assistance, and we arrange shuttle transport to designated shelters. But the registry is voluntary, and uptake is lower than we'd like. Some students simply don't want to be singled out."
+    },
+    {
+     "sp": "W",
+     "en": "That sounds like a communication problem as much as a logistical one."
+    },
+    {
+     "sp": "M",
+     "en": "Exactly. Last year we rebranded the registry as a 'priority access' program, and sign-ups rose by forty percent. The lesson is that how you frame a service matters as much as the service itself."
+    },
+    {
+     "sp": "W",
+     "en": "One last question: what's the biggest mistake people make during a storm?"
+    },
+    {
+     "sp": "M",
+     "en": "Driving through standing water. It takes only a foot of moving water to sweep away a vehicle, yet people consistently underestimate it. We've installed depth markers at twelve campus crossings, and we're pushing for more."
+    },
+    {
+     "sp": "W",
+     "en": "That's really helpful. I'll make sure to include the depth-marker initiative in my article."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l1_1",
+     "stem": "What is the conversation mainly about?",
+     "options": [
+      "The causes of recent flooding in the engineering building",
+      "The university's procedures for responding to winter storms",
+      "The effectiveness of the National Weather Service warnings",
+      "The controversy over a new student assistance registry"
+     ],
+     "answer": 1,
+     "explain": "对话围绕校园冬季风暴应对流程展开，包括预警触发、疏散决策和弱势学生协助。B 项将隧道积水作为例证而非主旨；C 项只涉及预警时效这一细节；D 项将自愿登记项目夸大为争议焦点。",
+     "evidence": "Could you walk me through the basic protocol?"
+    },
+    {
+     "id": "l1_2",
+     "stem": "Why does the safety office avoid sending frequent alerts?",
+     "options": [
+      "To comply with federal reporting requirements",
+      "To reduce the workload of the emergency team",
+      "To prevent students from ignoring the messages",
+      "To keep the messages short and technical"
+     ],
+     "answer": 2,
+     "explain": "男士明确指出频繁警报会导致人们不再阅读。B 项将减少警报与减轻工作量混为一谈；C 项无中生有；D 项将避免过度警报曲解为保持信息简短。",
+     "evidence": "If we send ten messages a day, people stop reading them."
+    },
+    {
+     "id": "l1_3",
+     "stem": "What can be inferred about the assistance registry?",
+     "options": [
+      "Its success depends partly on how it is presented to students",
+      "It is mandatory for all students living off campus",
+      "It was discontinued after low participation last year",
+      "It primarily serves students who own vehicles"
+     ],
+     "answer": 0,
+     "explain": "男士提到改名后报名人数上升四成，说明呈现方式影响参与度。B 项与“自愿”矛盾；C 项将“报名率低”曲解为项目终止；D 项与“无车学生面临更大风险”相反。",
+     "evidence": "The lesson is that how you frame a service matters as much as the service itself."
+    },
+    {
+     "id": "l1_4",
+     "stem": "What is the man's attitude toward students' criticism of late alerts?",
+     "options": [
+      "He considers it understandable but partly mistaken",
+      "He dismisses it as completely unfounded",
+      "He fully agrees and promises immediate reform",
+      "He believes it reflects a lack of technical knowledge"
+     ],
+     "answer": 0,
+     "explain": "男士称“常见看法但现实更微妙”，表明理解批评但认为不完全准确。B 项“完全无根据”过于绝对；C 项“完全同意并立即改革”过度推断；D 项将问题归咎于技术知识，原文未提。",
+     "evidence": "It's a common perception, but the reality is more nuanced."
+    }
+   ]
+  },
+  {
+   "id": "sec_l2",
+   "type": "passage_listening",
+   "title": "Passage",
+   "scene": "",
+   "script": [
+    {
+     "sp": "N",
+     "en": "When a major storm is forecast, public attention naturally turns to the most visible dangers. These include flooded roads, downed power lines, and cancelled flights. Yet emergency planners have long argued that the most important failures often happen before the first drop of rain falls. At that point, institutions still have time to act but lack the structures to do so. A recent review of municipal responses to severe weather found a clear pattern. Cities that had pre-positioned equipment and pre-scripted public messages recovered much faster than those that improvised after the event. Researchers suggest the difference lies not in resources but in what they call “decision latency.” This is the delay between recognizing a threat and authorizing a response. In cities where authority was decentralized, local managers could act on their own judgment. This cut that delay from hours to minutes. In more centralized systems, requests for approval traveled up and down the chain of command. They often arrived after the window for preventive action had closed. This finding challenges a common assumption that centralization guarantees consistency. In practice, consistency matters less than timeliness when a storm is moving quickly. The review also notes that communities with established volunteer networks were better at reaching vulnerable residents. These residents include the elderly and those without transportation. Those networks already knew who needed help and where they lived. None of this diminishes the importance of forecasting. Better predictions buy time, but time is useful only if institutions are structured to use it. As one planner put it, a warning is not a response; it is an invitation to respond. The cities that fare best are those that have already decided, in calm weather, who will make which decision when the storm arrives."
+    }
+   ],
+   "questions": [
+    {
+     "id": "l2_1",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "How pre-storm decision structures affect disaster recovery",
+      "Why forecasting technology has improved in recent years",
+      "How volunteer networks replace government emergency agencies",
+      "Why centralized authority is essential for consistent responses"
+     ],
+     "answer": 0,
+     "explain": "短文聚焦风暴前决策结构对恢复速度的影响，强调决策延迟和预先授权。B 项 forecasting 只是背景；C 项将志愿者网络的作用夸大为替代政府；D 项与原文对集中化的质疑相反。",
+     "evidence": "A recent review of municipal responses to severe weather found a clear pattern."
+    },
+    {
+     "id": "l2_2",
+     "stem": "What does 'decision latency' refer to in the passage?",
+     "options": [
+      "The gap between identifying a threat and approving action",
+      "The time required to repair damaged infrastructure",
+      "The interval between weather forecasts and public alerts",
+      "The period needed to train local emergency managers"
+     ],
+     "answer": 0,
+     "explain": "原文明确将其定义为从识别威胁到授权回应之间的延迟。B 项将决策延迟混为修复时间；C 项将预警间隔偷换为决策间隔；D 项将培训周期与决策延迟混淆。",
+     "evidence": "Researchers suggest the difference lies not in resources but in what they call “decision latency.” This is the delay between recognizing a threat and authorizing a response."
+    },
+    {
+     "id": "l2_3",
+     "stem": "What can be inferred about cities with volunteer networks?",
+     "options": [
+      "They possess local knowledge that speeds up assistance",
+      "They depend on federal funding for storm preparation",
+      "They are less likely to use official weather warnings",
+      "They prioritize infrastructure repair over resident safety"
+     ],
+     "answer": 0,
+     "explain": "原文说志愿者网络“已经知道谁需要帮助、住在哪里”，可推知其拥有本地信息优势。B 项 funding 原文未提；C 项与“利用预警”不矛盾但无依据；D 项将优先事项颠倒。",
+     "evidence": "The review also notes that communities with established volunteer networks were better at reaching vulnerable residents."
+    }
+   ]
+  },
+  {
+   "id": "sec_r",
+   "type": "reading",
+   "title": "Missed Signals: Institutional Failure and the Limits of Reform",
+   "passage": "A landmark report released by state lawmakers has exposed years of institutional failure surrounding a rural property once owned by a disgraced financier, drawing attention to a case that had long escaped serious scrutiny despite repeated warnings. The 328-page document, compiled after months of testimony and document review, concludes that authorities repeatedly received credible reports of abuse and trafficking yet failed to act on them in any sustained or coordinated manner. More than a dozen agencies had jurisdiction over the site, and the report describes a system in which each assumed another was responsible, so that responsibility effectively belonged to no one at all. The report's central finding is not that information was unavailable but that it was never consolidated into a form that any single office could act upon. Reports arrived at different offices, were logged under different categories, and were never cross-referenced, which meant that patterns of misconduct remained invisible to every individual agency. In several cases, investigators deferred action because the property lay outside their formal jurisdiction, even though adjacent counties could have coordinated a joint inquiry without much difficulty. The result was a pattern of fragmented oversight that allowed suspected crimes to continue for years while officials at every level believed someone else was handling the matter. Beyond the jurisdictional maze, the report identifies a deeper cultural problem: a reluctance to scrutinize powerful figures whose wealth or connections might complicate an investigation. Officials interviewed for the study described an atmosphere in which raising concerns about wealthy donors or politically connected landowners was seen as risky to one's career. One former investigator told the panel that supervisors routinely discouraged follow-up inquiries, framing them as unproductive distractions from more pressing caseloads. Legislators have responded with a package of proposed reforms, including a centralized reporting database, mandatory cross-agency notification, and statutory deadlines for preliminary review. Yet the report itself warns that structural fixes alone are insufficient. Rules can compel agencies to share information, but they cannot compel officials to take that information seriously. The authors therefore recommend independent oversight with the authority to sanction non-compliance, arguing that accountability must be embedded in institutional culture rather than appended as an afterthought. The report's significance extends beyond a single case. It illustrates a recurring pattern in which fragmented authority produces collective inaction, and it challenges the assumption that more agencies automatically mean more protection. As one committee member observed, the absence of a single responsible office is not a safeguard against error but a guarantee that no one will be held to account. Whether the proposed reforms will alter that dynamic remains uncertain, but the report has at least made the cost of silence visible.",
+   "source": {
+    "name": "NPR World",
+    "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker"
+   },
+   "questions": [
+    {
+     "type": "main",
+     "stem": "What is the report mainly concerned with?",
+     "options": [
+      "How divided authority produced years of unaddressed abuse reports",
+      "Why rural properties are difficult for state agencies to monitor",
+      "How lawmakers designed a database for cross-agency reporting",
+      "Why wealthy donors should be kept out of political influence"
+     ],
+     "answer": 0,
+     "explain": "正确项概括全文：多机构分散管辖导致举报长期未被处理，并讨论改革。B项将农村地产这一背景当作主旨；C项将改革措施之一当作主旨；D项将“不愿审查权贵”过度推断为禁止捐款人影响政治。",
+     "evidence": "The report's central finding is not that information was unavailable but that it was never consolidated into a form that any single office could act upon.",
+     "id": "r_1"
+    },
+    {
+     "type": "detail",
+     "stem": "Why did investigators sometimes take no action?",
+     "options": [
+      "They had already referred the reports to federal agencies",
+      "They lacked the funding to conduct joint inquiries",
+      "They believed the property was outside their jurisdiction",
+      "They considered the allegations too vague to investigate"
+     ],
+     "answer": 2,
+     "explain": "正确项对应原文：调查人员因地产不在其正式管辖范围内而推迟行动。A项无中生有，原文未提联邦机构；B项将“协调联合调查”曲解为缺乏资金；D项将“跨机构通知”偷换为举报模糊。",
+     "evidence": "In several cases, investigators deferred action because the property lay outside their formal jurisdiction, even though adjacent counties could have coordinated a joint inquiry without much difficulty.",
+     "id": "r_2"
+    },
+    {
+     "type": "detail",
+     "stem": "What cultural problem does the report identify?",
+     "options": [
+      "Supervisors prioritized public relations over caseloads",
+      "Agencies refused to share information with legislators",
+      "Investigators lacked training in abuse case procedures",
+      "Officials were reluctant to scrutinize powerful individuals"
+     ],
+     "answer": 3,
+     "explain": "正确项对应原文：不愿审查权贵人物的文化问题。A项将“工作量大”偷换为公关优先；B项将“跨机构不共享”偷换为不与立法者共享；C项将“职业风险”曲解为培训不足。",
+     "evidence": "Beyond the jurisdictional maze, the report identifies a deeper cultural problem: a reluctance to scrutinize powerful figures whose wealth or connections might complicate an investigation.",
+     "id": "r_3"
+    },
+    {
+     "type": "infer",
+     "stem": "What does the report suggest about structural reforms?",
+     "options": [
+      "They are necessary but cannot by themselves change behavior",
+      "They will eliminate the need for independent oversight",
+      "They are less important than appointing a single responsible office",
+      "They will succeed only if agencies are given more funding"
+     ],
+     "answer": 0,
+     "explain": "正确项由原文推出：规则能强制共享信息，却不能强制官员认真对待信息，故结构改革必要但不足以改变行为。B项与“建议独立监督”相反；C项将“单一负责办公室缺失”偷换为“任命单一办公室”；D项 funding 未提。",
+     "evidence": "Rules can compel agencies to share information, but they cannot compel officials to take that information seriously.",
+     "id": "r_4"
+    },
+    {
+     "type": "vocab",
+     "stem": "The word 'sanction' in the passage is closest in meaning to",
+     "options": [
+      "penalize",
+      "approve",
+      "ignore",
+      "delay"
+     ],
+     "answer": 0,
+     "explain": "正确项 penalize 与 sanction 在文中“对不遵守规定进行处罚”的语境下同义。B项 approve 是 sanction 的另一义项，但此处语境为“对不遵守的行为”，应为惩罚义；C项 ignore 与“问责”相反；D项 delay 将“处罚”偷换为“拖延”。",
+     "evidence": "The authors therefore recommend independent oversight with the authority to sanction non-compliance, arguing that accountability must be embedded in institutional culture rather than appended as an afterthought.",
+     "id": "r_5"
+    }
+   ]
+  },
+  {
+   "id": "sec_c",
+   "type": "banked_cloze",
+   "title": "选词填空",
+   "instruction": "从下面 15 个选项中为文中 10 个空格选出最佳答案，每个选项只能用一次。",
+   "passage": "The report's central finding is not that information was unavailable but that it was never [1]. Reports arrived at different offices, were logged under different categories, and were never cross-referenced. In several cases, investigators [2] action because the property lay outside their formal jurisdiction, even though [3] counties could have coordinated a joint inquiry. The result was a pattern of fragmented oversight that allowed suspected crimes to continue for years.\n\nBeyond the jurisdictional maze, the report identifies a deeper cultural problem: a [4] to scrutinize powerful figures. Officials interviewed for the study described an atmosphere in which raising concerns about wealthy donors or politically connected landowners was seen as risky to one's career. One former [5] told the panel that supervisors routinely discouraged follow-up inquiries, framing them as [6] distractions from more pressing caseloads.\n\nLegislators have responded with a package of proposed reforms, including a centralized reporting database, mandatory cross-agency [7], and statutory deadlines for preliminary review. Yet the report itself warns that structural fixes alone are insufficient. Rules can compel agencies to share information, but they cannot compel officials to take that information seriously. The authors therefore recommend independent oversight with the authority to sanction non-compliance, arguing that accountability must be [8] in institutional culture rather than appended as an afterthought.\n\nThe report's significance extends beyond a single case. It illustrates a recurring pattern in which fragmented authority produces collective [9], and it challenges the assumption that more agencies automatically mean more protection. As one committee member [10], the absence of a single responsible office is not a safeguard against error but a guarantee that no one will be held to account. Whether the proposed reforms will alter that dynamic remains uncertain, but the report has at least made the cost of silence visible.",
+   "bank": [
+    {
+     "label": "A",
+     "word": "adjacent"
+    },
+    {
+     "label": "B",
+     "word": "consolidated"
+    },
+    {
+     "label": "C",
+     "word": "deferred"
+    },
+    {
+     "label": "D",
+     "word": "embedded"
+    },
+    {
+     "label": "E",
+     "word": "inaction"
+    },
+    {
+     "label": "F",
+     "word": "investigator"
+    },
+    {
+     "label": "G",
+     "word": "monopolize"
+    },
+    {
+     "label": "H",
+     "word": "notification"
+    },
+    {
+     "label": "I",
+     "word": "observed"
+    },
+    {
+     "label": "J",
+     "word": "precious"
+    },
+    {
+     "label": "K",
+     "word": "registration"
+    },
+    {
+     "label": "L",
+     "word": "reluctance"
+    },
+    {
+     "label": "M",
+     "word": "saturate"
+    },
+    {
+     "label": "N",
+     "word": "skeleton"
+    },
+    {
+     "label": "O",
+     "word": "unproductive"
+    }
+   ],
+   "answers": [
+    {
+     "index": 1,
+     "word": "consolidated",
+     "lower": "consolidated",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "B",
+     "gloss": "巩固；合并",
+     "context": "The report's central finding is not that information was unavailable but that it was never consolidated."
+    },
+    {
+     "index": 2,
+     "word": "deferred",
+     "lower": "deferred",
+     "pos": "v",
+     "tier": "beyond",
+     "label": "C",
+     "gloss": "",
+     "context": "In several cases, investigators deferred action because the property lay outside their formal jurisdiction, even though [3] counties could have coordinated a joint inquiry."
+    },
+    {
+     "index": 3,
+     "word": "adjacent",
+     "lower": "adjacent",
+     "pos": "adj",
+     "tier": "cet6",
+     "label": "A",
+     "gloss": "毗连的；紧接着的",
+     "context": "In several cases, investigators [2] action because the property lay outside their formal jurisdiction, even though adjacent counties could have coordinated a joint inquiry."
+    },
+    {
+     "index": 4,
+     "word": "reluctance",
+     "lower": "reluctance",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "L",
+     "gloss": "勉强，不情愿",
+     "context": "Beyond the jurisdictional maze, the report identifies a deeper cultural problem: a reluctance to scrutinize powerful figures."
+    },
+    {
+     "index": 5,
+     "word": "investigator",
+     "lower": "investigator",
+     "pos": "n",
+     "tier": "beyond",
+     "label": "F",
+     "gloss": "",
+     "context": "In several cases, investigators [2] action because the property lay outside their formal jurisdiction, even though [3] counties could have coordinated a joint inquiry."
+    },
+    {
+     "index": 6,
+     "word": "unproductive",
+     "lower": "unproductive",
+     "pos": "adj",
+     "tier": "beyond",
+     "label": "O",
+     "gloss": "",
+     "context": "One former [5] told the panel that supervisors routinely discouraged follow-up inquiries, framing them as unproductive distractions from more pressing caseloads."
+    },
+    {
+     "index": 7,
+     "word": "notification",
+     "lower": "notification",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "H",
+     "gloss": "通知， 告示； 通知书",
+     "context": "Legislators have responded with a package of proposed reforms, including a centralized reporting database, mandatory cross-agency notification, and statutory deadlines for preliminary review."
+    },
+    {
+     "index": 8,
+     "word": "embedded",
+     "lower": "embedded",
+     "pos": "v",
+     "tier": "cet6",
+     "label": "D",
+     "gloss": "把…嵌入， 扎牢； 使深留脑中",
+     "context": "The authors therefore recommend independent oversight with the authority to sanction non-compliance, arguing that accountability must be embedded in institutional culture rather than appended as an afterthought."
+    },
+    {
+     "index": 9,
+     "word": "inaction",
+     "lower": "inaction",
+     "pos": "n",
+     "tier": "cet6",
+     "label": "E",
+     "gloss": "不作为",
+     "context": "It illustrates a recurring pattern in which fragmented authority produces collective inaction, and it challenges the assumption that more agencies automatically mean more protection."
+    },
+    {
+     "index": 10,
+     "word": "observed",
+     "lower": "observed",
+     "pos": "v",
+     "tier": "cet4",
+     "label": "I",
+     "gloss": "遵守",
+     "context": "As one committee member observed, the absence of a single responsible office is not a safeguard against error but a guarantee that no one will be held to account."
+    }
+   ]
+  }
+ ],
+ "reading_ref": {
+  "source": "NPR World",
+  "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
+  "long_sentences": [
+   {
+    "en": "Whether you're celebrating away from loved ones or craving something new, Bruce Feiler, author of A Time to Gather: How Ritual Created the World—and How It Can Save Us , shares ways to create new rituals without losing the meaning of the old ones.",
+    "words": 44
+   },
+   {
+    "en": "Russia says a Ukrainian strike killed 18 people in its Kursk region Wednesday, while Russian missile and drone attacks killed one person in Ukraine and caused power outages in Kyiv and elsewhere.",
+    "words": 32
+   },
+   {
+    "en": "Alexander Hammer hide caption Before we turn the calendar to 2027, we're revisiting some of the conversations that stayed with our Morning Edition hosts long after the microphones were switched off.",
+    "words": 31
+   }
+  ]
+ },
+ "reading_draft": null,
+ "generated_at": "2027-01-02T10:28:46",
+ "difficulty": {
+  "score": 70,
+  "level": "偏易（四级水平）",
+  "in_band": false,
+  "sections": [
+   {
+    "type": "long_conversation",
+    "words": 349,
+    "asl": 12.0,
+    "flesch": 58.4,
+    "fkgl": 8.1,
+    "long_sent": 0.0,
+    "beyond": 0.086,
+    "in_band": true,
+    "score": 87
+   },
+   {
+    "type": "passage_listening",
+    "words": 291,
+    "asl": 14.6,
+    "flesch": 53.1,
+    "fkgl": 9.5,
+    "long_sent": 0.0,
+    "beyond": 0.058,
+    "in_band": true,
+    "score": 77
+   },
+   {
+    "type": "reading",
+    "words": 444,
+    "asl": 24.7,
+    "flesch": 19.3,
+    "fkgl": 16.7,
+    "long_sent": 0.167,
+    "beyond": 0.074,
+    "in_band": false,
+    "score": 58
+   },
+   {
+    "type": "banked_cloze",
+    "words": 295,
+    "asl": 19.7,
+    "flesch": 20.5,
+    "fkgl": 15.3,
+    "long_sent": 0.0,
+    "beyond": 0.092,
+    "in_band": false,
+    "score": 58
+   }
+  ]
+ },
+ "notice": " 注意：今日自动题难度评分 70（偏易（四级水平）），与六级区间有偏差。"
+}
